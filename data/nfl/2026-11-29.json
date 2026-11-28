@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-29",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4362474",
+    "name": "Steve Avila",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362474.png",
+    "jersey": "#73",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4362474/steve-avila"
+  },
+  "team": {
+    "name": "Los Angeles Rams",
+    "abbreviation": "LAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+    "color": "003594"
+  },
+  "facts": {
+    "Age": 27,
+    "Height": "6' 3\"",
+    "Weight": "332 lbs",
+    "From": "Arlington, TX",
+    "College": "TCU",
+    "Draft": "2023: Rd 2, Pk 36 (LAR)",
+    "Experience": "4th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Esteban \"Steve\" Avila ( AH-vee-lah; born October 16, 1999) is an American professional football guard for the Los Angeles Rams of the National Football League (NFL). He played college football for the TCU Horned Frogs."
+      },
+      {
+        "heading": "Early life",
+        "text": "Avila was born on October 16, 1999, in Arlington, Texas, and attended South Grand Prairie High School. Avila was rated a four-star recruit and committed to play college football at Texas Christian University. His father is Mexican-American, and his mother is African-American."
+      },
+      {
+        "heading": "College career",
+        "text": "Avila redshirted for the TCU Horned Frogs as a freshman. He played in 11 games as a redshirt freshman. Avila started nine games during his redshirt sophomore season with six at center, two at right tackle, and one at guard and earned honorable mention All-Big 12 Conference honors. As a junior, Avila started 11 games at center and was named first team All-Big 12 Conference by the Associated Press and to the second team by the league's coaches. In 2022, Avila started all 15 games at left guard and helped lead the Horned Frogs to a 13-2 record which included Big 12 Conference title, a victory in the Vrbo Fiesta Bowl and a spot in the CFP National Championship."
+      },
+      {
+        "heading": "Lately",
+        "text": "Avila was selected by the Los Angeles Rams in the second round (36th overall) of the 2023 NFL draft. In his rookie year, Avila started all 17 regular season games and one postseason game at left guard, and was the only Rams player to have played every snap on offense. He was named to the PFWA All-Rookie Team. With the addition of guard Jonah Jackson in 2024, Avila moved from left guard to center, which was his natural position in college. Avila suffered a knee injury in the week 1 loss against the Detroit Lions and was placed on injured reserve on September 11, 2024, after it was determined he would require MCL surgery."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Steve_Avila",
+    "title": "Steve Avila"
+  },
+  "stats": {
+    "labels": [],
+    "rows": []
+  },
+  "recent_games": [],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Steve+Avila+NFL+highlights",
+    "videos": [
+      {
+        "id": "K86qIr0syaM",
+        "title": "“Gonna Have Some Fun Today!” | Steve Avila Mic’d Up Against The Giants"
+      },
+      {
+        "id": "o_8IlrBSIHU",
+        "title": "Rams Select OL Steve Avila (2023 NFL Draft)"
+      },
+      {
+        "id": "4iY0iqE8reI",
+        "title": "LA Rams select TCU G Steve Avila with 36th pick | 2023 NFL Draft"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Rams RG Dotson, LG Avila dealing with ankle sprains",
+      "url": "https://www.espn.com/nfl/story/_/id/46201287/rams-rg-dotson-lg-avila-dealing-ankle-sprains"
+    },
+    {
+      "headline": "Steve Avila on 15-hour flights, travel buddies and 100K Aussie crowds",
+      "url": "https://www.espn.com/video/clip?id=45665076"
+    },
+    {
+      "headline": "Los Angeles Rams activate OL Jackson, Avila ahead of MNF game",
+      "url": "https://www.espn.com/nfl/story/_/id/42331715/los-angeles-rams-activate-ol-jackson-avila-mnf-game"
+    }
+  ]
+}
