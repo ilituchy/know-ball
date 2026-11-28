@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-29",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "5211176",
+    "name": "Tidjane Salaun",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5211176.png",
+    "jersey": "#31",
+    "position": "Forward",
+    "espn_url": "https://www.espn.com/nba/player/_/id/5211176/tidjane-salaun"
+  },
+  "team": {
+    "name": "Charlotte Hornets",
+    "abbreviation": "CHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+    "color": "008ca8"
+  },
+  "facts": {
+    "Age": 21,
+    "Height": "6' 10\"",
+    "Weight": "207 lbs",
+    "From": "Paris, France",
+    "College": null,
+    "Draft": "2024: Rd 1, Pk 6 (CHA)",
+    "Experience": "3rd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Tidjane Abdoul Salaün (French: [tidʒan salœ̃]; born 10 August 2005) is a French professional basketball player for the Charlotte Hornets of the National Basketball Association (NBA). He previously played for Cholet Basket of the LNB  Pro A."
+      },
+      {
+        "heading": "Lately",
+        "text": "On 25 April 2024, Salaün announced that he had declared for the 2024 NBA draft; his entry was confirmed by the NBA on 2 May. On 26 June 2024, Salaün was selected with the sixth overall pick by the Charlotte Hornets in the 2024 NBA draft. He was picked alongside fellow Frenchmen Zaccharie Risacher (drafted by the Atlanta Hawks with the first overall pick) and Alex Sarr (drafted by the Washington Wizards with the second pick), making France the first foreign nation to have at least three native players picked in the top 10 spots of any NBA draft. He was the second youngest player from his draft class. On 3 July 2024, he signed with the Hornets."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Salaün's parents both played basketball. His sister, Janelle Salaün, played in the EuroLeague Women and for the France women's national team. She now plays for the Golden State Valkyries WNBA team.  He is of Guadeloupean descent."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Tidjane_Sala%C3%BCn",
+    "title": "Tidjane Salaün"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "16",
+          "13.4",
+          "4.9",
+          "3.1",
+          "0.2",
+          "42.2",
+          "34.1"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "113",
+          "18.0",
+          "5.8",
+          "4.2",
+          "0.9",
+          "38.9",
+          "32.8"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-11-26T00:00:00.000+00:00",
+      "opponent": "CHI",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "107-105",
+      "stats": {
+        "MIN": "8",
+        "PTS": "4",
+        "REB": "1",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-24T00:00:00.000+00:00",
+      "opponent": "MEM",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "117-111",
+      "stats": {
+        "MIN": "17",
+        "PTS": "0",
+        "REB": "5",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-11-21T00:00:00.000+00:00",
+      "opponent": "ATL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "111-97",
+      "stats": {
+        "MIN": "13",
+        "PTS": "4",
+        "REB": "2",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-11-18T04:00:00.000+00:00",
+      "opponent": "LAL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "118-114 OT",
+      "stats": {
+        "MIN": "5",
+        "PTS": "0",
+        "REB": "1",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-15T21:30:00.000+00:00",
+      "opponent": "LAC",
+      "at_vs": "@",
+      "result": "L",
+      "score": "113-105",
+      "stats": {
+        "MIN": "5",
+        "PTS": "0",
+        "REB": "2",
+        "AST": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Tidjane+Salaun+NBA+highlights",
+    "videos": [
+      {
+        "id": "eaE0bMSuAgk",
+        "title": "Tidjane Salaun 13 Points, 4 Rebs, 3 Threes vs Knicks I 25-26 NBA Season"
+      },
+      {
+        "id": "UM2uF9ocH58",
+        "title": "Tidjane Salaun CAREER-HIGH 21 Points, 5/6 Threes, 3 Rebs vs Raptors I 25-26 NBA Season"
+      },
+      {
+        "id": "0U4kE1jKqas",
+        "title": "Tidjane Salaun 13 pts 2 threes 4 rebs vs Celtics 26/27 season"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Tidjane Salaun drops defender on way to wild poster slam",
+      "url": "https://www.espn.com/video/clip/_/id/50545208/tidjane-salaun-drops-defender-way-wild-poster-slam"
+    },
+    {
+      "headline": "Tidjane Salaun gets the and-1 to fall",
+      "url": "https://www.espn.com/video/clip/_/id/50437293/tidjane-salaun-gets-1-fall"
+    },
+    {
+      "headline": "Tidjane Salaun rocks the rim with powerful jam",
+      "url": "https://www.espn.com/video/clip/_/id/50341895/tidjane-salaun-rocks-rim-powerful-jam"
+    }
+  ]
+}
