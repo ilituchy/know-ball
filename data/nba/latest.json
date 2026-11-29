@@ -1,55 +1,47 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "sport": "nba",
   "league": "NBA",
   "player": {
-    "id": "4433083",
-    "name": "Cam Spencer",
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433083.png",
-    "jersey": "#24",
-    "position": "Guard",
-    "espn_url": "https://www.espn.com/nba/player/_/id/4433083/cam-spencer"
+    "id": "5211176",
+    "name": "Tidjane Salaun",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5211176.png",
+    "jersey": "#31",
+    "position": "Forward",
+    "espn_url": "https://www.espn.com/nba/player/_/id/5211176/tidjane-salaun"
   },
   "team": {
-    "name": "Memphis Grizzlies",
-    "abbreviation": "MEM",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-    "color": "5d76a9"
+    "name": "Charlotte Hornets",
+    "abbreviation": "CHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+    "color": "008ca8"
   },
   "facts": {
-    "Age": 26,
-    "Height": "6' 3\"",
-    "Weight": "205 lbs",
-    "From": "Davidsonville, MD",
-    "College": "UConn",
-    "Draft": "2024: Rd 2, Pk 53 (DET)",
+    "Age": 21,
+    "Height": "6' 10\"",
+    "Weight": "207 lbs",
+    "From": "Paris, France",
+    "College": null,
+    "Draft": "2024: Rd 1, Pk 6 (CHA)",
     "Experience": "3rd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Cameron Spencer (born April 6, 2000) is an American professional basketball player for the Memphis Grizzlies of the National Basketball Association (NBA). He played college basketball for the Loyola Greyhounds, the Rutgers Scarlet Knights, and the UConn Huskies."
-      },
-      {
-        "heading": "Early life",
-        "text": "Spencer grew up in Davidsonville, Maryland, and attended the Boys Latin School of Maryland. He was named the Maryland Interscholastic Athletic Association (MIAA) Player of the Year as a senior after he averaged 25 points, seven rebounds, and 4.5 assists per game."
-      },
-      {
-        "heading": "College career",
-        "text": "Spencer began his college basketball career with the Loyola Greyhounds. He averaged ten points, 3.1 assists, and 3.4 rebounds in 23 games before suffering a hip injury and was named to the Patriot League All-Freshman team. Spencer missed most of his sophomore season while recovering from his hip injury. He returned for the final five games of the season and averaged 10.2 points. Spencer was named first-team All-Patriot League as a junior after averaging 18.9 points, 4.8 rebounds, 3.2 assists, and 2.3 steals per game. Following the end of the season, Spencer entered the NCAA transfer portal. Spencer ultimately transferred to Rutgers after also receiving interest from Minnesota and NC State."
+        "text": "Tidjane Abdoul Salaün (French: [tidʒan salœ̃]; born 10 August 2005) is a French professional basketball player for the Charlotte Hornets of the National Basketball Association (NBA). He previously played for Cholet Basket of the LNB  Pro A."
       },
       {
         "heading": "Lately",
-        "text": "On June 30, 2025, Spencer re-signed with the Grizzlies on a two-year, $4.5 million contract; the deal was later restructured to a four-year, $10.5 million contract on July 16. On December 15, 2025, Spencer had his best offensive outing with 27 points and 6 assists on 7/10 shooting from behind the arc, rallying the Grizzlies to an 121-103 blowout win over the Los Angeles Clippers."
+        "text": "On 25 April 2024, Salaün announced that he had declared for the 2024 NBA draft; his entry was confirmed by the NBA on 2 May. On 26 June 2024, Salaün was selected with the sixth overall pick by the Charlotte Hornets in the 2024 NBA draft. He was picked alongside fellow Frenchmen Zaccharie Risacher (drafted by the Atlanta Hawks with the first overall pick) and Alex Sarr (drafted by the Washington Wizards with the second pick), making France the first foreign nation to have at least three native players picked in the top 10 spots of any NBA draft. He was the second youngest player from his draft class. On 3 July 2024, he signed with the Hornets."
       },
       {
         "heading": "Personal life",
-        "text": "Spencer's older brother, Pat, was a four-time All-American and won the Tewaaraton Award as a lacrosse player at Loyola before playing a season of college basketball at Northwestern. Pat now plays basketball professionally for the Phoenix Suns of the National Basketball Association."
+        "text": "Salaün's parents both played basketball. His sister, Janelle Salaün, played in the EuroLeague Women and for the France women's national team. She now plays for the Golden State Valkyries WNBA team.  He is of Guadeloupean descent."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Cam_Spencer",
-    "title": "Cam Spencer"
+    "url": "https://en.wikipedia.org/wiki/Tidjane_Sala%C3%BCn",
+    "title": "Tidjane Salaün"
   },
   "stats": {
     "labels": [
@@ -65,112 +57,125 @@
       {
         "name": "2026-27",
         "values": [
-          "19",
-          "22.9",
-          "12.1",
-          "2.8",
-          "5.6",
-          "56.9",
-          "54.3"
+          "16",
+          "13.4",
+          "4.9",
+          "3.1",
+          "0.2",
+          "42.2",
+          "34.1"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "116",
-          "20.7",
-          "9.8",
-          "2.3",
-          "4.7",
-          "48.4",
-          "45.4"
+          "113",
+          "18.0",
+          "5.8",
+          "4.2",
+          "0.9",
+          "38.9",
+          "32.8"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-11-26T01:00:00.000+00:00",
-      "opponent": "LAC",
+      "date": "2026-11-26T00:00:00.000+00:00",
+      "opponent": "CHI",
       "at_vs": "vs",
-      "result": "W",
-      "score": "115-97",
+      "result": "L",
+      "score": "107-105",
       "stats": {
-        "MIN": "24",
-        "PTS": "16",
-        "REB": "0",
-        "AST": "4"
+        "MIN": "8",
+        "PTS": "4",
+        "REB": "1",
+        "AST": "0"
       }
     },
     {
       "date": "2026-11-24T00:00:00.000+00:00",
-      "opponent": "CHA",
-      "at_vs": "@",
-      "result": "W",
+      "opponent": "MEM",
+      "at_vs": "vs",
+      "result": "L",
       "score": "117-111",
       "stats": {
-        "MIN": "21",
-        "PTS": "24",
-        "REB": "1",
-        "AST": "5"
+        "MIN": "17",
+        "PTS": "0",
+        "REB": "5",
+        "AST": "1"
       }
     },
     {
-      "date": "2026-11-22T01:00:00.000+00:00",
-      "opponent": "MIN",
+      "date": "2026-11-21T00:00:00.000+00:00",
+      "opponent": "ATL",
       "at_vs": "@",
       "result": "L",
-      "score": "104-95",
+      "score": "111-97",
       "stats": {
-        "MIN": "30",
-        "PTS": "9",
-        "REB": "5",
-        "AST": "5"
-      }
-    },
-    {
-      "date": "2026-11-20T01:00:00.000+00:00",
-      "opponent": "GS",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "126-98",
-      "stats": {
-        "MIN": "27",
-        "PTS": "9",
+        "MIN": "13",
+        "PTS": "4",
         "REB": "2",
-        "AST": "11"
+        "AST": "1"
       }
     },
     {
-      "date": "2026-11-19T00:00:00.000+00:00",
-      "opponent": "CLE",
+      "date": "2026-11-18T04:00:00.000+00:00",
+      "opponent": "LAL",
       "at_vs": "@",
-      "result": "W",
-      "score": "124-121",
+      "result": "L",
+      "score": "118-114 OT",
       "stats": {
-        "MIN": "29",
-        "PTS": "26",
+        "MIN": "5",
+        "PTS": "0",
         "REB": "1",
-        "AST": "7"
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-15T21:30:00.000+00:00",
+      "opponent": "LAC",
+      "at_vs": "@",
+      "result": "L",
+      "score": "113-105",
+      "stats": {
+        "MIN": "5",
+        "PTS": "0",
+        "REB": "2",
+        "AST": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Cam+Spencer+NBA+highlights",
-    "videos": []
+    "search_url": "https://www.youtube.com/results?search_query=Tidjane+Salaun+NBA+highlights",
+    "videos": [
+      {
+        "id": "eaE0bMSuAgk",
+        "title": "Tidjane Salaun 13 Points, 4 Rebs, 3 Threes vs Knicks I 25-26 NBA Season"
+      },
+      {
+        "id": "UM2uF9ocH58",
+        "title": "Tidjane Salaun CAREER-HIGH 21 Points, 5/6 Threes, 3 Rebs vs Raptors I 25-26 NBA Season"
+      },
+      {
+        "id": "0U4kE1jKqas",
+        "title": "Tidjane Salaun 13 pts 2 threes 4 rebs vs Celtics 26/27 season"
+      }
+    ]
   },
   "news": [
     {
-      "headline": "Cam Spencer somehow gets the and-1 to fall",
-      "url": "https://www.espn.com/video/clip/_/id/50578370/cam-spencer-somehow-gets-1-fall"
+      "headline": "Tidjane Salaun drops defender on way to wild poster slam",
+      "url": "https://www.espn.com/video/clip/_/id/50545208/tidjane-salaun-drops-defender-way-wild-poster-slam"
     },
     {
-      "headline": "Cam Spencer fights off defender for and-1",
-      "url": "https://www.espn.com/video/clip/_/id/50558084/cam-spencer-fights-defender-1"
+      "headline": "Tidjane Salaun gets the and-1 to fall",
+      "url": "https://www.espn.com/video/clip/_/id/50437293/tidjane-salaun-gets-1-fall"
     },
     {
-      "headline": "Thursday's fantasy hoops adds, NBA bets to make: Spencer, Champagnie worth playing",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50446164/fantasy-basketball-tips-nba-betting-picks-today"
+      "headline": "Tidjane Salaun rocks the rim with powerful jam",
+      "url": "https://www.espn.com/video/clip/_/id/50341895/tidjane-salaun-rocks-rim-powerful-jam"
     }
   ]
 }
