@@ -1,0 +1,183 @@
+{
+  "date": "2026-11-30",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4685246",
+    "name": "Kaytron Allen",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685246.png",
+    "jersey": "#30",
+    "position": "Running Back",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4685246/kaytron-allen"
+  },
+  "team": {
+    "name": "Miami Dolphins",
+    "abbreviation": "MIA",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+    "color": "008e97"
+  },
+  "facts": {
+    "Age": 23,
+    "Height": "5' 11\"",
+    "Weight": "217 lbs",
+    "From": "Norfolk, VA",
+    "College": "Penn State",
+    "Draft": "2026: Rd 6, Pk 187 (WSH)",
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Kaytron Lamont Allen (born January 8, 2003), nicknamed \"Fatman\", is an American professional football running back for the Miami Dolphins of the National Football League (NFL). He played college football for the Penn State Nittany Lions, finishing as their all-time leader in rushing yards, and was selected by the Washington Commanders in the sixth round of the 2026 NFL draft."
+      },
+      {
+        "heading": "Early life",
+        "text": "Allen was born on January 8, 2003, in Norfolk, Virginia. He initially attended Norview High School and rushed for 1,465 yards and 16 touchdowns as a freshman before transferring to IMG Academy in Bradenton, Florida. Allen rushed for 1,097 yards and 16 touchdowns on 135 carries in his first season at IMG. He rushed for 515 yards and nine touchdowns in seven games during his junior season. Allen rushed for over 1,400 yards and scored 27 touchdowns as a senior. Allen was rated a four-star recruit and committed to play college football at Penn State over offers from Alabama, Maryland, Tennessee, USC, Georgia, Ohio State, Florida, Texas, and Miami."
+      },
+      {
+        "heading": "College career",
+        "text": "Allen joined the Penn State Nittany Lions as an early enrollee in January 2022. He entered his freshman season as the Nittany Lions' third running back. Allen was named the Big Ten Freshman of the Week after rushing for 111 yards and one touchdown on 13 carries in a 33–14 win over Central Michigan. Allen finished his Penn State career as their all-time leader in rushing yards with 4,180."
+      },
+      {
+        "heading": "Lately",
+        "text": "Allen was selected by the Washington Commanders in the sixth round with the 187th overall pick of the 2026 NFL draft, signing his four-year rookie contract on May 8, 2026. In the fourth quarter of the Week 2 game against the Dallas Cowboys, he collided in a helmet-to-helmet hit into his own teammate, guard Sam Cosmi, which resulted in Cosmi leaving the game with a concussion. On October 8, Allen was waived. On October 9, 2026, the Miami Dolphins claimed Allen off waivers. Allen recorded his first career reception during a Week 9 matchup against the Detroit Lions on a successful fake punt attempt."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Allen prefers to be called by the nickname Fatman, which began in childhood."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Kaytron_Allen",
+    "title": "Kaytron Allen"
+  },
+  "stats": {
+    "labels": [
+      "CAR",
+      "YDS",
+      "AVG",
+      "TD",
+      "REC"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "14",
+          "40",
+          "2.9",
+          "0",
+          "2"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "14",
+          "40",
+          "2.9",
+          "0",
+          "2"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-11-22T18:00:00.000+00:00",
+      "opponent": "BUF",
+      "at_vs": "@",
+      "result": "L",
+      "score": "26-9",
+      "stats": {
+        "CAR": "0",
+        "YDS": "0",
+        "TD": "0",
+        "REC": "0"
+      }
+    },
+    {
+      "date": "2026-11-15T18:00:00.000+00:00",
+      "opponent": "IND",
+      "at_vs": "@",
+      "result": "L",
+      "score": "24-22",
+      "stats": {
+        "CAR": "1",
+        "YDS": "0",
+        "TD": "0",
+        "REC": "1"
+      }
+    },
+    {
+      "date": "2026-11-08T18:00:00.000+00:00",
+      "opponent": "DET",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "19-9",
+      "stats": {
+        "CAR": "1",
+        "YDS": "-1",
+        "TD": "0",
+        "REC": "1"
+      }
+    },
+    {
+      "date": "2026-11-01T21:25:00.000+00:00",
+      "opponent": "NE",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "24-19",
+      "stats": {
+        "CAR": "0",
+        "YDS": "0",
+        "TD": "0",
+        "REC": "0"
+      }
+    },
+    {
+      "date": "2026-10-25T17:00:00.000+00:00",
+      "opponent": "NYJ",
+      "at_vs": "@",
+      "result": "W",
+      "score": "28-25",
+      "stats": {
+        "CAR": "0",
+        "YDS": "0",
+        "TD": "0",
+        "REC": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Kaytron+Allen+NFL+highlights",
+    "videos": [
+      {
+        "id": "CjclcH1EGLY",
+        "title": "Kaytron Allen Highlights 🔥 | Welcome to the Dolphins"
+      },
+      {
+        "id": "Lx9QzOlfbCQ",
+        "title": "Kaytron Allen 2025 CFB Game Highlights vs Nebraska"
+      },
+      {
+        "id": "VIiUD7qQpA0",
+        "title": "Kaytron Allen Preseason Highlights | Every Play"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Kaytron Allen runs for 15-yard rushing touchdown",
+      "url": "https://www.espn.com/video/clip?id=47141320"
+    },
+    {
+      "headline": "Kaytron Allen passes Evan Royster for Penn State rushing record",
+      "url": "https://www.espn.com/college-football/story/_/id/47068412/kaytron-allen-passes-evan-royster-penn-state-rushing-record"
+    },
+    {
+      "headline": "Kaytron Allen walks it in for another Penn State TD",
+      "url": "https://www.espn.com/video/clip?id=46979996"
+    }
+  ]
+}
