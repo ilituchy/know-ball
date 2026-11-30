@@ -31,6 +31,7 @@ class Sport:
     # ESPN leaves draft blank for some drafted baseball players, so a blank
     # only means "undrafted" where its draft data is complete.
     blank_draft_means_undrafted: bool = True
+    mlb_photo_fallback: bool = False  # ESPN lacks headshots for many prospects
 
     def view_for(self, labels: list[str]) -> StatView | None:
         return next((v for v in self.views if v.key in labels[:2]), None)
@@ -117,6 +118,7 @@ SPORTS = {
         espn_path="baseball/mlb",
         wiki_keyword="baseball",
         blank_draft_means_undrafted=False,
+        mlb_photo_fallback=True,
         fame_words=(
             "All-Star",
             "Gold Glove",

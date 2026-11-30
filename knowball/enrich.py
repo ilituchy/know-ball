@@ -12,6 +12,8 @@ import urllib.parse
 from .http import get_json, get_text
 
 WIKI = "https://en.wikipedia.org/w/api.php"
+MLB_STATS = "https://statsapi.mlb.com/api/v1"
+MLB_PHOTOS = "https://img.mlbstatic.com/mlb-photos/image/upload/w_426,q_auto:best/v1/people"
 MAX_SECTION_CHARS = 700
 BACKGROUND_SECTIONS = ("early", "high school", "college", "personal")
 SUFFIXES = ("jr", "sr", "ii", "iii", "iv", "v")
@@ -108,6 +110,26 @@ def paragraphs_of(text: str) -> list[str]:
     """Paragraphs of a section, dropping any === subheadings ==="""
     lines = (line.strip() for line in text.split("\n"))
     return [ln for ln in lines if ln and not ln.startswith("=")]
+
+
+def mlb_headshot(name: str, birth_date: str | None) -> str | None:
+    """MLB's own photo, for prospects ESPN has no headshot for.
+
+    MLB's search returns everyone with the name, so the birth date picks the
+    right one. Without a birth date, only an unambiguous name is trusted.
+    """
+    query = urllib.parse.urlencode({"names": name, "sportIds": "1,11,12,13,14,16"})
+    people = get_json(f"{MLB_STATS}/people/search?{query}").get("people") or []
+    if birth_date:
+        people = [p for p in people if p.get("birthDate") == birth_date]
+    if len(people) != 1:
+        return None
+    url = f"{MLB_PHOTOS}/{people[0]['id']}/headshot/67/current"
+    try:
+        get_text(url, retries=1)  # 404 when MLB has no photo either
+    except Exception:
+        return None
+    return url
 
 
 def youtube_search_url(query: str) -> str:

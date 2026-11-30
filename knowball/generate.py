@@ -67,6 +67,9 @@ def build(sport: Sport, day: dt.date, used: set[str]) -> dict:
     bio = espn.athlete(sport, player["id"])
     name = player["fullName"]
     view = sport.view_for(espn.stat_labels(ov))
+    headshot = (bio.get("headshot") or {}).get("href")
+    if not headshot and sport.mlb_photo_fallback:
+        headshot = enrich.mlb_headshot(name, (player.get("dateOfBirth") or "")[:10] or None)
     season = (bio.get("statsSummary") or {}).get("displayName") or ""
     college = (player.get("college") or {}).get("name")
     logos = team.get("logos") or [{}]
@@ -77,7 +80,7 @@ def build(sport: Sport, day: dt.date, used: set[str]) -> dict:
         "player": {
             "id": player["id"],
             "name": name,
-            "headshot": (bio.get("headshot") or {}).get("href"),
+            "headshot": headshot,
             "jersey": bio.get("displayJersey"),
             "position": (bio.get("position") or {}).get("displayName"),
             "espn_url": ((player.get("links") or [{}])[0]).get("href"),

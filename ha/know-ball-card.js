@@ -26,6 +26,7 @@ const STYLE = `
   .tile:hover { filter: brightness(1.12); }
   .tile:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; }
   .tile img { width: min(82%, 300px); align-self: center; display: block; margin-top: 12px; }
+  .tile img.fallback, .shot.fallback { width: min(40%, 140px); padding: 28px 0; }
   .tile .info { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 14px 18px 18px;
     border-top: 1px solid var(--divider-color); }
   .tile .name { font-size: 26px; font-weight: 700; line-height: 1.15; margin: 3px 0; color: var(--primary-text-color); }
@@ -89,6 +90,14 @@ const teaser = (d) => {
     text += ` ${more}`;
   }
   return text;
+};
+// The player's photo, or the team logo when there is none or it fails to load.
+const photo = (d, cls) => {
+  const shot = safeUrl(d.player?.headshot);
+  const logo = safeUrl(d.team?.logo);
+  if (!shot) return logo ? `<img class="${cls} fallback" src="${logo}" alt="">` : "";
+  const swap = logo ? ` onerror="this.onerror=null;this.src='${logo}';this.classList.add('fallback')"` : "";
+  return `<img class="${cls}" src="${shot}" alt=""${swap}>`;
 };
 const TILE_FACTS = ["Age", "Height", "From", "College", "Draft"];
 const TILE_STATS = 5;
@@ -164,7 +173,7 @@ class KnowBallCard extends HTMLElement {
       if (!d) return `<div class="tile off">${esc(sport.toUpperCase())}: today's player didn't load.</div>`;
       return `<button class="tile" data-open="${esc(sport)}" style="--kb-team:${teamColor(d)}"
           aria-label="${esc(d.league)}: ${esc(d.player?.name)}">
-        ${safeUrl(d.player?.headshot) ? `<img src="${safeUrl(d.player.headshot)}" alt="">` : ""}
+        ${photo(d, "")}
         <div class="info">
           <div class="eyebrow">${esc(d.league)}</div>
           <div>
@@ -207,7 +216,7 @@ class KnowBallCard extends HTMLElement {
         <button class="back" data-back aria-label="Back to all leagues">← All leagues</button>
         <div class="hero">
           ${safeUrl(d.team?.logo) ? `<img class="logo" src="${safeUrl(d.team.logo)}" alt="">` : ""}
-          ${safeUrl(d.player?.headshot) ? `<img class="shot" src="${safeUrl(d.player.headshot)}" alt="">` : ""}
+          ${photo(d, "shot")}
           <div class="who">
             <div class="eyebrow" style="padding-right:48px">${esc(d.league)} · ${esc(niceDate(d.date))}</div>
             <h1>${esc(d.player?.name)}</h1>
