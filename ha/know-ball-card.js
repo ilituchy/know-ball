@@ -84,10 +84,12 @@ const TEASER_CHARS = 220;
 const teaser = (d) => {
   const [intro, ...rest] = (d.background?.sections || []).map((s) => s.text || "");
   if (!intro) return "";
-  let text = intro.replace(/^.{40,}?[a-z)]\. (?=[A-Z])/, "") || intro;
+  const afterFirst = intro.replace(/^.{40,}?[a-z)]\. (?=[A-Z])/, "");
+  // A one-sentence intro is all name and team, so start from the next section.
+  let text = afterFirst !== intro ? afterFirst : rest.length ? "" : intro;
   for (const more of rest) {
     if (text.length >= TEASER_CHARS) break;
-    text += ` ${more}`;
+    text = `${text} ${more}`.trim();
   }
   return text;
 };
