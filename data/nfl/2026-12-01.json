@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-01",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4629149",
+    "name": "Tyrion Ingram-Dawkins",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4629149.png",
+    "jersey": "#90",
+    "position": "Defensive End",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4629149/tyrion-ingram-dawkins"
+  },
+  "team": {
+    "name": "Minnesota Vikings",
+    "abbreviation": "MIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+    "color": "4f2683"
+  },
+  "facts": {
+    "Age": 23,
+    "Height": "6' 5\"",
+    "Weight": "290 lbs",
+    "From": "Gaffney, SC",
+    "College": "Georgia",
+    "Draft": "2025: Rd 5, Pk 139 (MIN)",
+    "Experience": "2nd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Tyrion Lamar Ingram-Dawkins (born June 26, 2003) is an American professional football defensive end for the Minnesota Vikings of the National Football League (NFL). He played college football for the Georgia Bulldogs and was selected by the Vikings in the fifth round of the 2025 NFL draft."
+      },
+      {
+        "heading": "Early life",
+        "text": "Ingram-Dawkins attended Gaffney High School in Gaffney, South Carolina. As a senior, he recorded 31 tackles and seven sacks, being named the 2020 South Carolina Mr. Football. He was selected to play in the 2021 All-American Bowl. A four-star recruit and the top ranked recruit from South Carolina, Ingram-Dawkins committed to play college football at the University of Georgia."
+      },
+      {
+        "heading": "College career",
+        "text": "After redshirting in 2021, Ingram-Dawkins played in 14 games and totaled ten tackles in 2022. During the 2023 season, he underwent foot surgery, limiting his playing time. The following season, Ingram-Dawkins playing time increased, being named the co-SEC defensive lineman of the week after recording three tackles, including two tackles for loss, and a sack against Kentucky."
+      },
+      {
+        "heading": "Lately",
+        "text": "Ingram-Dawkins was selected by the Minnesota Vikings with the 139th pick in the fifth round of the 2025 NFL draft."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Tyrion_Ingram-Dawkins",
+    "title": "Tyrion Ingram-Dawkins"
+  },
+  "stats": {
+    "labels": [
+      "TOT",
+      "SOLO",
+      "SACK",
+      "FF",
+      "INT",
+      "PD"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "19",
+          "5",
+          "1",
+          "0",
+          "0",
+          "2"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "31",
+          "11",
+          "2",
+          "0",
+          "0",
+          "3"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-11-29T18:00:00.000+00:00",
+      "opponent": "ATL",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "28-14",
+      "stats": {
+        "TOT": "3",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-23T01:20:00.000+00:00",
+      "opponent": "SF",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "35-10",
+      "stats": {
+        "TOT": "1",
+        "SOLO": "1",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-10T01:15:00.000+00:00",
+      "opponent": "BUF",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "23-6",
+      "stats": {
+        "TOT": "5",
+        "SOLO": "0",
+        "SACK": "0.5",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-01T18:00:00.000+00:00",
+      "opponent": "DET",
+      "at_vs": "@",
+      "result": "L",
+      "score": "19-15",
+      "stats": {
+        "TOT": "3",
+        "SOLO": "0",
+        "SACK": "0.5",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-10-25T17:00:00.000+00:00",
+      "opponent": "IND",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "16-10",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Tyrion+Ingram-Dawkins+NFL+highlights",
+    "videos": []
+  },
+  "news": [
+    {
+      "headline": "Georgia's Ingram-Dawkins cited for speeding, arrested on warrant",
+      "url": "https://www.espn.com/college-football/story/_/id/38091202/georgia-ingram-dawkins-cited-speeding-arrested-warrant"
+    }
+  ]
+}
