@@ -1,47 +1,55 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "sport": "nba",
   "league": "NBA",
   "player": {
-    "id": "5211176",
-    "name": "Tidjane Salaun",
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5211176.png",
-    "jersey": "#31",
+    "id": "4712863",
+    "name": "Mouhamed Gueye",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4712863.png",
+    "jersey": "#18",
     "position": "Forward",
-    "espn_url": "https://www.espn.com/nba/player/_/id/5211176/tidjane-salaun"
+    "espn_url": "https://www.espn.com/nba/player/_/id/4712863/mouhamed-gueye"
   },
   "team": {
-    "name": "Charlotte Hornets",
-    "abbreviation": "CHA",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-    "color": "008ca8"
+    "name": "Atlanta Hawks",
+    "abbreviation": "ATL",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+    "color": "c8102e"
   },
   "facts": {
-    "Age": 21,
-    "Height": "6' 10\"",
-    "Weight": "207 lbs",
-    "From": "Paris, France",
-    "College": null,
-    "Draft": "2024: Rd 1, Pk 6 (CHA)",
-    "Experience": "3rd Season"
+    "Age": 24,
+    "Height": "6' 11\"",
+    "Weight": "210 lbs",
+    "From": "Dakar, Senegal",
+    "College": "Washington State",
+    "Draft": "2023: Rd 2, Pk 39 (CHA)",
+    "Experience": "4th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Tidjane Abdoul Salaün (French: [tidʒan salœ̃]; born 10 August 2005) is a French professional basketball player for the Charlotte Hornets of the National Basketball Association (NBA). He previously played for Cholet Basket of the LNB  Pro A."
+        "text": "Mouhamed Gueye ( GAY; born 9 November 2002) is a Senegalese professional basketball player for the Atlanta Hawks of the National Basketball Association (NBA). He moved to the United States as a teenager to play high school basketball at Prolific Prep. Gueye played college basketball for the Washington State Cougars and was named to the All-Pac-12 first-team as a sophomore in 2023. He was selected as the 39th overall pick in the 2023 NBA draft by the Charlotte Hornets, but was traded to the Atlanta Hawks on draft night."
+      },
+      {
+        "heading": "Early life",
+        "text": "Gueye was raised in Dakar, Senegal, as the youngest of four siblings in a sporting family. He has cousins who have played for the national basketball team and who played professionally in Europe. Gueye grew up playing soccer but was encouraged by his mother to play basketball because of his height. He credits watching his older brother play basketball as an early influence."
+      },
+      {
+        "heading": "High school career",
+        "text": "Gueye's personal coach, Mamadou Cisse, connected him with Philippe Doherty, the head coach of Prolific Prep in Napa, California. At age 16, he moved from Dakar to the United States to enroll at Prolific Prep. Gueye had never played organized basketball before playing at Prolific Prep. Gueye emerged as a four-star recruit and a top-50 recruit in the country. He completed his academic requirements early and reclassified to the 2021 class before he committed to play for the Washington State Cougars over several other high-major offers."
+      },
+      {
+        "heading": "College career",
+        "text": "Gueye averaged 7.4 points, 5.2 rebounds and .5 assists per game during his freshman season with the Cougars in 2021–22. He was selected to the Pac-12 all-freshman team. Gueye declared for the 2022 NBA draft, but withdrew after receiving feedback from NBA teams. He also tested the transfer portal but elected to return to the Cougars for his sophomore season. Gueye's role with the Cougars increased during the 2022–23 season following the departure of key pieces of their front-court. He also played primarily as a center instead of his natural power forward position."
       },
       {
         "heading": "Lately",
-        "text": "On 25 April 2024, Salaün announced that he had declared for the 2024 NBA draft; his entry was confirmed by the NBA on 2 May. On 26 June 2024, Salaün was selected with the sixth overall pick by the Charlotte Hornets in the 2024 NBA draft. He was picked alongside fellow Frenchmen Zaccharie Risacher (drafted by the Atlanta Hawks with the first overall pick) and Alex Sarr (drafted by the Washington Wizards with the second pick), making France the first foreign nation to have at least three native players picked in the top 10 spots of any NBA draft. He was the second youngest player from his draft class. On 3 July 2024, he signed with the Hornets."
-      },
-      {
-        "heading": "Personal life",
-        "text": "Salaün's parents both played basketball. His sister, Janelle Salaün, played in the EuroLeague Women and for the France women's national team. She now plays for the Golden State Valkyries WNBA team.  He is of Guadeloupean descent."
+        "text": "On 8 November 2025, Gueye recorded a career-high 21 points with seven rebounds and seven assists in a 122–102 victory over the Los Angeles Lakers. On 9 February 2026, Gueye was ejected from a game against the Minnesota Timberwolves after being involved in an altercation with Naz Reid early in the fourth quarter. He and Reid were both subsequently fined $35,000 for the incident. On 15 July 2026, it was announced that Gueye would be sidelined for three–to–four months after undergoing surgery to repair a fractured left foot."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Tidjane_Sala%C3%BCn",
-    "title": "Tidjane Salaün"
+    "url": "https://en.wikipedia.org/wiki/Mouhamed_Gueye",
+    "title": "Mouhamed Gueye"
   },
   "stats": {
     "labels": [
@@ -55,127 +63,127 @@
     ],
     "rows": [
       {
-        "name": "2026-27",
+        "name": "2025-26",
         "values": [
-          "16",
-          "13.4",
-          "4.9",
-          "3.1",
-          "0.2",
-          "42.2",
-          "34.1"
+          "77",
+          "15.3",
+          "4.4",
+          "3.6",
+          "0.9",
+          "45.2",
+          "30.8"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "113",
-          "18.0",
-          "5.8",
-          "4.2",
+          "116",
+          "15.4",
+          "4.9",
+          "3.8",
           "0.9",
-          "38.9",
-          "32.8"
+          "43.6",
+          "29.1"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-11-26T00:00:00.000+00:00",
-      "opponent": "CHI",
+      "date": "2026-04-30T23:00:00.000+00:00",
+      "opponent": "NY",
       "at_vs": "vs",
       "result": "L",
-      "score": "107-105",
+      "score": "140-89",
       "stats": {
-        "MIN": "8",
-        "PTS": "4",
-        "REB": "1",
+        "MIN": "9",
+        "PTS": "2",
+        "REB": "2",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-04-29T00:00:00.000+00:00",
+      "opponent": "NY",
+      "at_vs": "@",
+      "result": "L",
+      "score": "126-97",
+      "stats": {
+        "MIN": "5",
+        "PTS": "0",
+        "REB": "0",
         "AST": "0"
       }
     },
     {
-      "date": "2026-11-24T00:00:00.000+00:00",
-      "opponent": "MEM",
+      "date": "2026-04-25T22:00:00.000+00:00",
+      "opponent": "NY",
       "at_vs": "vs",
       "result": "L",
-      "score": "117-111",
+      "score": "114-98",
       "stats": {
-        "MIN": "17",
+        "MIN": "11",
         "PTS": "0",
-        "REB": "5",
-        "AST": "1"
-      }
-    },
-    {
-      "date": "2026-11-21T00:00:00.000+00:00",
-      "opponent": "ATL",
-      "at_vs": "@",
-      "result": "L",
-      "score": "111-97",
-      "stats": {
-        "MIN": "13",
-        "PTS": "4",
-        "REB": "2",
-        "AST": "1"
-      }
-    },
-    {
-      "date": "2026-11-18T04:00:00.000+00:00",
-      "opponent": "LAL",
-      "at_vs": "@",
-      "result": "L",
-      "score": "118-114 OT",
-      "stats": {
-        "MIN": "5",
-        "PTS": "0",
-        "REB": "1",
+        "REB": "4",
         "AST": "0"
       }
     },
     {
-      "date": "2026-11-15T21:30:00.000+00:00",
-      "opponent": "LAC",
+      "date": "2026-04-23T23:00:00.000+00:00",
+      "opponent": "NY",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "109-108",
+      "stats": {
+        "MIN": "11",
+        "PTS": "5",
+        "REB": "1",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-04-21T00:00:00.000+00:00",
+      "opponent": "NY",
       "at_vs": "@",
-      "result": "L",
-      "score": "113-105",
+      "result": "W",
+      "score": "107-106",
       "stats": {
         "MIN": "5",
         "PTS": "0",
-        "REB": "2",
+        "REB": "0",
         "AST": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Tidjane+Salaun+NBA+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Mouhamed+Gueye+NBA+highlights",
     "videos": [
       {
-        "id": "eaE0bMSuAgk",
-        "title": "Tidjane Salaun 13 Points, 4 Rebs, 3 Threes vs Knicks I 25-26 NBA Season"
+        "id": "9JnPLHr97Gg",
+        "title": "Mouhamed Gueye - 21 Points, 7 Assists, 7 Rebounds vs Lakers - 2025-26 Regular Season"
       },
       {
-        "id": "UM2uF9ocH58",
-        "title": "Tidjane Salaun CAREER-HIGH 21 Points, 5/6 Threes, 3 Rebs vs Raptors I 25-26 NBA Season"
+        "id": "glsoRiK0mUk",
+        "title": "Mo Gueye DOMINATES with 21 points, 7 rebounds, 7 assists in Hawks Win over Lakers"
       },
       {
-        "id": "0U4kE1jKqas",
-        "title": "Tidjane Salaun 13 pts 2 threes 4 rebs vs Celtics 26/27 season"
+        "id": "0djFzEtjXes",
+        "title": "Mouhamed Gueye 2025-26 ALL Dunks"
       }
     ]
   },
   "news": [
     {
-      "headline": "Tidjane Salaun drops defender on way to wild poster slam",
-      "url": "https://www.espn.com/video/clip/_/id/50545208/tidjane-salaun-drops-defender-way-wild-poster-slam"
+      "headline": "Hawks' Gueye has foot surgery, could miss start of '26-27 season",
+      "url": "https://www.espn.com/nba/story/_/id/49371844/hawks-gueye-foot-surgery-miss-start-26-27-season"
     },
     {
-      "headline": "Tidjane Salaun gets the and-1 to fall",
-      "url": "https://www.espn.com/video/clip/_/id/50437293/tidjane-salaun-gets-1-fall"
+      "headline": "NBA fines Hawks' Mouhamed Gueye, Timberwolves' Naz Reid",
+      "url": "https://www.espn.com/nba/story/_/id/47900940/nba-fines-hawks-mouhamed-gueye-timberwolves-naz-reid"
     },
     {
-      "headline": "Tidjane Salaun rocks the rim with powerful jam",
-      "url": "https://www.espn.com/video/clip/_/id/50341895/tidjane-salaun-rocks-rim-powerful-jam"
+      "headline": "Naz Reid, Mouhamed Gueye tossed after altercation late in game",
+      "url": "https://www.espn.com/nba/story/_/id/47883208/naz-reid-mouhamed-gueye-tossed-altercation-late-game"
     }
   ]
 }
