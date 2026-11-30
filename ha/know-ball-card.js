@@ -25,8 +25,11 @@ const STYLE = `
     border-top: 4px solid var(--kb-team); }
   .tile:hover { filter: brightness(1.12); }
   .tile:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; }
+  /* ESPN's cutouts are wide and MLB's photos are tall portraits: crop both to
+     ESPN's shape so every tile lines up. */
+  .tile img, .shot { aspect-ratio: 600 / 436; object-fit: cover; object-position: center top; }
   .tile img { width: min(82%, 300px); align-self: center; display: block; margin-top: 12px; }
-  .tile img.fallback, .shot.fallback { width: min(40%, 140px); padding: 28px 0; }
+  .tile img.fallback, .shot.fallback { aspect-ratio: auto; object-fit: contain; width: min(40%, 140px); padding: 28px 0; }
   .tile .info { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 14px 18px 18px;
     border-top: 1px solid var(--divider-color); }
   .tile .name { font-size: 26px; font-weight: 700; line-height: 1.15; margin: 3px 0; color: var(--primary-text-color); }
