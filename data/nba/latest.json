@@ -1,55 +1,47 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "sport": "nba",
   "league": "NBA",
   "player": {
-    "id": "4712863",
-    "name": "Mouhamed Gueye",
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4712863.png",
-    "jersey": "#18",
-    "position": "Forward",
-    "espn_url": "https://www.espn.com/nba/player/_/id/4712863/mouhamed-gueye"
+    "id": "5175647",
+    "name": "Hugo Gonzalez",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5175647.png",
+    "jersey": "#28",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nba/player/_/id/5175647/hugo-gonzalez"
   },
   "team": {
-    "name": "Atlanta Hawks",
-    "abbreviation": "ATL",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-    "color": "c8102e"
+    "name": "Boston Celtics",
+    "abbreviation": "BOS",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+    "color": "008348"
   },
   "facts": {
-    "Age": 24,
-    "Height": "6' 11\"",
-    "Weight": "210 lbs",
-    "From": "Dakar, Senegal",
-    "College": "Washington State",
-    "Draft": "2023: Rd 2, Pk 39 (CHA)",
-    "Experience": "4th Season"
+    "Age": 20,
+    "Height": "6' 6\"",
+    "Weight": "205 lbs",
+    "From": "Madrid, Spain",
+    "College": null,
+    "Draft": "2025: Rd 1, Pk 28 (BOS)",
+    "Experience": "2nd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Mouhamed Gueye ( GAY; born 9 November 2002) is a Senegalese professional basketball player for the Atlanta Hawks of the National Basketball Association (NBA). He moved to the United States as a teenager to play high school basketball at Prolific Prep. Gueye played college basketball for the Washington State Cougars and was named to the All-Pac-12 first-team as a sophomore in 2023. He was selected as the 39th overall pick in the 2023 NBA draft by the Charlotte Hornets, but was traded to the Atlanta Hawks on draft night."
+        "text": "Hugo González Peña (born 5 February 2006) is a Spanish professional basketball player for the Boston Celtics of the National Basketball Association (NBA)."
       },
       {
-        "heading": "Early life",
-        "text": "Gueye was raised in Dakar, Senegal, as the youngest of four siblings in a sporting family. He has cousins who have played for the national basketball team and who played professionally in Europe. Gueye grew up playing soccer but was encouraged by his mother to play basketball because of his height. He credits watching his older brother play basketball as an early influence."
-      },
-      {
-        "heading": "High school career",
-        "text": "Gueye's personal coach, Mamadou Cisse, connected him with Philippe Doherty, the head coach of Prolific Prep in Napa, California. At age 16, he moved from Dakar to the United States to enroll at Prolific Prep. Gueye had never played organized basketball before playing at Prolific Prep. Gueye emerged as a four-star recruit and a top-50 recruit in the country. He completed his academic requirements early and reclassified to the 2021 class before he committed to play for the Washington State Cougars over several other high-major offers."
-      },
-      {
-        "heading": "College career",
-        "text": "Gueye averaged 7.4 points, 5.2 rebounds and .5 assists per game during his freshman season with the Cougars in 2021–22. He was selected to the Pac-12 all-freshman team. Gueye declared for the 2022 NBA draft, but withdrew after receiving feedback from NBA teams. He also tested the transfer portal but elected to return to the Cougars for his sophomore season. Gueye's role with the Cougars increased during the 2022–23 season following the departure of key pieces of their front-court. He also played primarily as a center instead of his natural power forward position."
+        "heading": "Early life and career",
+        "text": "González was born in Madrid to parents who both played professional basketball in Spain. He began playing basketball at age nine with an academy in San Agustín del Guadalix, where his father, Paco, had played near the end of his career. González spent three years with the academy before joining Real Madrid's youth system in the 2017–18 season. González progressed through Real Madrid's academy and played for its junior and reserve teams while beginning to make appearances for the senior team. In 2023, he helped Real Madrid's under-18 team win the Euroleague Basketball Next Generation Tournament."
       },
       {
         "heading": "Lately",
-        "text": "On 8 November 2025, Gueye recorded a career-high 21 points with seven rebounds and seven assists in a 122–102 victory over the Los Angeles Lakers. On 9 February 2026, Gueye was ejected from a game against the Minnesota Timberwolves after being involved in an altercation with Naz Reid early in the fourth quarter. He and Reid were both subsequently fined $35,000 for the incident. On 15 July 2026, it was announced that Gueye would be sidelined for three–to–four months after undergoing surgery to repair a fractured left foot."
+        "text": "On 20 December, González recorded his first NBA double-double, finishing with 10 points, 10 rebounds, two steals and one block in a 112–96 victory over the Toronto Raptors. On 23 January 2026, he made a corner three-pointer with four-tenths of a second remaining in the first overtime period to force a second overtime against the Brooklyn Nets. Boston won the game 130–126. On 2 March, González recorded career highs of 18 points and 16 rebounds, along with three steals and two blocks, in a 108–81 victory over the Milwaukee Bucks. He finished his rookie regular season averaging 3.9 points and 3.3 rebounds over 74 games, including three starts."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Mouhamed_Gueye",
-    "title": "Mouhamed Gueye"
+    "url": "https://en.wikipedia.org/wiki/Hugo_Gonz%C3%A1lez_(basketball)",
+    "title": "Hugo González (basketball)"
   },
   "stats": {
     "labels": [
@@ -63,127 +55,127 @@
     ],
     "rows": [
       {
-        "name": "2025-26",
+        "name": "2026-27",
         "values": [
-          "77",
-          "15.3",
-          "4.4",
-          "3.6",
-          "0.9",
-          "45.2",
-          "30.8"
+          "20",
+          "13.7",
+          "4.0",
+          "2.6",
+          "0.6",
+          "40.8",
+          "25.0"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "116",
-          "15.4",
-          "4.9",
-          "3.8",
-          "0.9",
-          "43.6",
-          "29.1"
+          "94",
+          "14.4",
+          "3.9",
+          "3.2",
+          "0.6",
+          "46.1",
+          "33.1"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-04-30T23:00:00.000+00:00",
-      "opponent": "NY",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "140-89",
-      "stats": {
-        "MIN": "9",
-        "PTS": "2",
-        "REB": "2",
-        "AST": "2"
-      }
-    },
-    {
-      "date": "2026-04-29T00:00:00.000+00:00",
-      "opponent": "NY",
+      "date": "2026-11-29T21:00:00.000+00:00",
+      "opponent": "SA",
       "at_vs": "@",
       "result": "L",
-      "score": "126-97",
+      "score": "126-105",
       "stats": {
-        "MIN": "5",
+        "MIN": "17",
         "PTS": "0",
         "REB": "0",
-        "AST": "0"
-      }
-    },
-    {
-      "date": "2026-04-25T22:00:00.000+00:00",
-      "opponent": "NY",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "114-98",
-      "stats": {
-        "MIN": "11",
-        "PTS": "0",
-        "REB": "4",
-        "AST": "0"
-      }
-    },
-    {
-      "date": "2026-04-23T23:00:00.000+00:00",
-      "opponent": "NY",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "109-108",
-      "stats": {
-        "MIN": "11",
-        "PTS": "5",
-        "REB": "1",
         "AST": "1"
       }
     },
     {
-      "date": "2026-04-21T00:00:00.000+00:00",
-      "opponent": "NY",
+      "date": "2026-11-28T01:00:00.000+00:00",
+      "opponent": "ATL",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "87-86",
+      "stats": {
+        "MIN": "16",
+        "PTS": "9",
+        "REB": "3",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-11-25T01:00:00.000+00:00",
+      "opponent": "WSH",
       "at_vs": "@",
       "result": "W",
-      "score": "107-106",
+      "score": "131-116",
       "stats": {
-        "MIN": "5",
+        "MIN": "9",
         "PTS": "0",
-        "REB": "0",
+        "REB": "5",
         "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-23T01:30:00.000+00:00",
+      "opponent": "GS",
+      "at_vs": "@",
+      "result": "L",
+      "score": "88-87",
+      "stats": {
+        "MIN": "22",
+        "PTS": "6",
+        "REB": "2",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-22T03:00:00.000+00:00",
+      "opponent": "SAC",
+      "at_vs": "@",
+      "result": "L",
+      "score": "97-96",
+      "stats": {
+        "MIN": "17",
+        "PTS": "5",
+        "REB": "4",
+        "AST": "1"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Mouhamed+Gueye+NBA+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Hugo+Gonzalez+NBA+highlights",
     "videos": [
       {
-        "id": "9JnPLHr97Gg",
-        "title": "Mouhamed Gueye - 21 Points, 7 Assists, 7 Rebounds vs Lakers - 2025-26 Regular Season"
+        "id": "Cy-wVIqe4Eo",
+        "title": "Hugo Gonzalez FULL SEASON 2025-2026 Highlights"
       },
       {
-        "id": "glsoRiK0mUk",
-        "title": "Mo Gueye DOMINATES with 21 points, 7 rebounds, 7 assists in Hawks Win over Lakers"
+        "id": "7y957ipGVAY",
+        "title": "Hugo Gonzalez Highlights vs Philadelphia 76ers (17 pts, 6 reb, 2 ast) | 2026 NBA Preseason"
       },
       {
-        "id": "0djFzEtjXes",
-        "title": "Mouhamed Gueye 2025-26 ALL Dunks"
+        "id": "gBz0rBx81Fo",
+        "title": "Hugo González vs Hawks (27 - 11 - 2026)"
       }
     ]
   },
   "news": [
     {
-      "headline": "Hawks' Gueye has foot surgery, could miss start of '26-27 season",
-      "url": "https://www.espn.com/nba/story/_/id/49371844/hawks-gueye-foot-surgery-miss-start-26-27-season"
+      "headline": "Hugo Gonzalez gets up for the rejection",
+      "url": "https://www.espn.com/video/clip/_/id/50617176/hugo-gonzalez-gets-rejection"
     },
     {
-      "headline": "NBA fines Hawks' Mouhamed Gueye, Timberwolves' Naz Reid",
-      "url": "https://www.espn.com/nba/story/_/id/47900940/nba-fines-hawks-mouhamed-gueye-timberwolves-naz-reid"
+      "headline": "Hugo Gonzalez with the massive swat at the rim",
+      "url": "https://www.espn.com/video/clip/_/id/50558642/hugo-gonzalez-massive-swat-rim"
     },
     {
-      "headline": "Naz Reid, Mouhamed Gueye tossed after altercation late in game",
-      "url": "https://www.espn.com/nba/story/_/id/47883208/naz-reid-mouhamed-gueye-tossed-altercation-late-game"
+      "headline": "Hugo Gonzalez elevates for the big-time stuff",
+      "url": "https://www.espn.com/video/clip/_/id/50292438/hugo-gonzalez-elevates-big-stuff"
     }
   ]
 }
