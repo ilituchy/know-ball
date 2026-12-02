@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-03",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "4593049",
+    "name": "Orlando Robinson",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593049.png",
+    "jersey": "#00",
+    "position": "Center",
+    "espn_url": "https://www.espn.com/nba/player/_/id/4593049/orlando-robinson"
+  },
+  "team": {
+    "name": "Chicago Bulls",
+    "abbreviation": "CHI",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+    "color": "ce1141"
+  },
+  "facts": {
+    "Age": 26,
+    "Height": "6' 10\"",
+    "Weight": "235 lbs",
+    "From": "Las Vegas, NV",
+    "College": "Fresno State",
+    "Draft": "Undrafted",
+    "Experience": "3rd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Orlando Lamon Robinson Jr. (born July 10, 2000) is an American professional basketball player for the Windy City Bulls of the NBA G League. He played college basketball for Fresno State. Robinson has played for the Miami Heat, Sacramento Kings, Toronto Raptors and Orlando Magic in his NBA tenure."
+      },
+      {
+        "heading": "High school career",
+        "text": "Robinson began his high school career at Centennial High School in Las Vegas. Prior to his junior season, he transferred to Cathedral High School in Los Angeles and scored 29 points in his first game. Robinson attended Middlebrooks Academy for his senior season. On October 11, 2018, he committed to Fresno State over offers from Oregon State, Georgia Tech and Boise State."
+      },
+      {
+        "heading": "College career",
+        "text": "Robinson averaged 12.2 points and 6.6 rebounds per game as a freshman. In the offseason, he worked on his ballhandling and strength training in the midst of the COVID-19 pandemic. On January 4, 2021, he scored a career-high 33 points and had 13 rebounds in an 81–61 win against Wyoming. As a sophomore, Robinson averaged 14.6 points, 9.2 rebounds and 2.1 assists per game and had 11 double-doubles. He was named to the Second Team All-Mountain West and received CoSIDA Academic All-District honors. Following the season, Robinson declared for the 2021 NBA draft while maintaining his college eligibility."
+      },
+      {
+        "heading": "Lately",
+        "text": "On September 25, 2026, Robinson signed a training camp contract with the Chicago Bulls. On September 29, Robinson was acquired by the Windy City Bulls. On November 13, 2026, Robinson signed with the Chicago Bulls. He was waived on November 23."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Orlando_Robinson",
+    "title": "Orlando Robinson"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2025-26",
+        "values": [
+          "4",
+          "6.3",
+          "1.8",
+          "1.0",
+          "0.8",
+          "60.0",
+          "50.0"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "115",
+          "13.3",
+          "4.6",
+          "3.8",
+          "1.2",
+          "47.3",
+          "34.7"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2025-12-27T00:00:00.000+00:00",
+      "opponent": "CHA",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "120-105",
+      "stats": {
+        "MIN": "3",
+        "PTS": "0",
+        "REB": "1",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2025-11-26T01:00:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "@",
+      "result": "W",
+      "score": "144-103",
+      "stats": {
+        "MIN": "7",
+        "PTS": "0",
+        "REB": "0",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2025-11-23T23:00:00.000+00:00",
+      "opponent": "BOS",
+      "at_vs": "@",
+      "result": "L",
+      "score": "138-129",
+      "stats": {
+        "MIN": "13",
+        "PTS": "7",
+        "REB": "3",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2025-10-30T23:00:00.000+00:00",
+      "opponent": "CHA",
+      "at_vs": "@",
+      "result": "W",
+      "score": "123-107",
+      "stats": {
+        "MIN": "2",
+        "PTS": "0",
+        "REB": "0",
+        "AST": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Orlando+Robinson+NBA+highlights",
+    "videos": [
+      {
+        "id": "Hcz9yHEbTzk",
+        "title": "Orlando Robinson || 2024-2025 Toronto Raptors/Sacramento Kings Highlights"
+      },
+      {
+        "id": "KAtE7ZXE6R0",
+        "title": "Orlando Robinson Erupted For A Career-High 44 PTS & 15 REB In Win Over Kings"
+      },
+      {
+        "id": "IK7ncLhjY_s",
+        "title": "Orlando Robinson vs. Motor City Cruise | Windy City Bulls Highlights | NBA G League | 11.29.26"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Orlando Robinson denies Minnesota Timberwolves with swat",
+      "url": "https://www.espn.com/video/clip/_/id/50199253/orlando-robinson-denies-minnesota-timberwolves-swat"
+    }
+  ]
+}
