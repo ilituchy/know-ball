@@ -1,161 +1,194 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "sport": "nfl",
   "league": "NFL",
   "player": {
-    "id": "4629149",
-    "name": "Tyrion Ingram-Dawkins",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4629149.png",
-    "jersey": "#90",
-    "position": "Defensive End",
-    "espn_url": "https://www.espn.com/nfl/player/_/id/4629149/tyrion-ingram-dawkins"
+    "id": "4240391",
+    "name": "Tommy DeVito",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240391.png",
+    "jersey": "#16",
+    "position": "Quarterback",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4240391/tommy-devito"
   },
   "team": {
-    "name": "Minnesota Vikings",
-    "abbreviation": "MIN",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-    "color": "4f2683"
+    "name": "New England Patriots",
+    "abbreviation": "NE",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+    "color": "002a5c"
   },
   "facts": {
-    "Age": 23,
-    "Height": "6' 5\"",
-    "Weight": "290 lbs",
-    "From": "Gaffney, SC",
-    "College": "Georgia",
-    "Draft": "2025: Rd 5, Pk 139 (MIN)",
-    "Experience": "2nd Season"
+    "Age": 28,
+    "Height": "6' 2\"",
+    "Weight": "210 lbs",
+    "From": "Cedar Grove, NJ",
+    "College": "Illinois",
+    "Draft": "Undrafted",
+    "Experience": "4th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Tyrion Lamar Ingram-Dawkins (born June 26, 2003) is an American professional football defensive end for the Minnesota Vikings of the National Football League (NFL). He played college football for the Georgia Bulldogs and was selected by the Vikings in the fifth round of the 2025 NFL draft."
+        "text": "Thomas Nicholas DeVito Jr. (born August 7, 1998) is an American professional football quarterback for the New England Patriots of the National Football League (NFL). He played his first five seasons of college football with the Syracuse Orange and his last with the Illinois Fighting Illini. DeVito signed with the New York Giants as an undrafted free agent in 2023. He joined the Patriots in 2025. He is known for embracing his Italian heritage and for his nicknames \"Tommy Cutlets\" and \"Tommy Two Chains\"."
       },
       {
         "heading": "Early life",
-        "text": "Ingram-Dawkins attended Gaffney High School in Gaffney, South Carolina. As a senior, he recorded 31 tackles and seven sacks, being named the 2020 South Carolina Mr. Football. He was selected to play in the 2021 All-American Bowl. A four-star recruit and the top ranked recruit from South Carolina, Ingram-Dawkins committed to play college football at the University of Georgia."
+        "text": "Born in Livingston, New Jersey, DeVito grew up in nearby Cedar Grove and attended Don Bosco Preparatory High School. He was named first team All-State by MSG and second team All-Metro after passing for 1,800 yards and 18 touchdowns in his junior season as the Ironmen went 9–3 and won the Non-Public 4 state championship. Following his junior year, DeVito competed in the Elite 11 quarterback competition and was named a finalist. As a senior, he passed for 2,005 yards, 16 touchdowns and five interceptions and played in the Under Armour All-American Game. DeVito committed to play college football at Syracuse at the end of his junior year."
       },
       {
         "heading": "College career",
-        "text": "After redshirting in 2021, Ingram-Dawkins played in 14 games and totaled ten tackles in 2022. During the 2023 season, he underwent foot surgery, limiting his playing time. The following season, Ingram-Dawkins playing time increased, being named the co-SEC defensive lineman of the week after recording three tackles, including two tackles for loss, and a sack against Kentucky."
+        "text": "DeVito redshirted his true freshman season. He served mostly as the backup to starting quarterback Eric Dungey as a redshirt freshman, playing in eight games off the bench and completing 44 of 87 passes for 525 yards and four touchdowns. DeVito's first significant action came on September 15, 2018, against the Florida State Seminoles, entering the game after Dungey suffered an injury and completing 11 of 16 passes for 144 yards and a touchdown while also rushing for a touchdown as the Orange won 30–7."
       },
       {
         "heading": "Lately",
-        "text": "Ingram-Dawkins was selected by the Minnesota Vikings with the 139th pick in the fifth round of the 2025 NFL draft."
+        "text": "On March 6, 2026, DeVito signed a two-year, $7.4 million extension with the Patriots. He became the team's backup quarterback behind Drake Maye. He started all three preseason games for the team and on August 27 against the Cleveland Browns, he threw a 45-yard touchdown pass to Kyle Williams. On September 27, in a Week 3 blowout loss against the Jacksonville Jaguars the Patriots benched Maye for DeVito in the fourth quarter. He put up thirty yards in the eight minutes remaining. During the Patriots' game with the Detroit Lions in Munich on November 15, DeVito replaced an injured Maye. He completed 12 of 24 passes for 81 yards with one touchdown and an interception in the 35–10 loss."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Due to the proximity of his parents’ home to the Giants' facilities, DeVito elected to live with them during his rookie season.  DeVito's rise to fame led to several advertising deals including a Super Bowl commercial, allowing him to move out before the 2024 season. He starred in a commercial for Progressive Insurance that debuted in the fall of 2025. He has a younger brother Max, who played wide receiver at Salve Regina University."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Tyrion_Ingram-Dawkins",
-    "title": "Tyrion Ingram-Dawkins"
+    "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+    "title": "Tommy DeVito (American football)"
   },
   "stats": {
     "labels": [
-      "TOT",
-      "SOLO",
-      "SACK",
-      "FF",
+      "CMP",
+      "ATT",
+      "CMP%",
+      "YDS",
+      "TD",
       "INT",
-      "PD"
+      "RTG"
     ],
     "rows": [
       {
         "name": "2026",
         "values": [
-          "19",
-          "5",
-          "1",
-          "0",
-          "0",
-          "2"
+          "33",
+          "54",
+          "61.1",
+          "320",
+          "3",
+          "2",
+          "80.8"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "31",
+          "178",
+          "276",
+          "64.5",
+          "1,678",
           "11",
-          "2",
-          "0",
-          "0",
-          "3"
+          "5",
+          "86.9"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-11-29T18:00:00.000+00:00",
-      "opponent": "ATL",
-      "at_vs": "vs",
+      "date": "2026-11-29T21:05:00.000+00:00",
+      "opponent": "LAC",
+      "at_vs": "@",
       "result": "W",
-      "score": "28-14",
+      "score": "35-10",
       "stats": {
-        "TOT": "3",
-        "SOLO": "0",
-        "SACK": "0",
-        "INT": "0"
+        "CMP": "17",
+        "ATT": "22",
+        "YDS": "188",
+        "TD": "2",
+        "INT": "1"
       }
     },
     {
-      "date": "2026-11-23T01:20:00.000+00:00",
-      "opponent": "SF",
+      "date": "2026-11-15T14:30:00.000+00:00",
+      "opponent": "DET",
       "at_vs": "vs",
       "result": "L",
       "score": "35-10",
       "stats": {
-        "TOT": "1",
-        "SOLO": "1",
-        "SACK": "0",
-        "INT": "0"
+        "CMP": "12",
+        "ATT": "24",
+        "YDS": "81",
+        "TD": "1",
+        "INT": "1"
       }
     },
     {
-      "date": "2026-11-10T01:15:00.000+00:00",
-      "opponent": "BUF",
+      "date": "2026-11-08T21:25:00.000+00:00",
+      "opponent": "GB",
       "at_vs": "vs",
       "result": "L",
-      "score": "23-6",
+      "score": "45-27",
       "stats": {
-        "TOT": "5",
-        "SOLO": "0",
-        "SACK": "0.5",
+        "CMP": "1",
+        "ATT": "3",
+        "YDS": "21",
+        "TD": "0",
         "INT": "0"
       }
     },
     {
-      "date": "2026-11-01T18:00:00.000+00:00",
-      "opponent": "DET",
+      "date": "2026-10-04T17:00:00.000+00:00",
+      "opponent": "BUF",
+      "at_vs": "@",
+      "result": "W",
+      "score": "29-26",
+      "stats": {
+        "CMP": "0",
+        "ATT": "0",
+        "YDS": "0",
+        "TD": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-09-27T17:00:00.000+00:00",
+      "opponent": "JAX",
       "at_vs": "@",
       "result": "L",
-      "score": "19-15",
+      "score": "35-6",
       "stats": {
-        "TOT": "3",
-        "SOLO": "0",
-        "SACK": "0.5",
-        "INT": "0"
-      }
-    },
-    {
-      "date": "2026-10-25T17:00:00.000+00:00",
-      "opponent": "IND",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "16-10",
-      "stats": {
-        "TOT": "0",
-        "SOLO": "0",
-        "SACK": "0",
+        "CMP": "3",
+        "ATT": "5",
+        "YDS": "30",
+        "TD": "0",
         "INT": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Tyrion+Ingram-Dawkins+NFL+highlights",
-    "videos": []
+    "search_url": "https://www.youtube.com/results?search_query=Tommy+DeVito+NFL+highlights",
+    "videos": [
+      {
+        "id": "rIeGMZA4GXU",
+        "title": "Tommy DeVito - Every Completed Pass - NFL Week 10 2026 - New England Patriots vs Detroit Lions"
+      },
+      {
+        "id": "-6pjUK-o9d0",
+        "title": "Tommy DeVito - Every Completed Pass - NFL Week 12 2026 - New England Patriots @ Los Angeles Chargers"
+      },
+      {
+        "id": "Qc8IVz02r6w",
+        "title": "Tommy DeVito | 2023 Highlights"
+      }
+    ]
   },
   "news": [
     {
-      "headline": "Georgia's Ingram-Dawkins cited for speeding, arrested on warrant",
-      "url": "https://www.espn.com/college-football/story/_/id/38091202/georgia-ingram-dawkins-cited-speeding-arrested-warrant"
+      "headline": "Patriots OC Josh McDaniels has done it before: Can he guide QB Tommy DeVito now?",
+      "url": "https://www.espn.com/nfl/story/_/id/50616453/patriots-josh-mcdaniels-tommy-devito-starting-chargers"
+    },
+    {
+      "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
+      "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol"
+    },
+    {
+      "headline": "Vrabel: Patriots sticking with DeVito as QB1, not looking for outside help",
+      "url": "https://www.espn.com/nfl/story/_/id/50575341/mike-vrabel-patriots-sticking-tommy-devito-qb1"
     }
   ]
 }

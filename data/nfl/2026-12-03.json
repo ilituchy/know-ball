@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-03",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4243186",
+    "name": "William Sherman",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243186.png",
+    "jersey": "#66",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4243186/william-sherman"
+  },
+  "team": {
+    "name": "New Orleans Saints",
+    "abbreviation": "NO",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+    "color": "d3bc8d"
+  },
+  "facts": {
+    "Age": 27,
+    "Height": "6' 4\"",
+    "Weight": "300 lbs",
+    "From": "Allen, TX",
+    "College": "Colorado",
+    "Draft": "2021: Rd 6, Pk 197 (NE)",
+    "Experience": "2nd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "William Sherman (born May 27, 1999) is an American professional football guard for the New Orleans Saints of the National Football League (NFL). He played college football for the Colorado Buffaloes, and was selected by the New England Patriots in the sixth round of the 2021 NFL draft."
+      },
+      {
+        "heading": "Early life",
+        "text": "Sherman attended Allen High School under coach Terry Gambill, where he was teammates with Greg Little and Kyler Murray. He played varsity every year except his freshman one. He also threw the shot put and discus in track & field for Allen High School."
+      },
+      {
+        "heading": "College career",
+        "text": "He played college football for the Colorado Buffaloes."
+      },
+      {
+        "heading": "Lately",
+        "text": "Sherman signed a reserve/future contract with the Broncos on January 13, 2025. On August 26, Sherman was waived by the Broncos for the fourth time in his career. On September 17, 2025, Sherman signed with the New Orleans Saints' practice squad. On December 3, he was signed to the active roster."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Will_Sherman_(offensive_lineman)",
+    "title": "Will Sherman (offensive lineman)"
+  },
+  "stats": {
+    "labels": [],
+    "rows": []
+  },
+  "recent_games": [],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=William+Sherman+NFL+highlights",
+    "videos": [
+      {
+        "id": "Hot28xDopBw",
+        "title": "Will Sherman Highlights"
+      },
+      {
+        "id": "KAnRZuNBI2A",
+        "title": "Highlights | William Sherman, OL"
+      },
+      {
+        "id": "hvh0aFRvp5M",
+        "title": "Richard Sherman's Best Career Plays with the Seahawks | NFL Highlights"
+      }
+    ]
+  },
+  "news": []
+}
