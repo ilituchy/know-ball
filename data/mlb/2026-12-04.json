@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-04",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "5236382",
+    "name": "Andrew Walters",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/5236382.png",
+    "jersey": "#91",
+    "position": "Relief Pitcher",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/5236382"
+  },
+  "team": {
+    "name": "Cleveland Guardians",
+    "abbreviation": "CLE",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/cle.png",
+    "color": "002b5c"
+  },
+  "facts": {
+    "Age": 25,
+    "Height": "6' 4\"",
+    "Weight": "222 lbs",
+    "From": "Palm Bay, FL",
+    "College": null,
+    "Draft": null,
+    "Experience": "2nd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Andrew Wayne Walters (born December 8, 2000) is an American professional baseball pitcher for the Cleveland Guardians of Major League Baseball (MLB)."
+      },
+      {
+        "heading": "Lately",
+        "text": "Walters was optioned to Triple-A Columbus to begin the 2025 season. He was recalled to the majors on May 28, 2025, left his second appearance on May 30 with an injury, and was transferred to the 60-day injured list on June 6. Walters underwent season-ending surgery to repair his right latissimus dorsi muscle on June 9. Walters returned to action in 2026 with Triple–A Columbus, but struggled to a 7.30 ERA with 23 strikeouts over 14 games. On September 10, 2026, it was announced that Walters had undergone an internal brace procedure to repair the UCL in his right elbow."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Walters' parents were college athletes at Florida Tech with his father playing basketball and his mother playing softball. His uncle, Matt Walters, played college football at Miami and was a starting defensive tackle on the Hurricanes' 2001 National Championship team before playing in the NFL for the New York Jets."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Andrew_Walters_(baseball)",
+    "title": "Andrew Walters (baseball)"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "GS",
+      "IP",
+      "ERA",
+      "BB",
+      "K"
+    ],
+    "rows": [
+      {
+        "name": "2025",
+        "values": [
+          "2",
+          "0",
+          "1.1",
+          "13.50",
+          "0",
+          "2"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "11",
+          "1",
+          "10.0",
+          "1.80",
+          "5",
+          "8"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2025-05-30T23:10:00.000+00:00",
+      "opponent": "LAA",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "4-1",
+      "stats": {
+        "IP": "0.1",
+        "H": "1",
+        "ER": "1",
+        "K": "0"
+      }
+    },
+    {
+      "date": "2025-05-28T17:10:00.000+00:00",
+      "opponent": "LAD",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "7-4",
+      "stats": {
+        "IP": "1.0",
+        "H": "1",
+        "ER": "1",
+        "K": "2"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Andrew+Walters+MLB+highlights",
+    "videos": [
+      {
+        "id": "O1jf0RWf_jk",
+        "title": "Andrew Walters 2024 Highlights!"
+      },
+      {
+        "id": "wnif4a1PGyQ",
+        "title": "Andrew Walters 2024 MLB Highlights!"
+      },
+      {
+        "id": "2MhsxOcADFQ",
+        "title": "Andrew Walters 2025 College Baseball Highlights! | California Baptist Lancers"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "OF Lane Thomas (plantar fasciitis) returns for Guardians",
+      "url": "https://www.espn.com/mlb/story/_/id/45481712/guardians-activate-lane-thomas-plantar-fasciitis-il"
+    }
+  ]
+}

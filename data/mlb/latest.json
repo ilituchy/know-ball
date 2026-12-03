@@ -1,47 +1,43 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "33142",
-    "name": "Tyler Heineman",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/33142.png",
-    "jersey": "#31",
-    "position": "Catcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/33142"
+    "id": "4872595",
+    "name": "Munetaka Murakami",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4872595.png",
+    "jersey": "#5",
+    "position": "First Baseman",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/4872595"
   },
   "team": {
-    "name": "Los Angeles Angels",
-    "abbreviation": "LAA",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/laa.png",
-    "color": "ba0021"
+    "name": "Chicago White Sox",
+    "abbreviation": "CHW",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/chw.png",
+    "color": "000000"
   },
   "facts": {
-    "Age": 35,
-    "Height": "5' 10\"",
-    "Weight": "190 lbs",
-    "From": "Pacific Palisades, CA",
-    "College": "UCLA",
-    "Draft": "2012: Rd 8, Pk 249 (HOU)",
-    "Experience": "7th Season"
+    "Age": 26,
+    "Height": "6' 2\"",
+    "Weight": "213 lbs",
+    "From": "Kumamoto, Japan",
+    "College": null,
+    "Draft": null,
+    "Experience": "1st Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Tyler Andrew Heineman (born June 19, 1991) is an American professional baseball catcher for the Los Angeles Angels of Major League Baseball (MLB). He has previously played in MLB for the Miami Marlins, San Francisco Giants, Toronto Blue Jays, Pittsburgh Pirates, and Boston Red Sox. Heineman played college baseball for the UCLA Bruins and was selected by the Houston Astros in the eighth round of the 2012 MLB draft. He made his MLB debut in 2019 with the Marlins."
+        "text": "Munetaka Murakami (村上 宗隆, Murakami Munetaka; born February 2, 2000) is a Japanese professional baseball infielder for the Chicago White Sox of Major League Baseball (MLB). He has previously played in Nippon Professional Baseball (NPB) for the Tokyo Yakult Swallows. His NPB nickname, \"Murakami-sama\", was given by fans because his feats at the plate could only be done by a kami-sama, or \"god.\" His nickname was Japan's word of the year for 2022."
       },
       {
         "heading": "Lately",
-        "text": "Heineman made 31 appearances for Toronto in 2026, batting .154/.205/.205 with one home run and six RBI. On June 12, 2026, Heineman was designated for assignment by the Blue Jays following Kirk's activation from the injured list. On June 17, 2026, Heineman was traded to the Los Angeles Angels in exchange for cash considerations. Heineman played in 44 games for the Angels, slashing .192/.238/.232 with two doubles, a triple and four RBIs. In November 2026, Heineman agreed to a one-year contract with the Angels for the following season."
-      },
-      {
-        "heading": "Personal life",
-        "text": "Heineman's younger brother, Scott, is a former professional baseball outfielder. Their father, Steve, served with the Santa Monica Police Department. Tyler is also known as the “clubhouse magician” for his ability to perform magic tricks."
+        "text": "When the White Sox won the Wild Card Series against the Houston Astros on September 30, Murakami celebrated and said \"I'm drunk! Yesterday, maybe hungover. No, not yesterday, tomorrow. Sorry, I don't speak English.\" Murakami also pointed to his translator and said \"Yeah, he's drunk! He's drunk!\" His \"I'm drunk!\" interview went viral quickly in both the United States and Japan. In Game 1 of the American League Division Series, Murakami hit a two-run home run off of Cleveland Guardians pitcher Tanner Bibee in the top of the fourth inning to give the White Sox a 2-0 lead."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Tyler_Heineman",
-    "title": "Tyler Heineman"
+    "url": "https://en.wikipedia.org/wiki/Munetaka_Murakami",
+    "title": "Munetaka Murakami"
   },
   "stats": {
     "labels": [
@@ -58,38 +54,51 @@
       {
         "name": "2026",
         "values": [
-          "75",
-          "177",
-          "31",
-          ".175",
-          "1",
-          "10",
-          "5",
-          "30"
+          "127",
+          "454",
+          "94",
+          ".207",
+          "35",
+          "77",
+          "92",
+          "196"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "247",
-          "586",
-          "129",
-          ".220",
-          "5",
-          "45",
-          "40",
-          "102"
+          "127",
+          "454",
+          "94",
+          ".207",
+          "35",
+          "77",
+          "92",
+          "196"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-09-27T01:40:00.000+00:00",
-      "opponent": "SEA",
+      "date": "2026-10-11T00:00:00.000+00:00",
+      "opponent": "CLE",
       "at_vs": "@",
       "result": "L",
-      "score": "8-4",
+      "score": "2-0",
+      "stats": {
+        "AB": "4",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-10-09T00:00:00.000+00:00",
+      "opponent": "CLE",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "9-5",
       "stats": {
         "AB": "3",
         "H": "1",
@@ -98,87 +107,61 @@
       }
     },
     {
-      "date": "2026-09-24T01:40:00.000+00:00",
-      "opponent": "ATH",
-      "at_vs": "@",
+      "date": "2026-10-07T20:00:00.000+00:00",
+      "opponent": "CLE",
+      "at_vs": "vs",
       "result": "L",
-      "score": "7-3",
+      "score": "9-3",
       "stats": {
-        "AB": "1",
+        "AB": "4",
         "H": "0",
         "HR": "0",
         "RBI": "0"
       }
     },
     {
-      "date": "2026-09-20T01:38:00.000+00:00",
-      "opponent": "MIN",
-      "at_vs": "vs",
+      "date": "2026-10-05T21:00:00.000+00:00",
+      "opponent": "CLE",
+      "at_vs": "@",
       "result": "W",
-      "score": "6-5 F/11",
+      "score": "4-3",
       "stats": {
-        "AB": "3",
+        "AB": "4",
         "H": "1",
         "HR": "0",
-        "RBI": "0"
+        "RBI": "1"
       }
     },
     {
-      "date": "2026-09-18T01:38:00.000+00:00",
-      "opponent": "MIN",
-      "at_vs": "vs",
+      "date": "2026-10-03T17:00:00.000+00:00",
+      "opponent": "CLE",
+      "at_vs": "@",
       "result": "W",
-      "score": "5-4 F/10",
+      "score": "3-0",
       "stats": {
-        "AB": "3",
-        "H": "0",
-        "HR": "0",
-        "RBI": "0"
-      }
-    },
-    {
-      "date": "2026-09-16T01:38:00.000+00:00",
-      "opponent": "SEA",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "2-1",
-      "stats": {
-        "AB": "3",
-        "H": "0",
-        "HR": "0",
-        "RBI": "0"
+        "AB": "4",
+        "H": "2",
+        "HR": "1",
+        "RBI": "2"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Tyler+Heineman+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Munetaka+Murakami+MLB+highlights",
     "videos": [
       {
-        "id": "yPDEAR9B8IE",
-        "title": "FULL INNING: Catcher Tyler Heineman PITCHES 9th inning in win!"
+        "id": "PDVSOxXskIo",
+        "title": "2026 Munetaka Murakami Highlights (35 homers in ELECTRIC rookie season!) 村上宗隆"
       },
       {
-        "id": "rgg8RAvi-Og",
-        "title": "Tyler Heineman || 2025 Toronto Blue Jays Highlights"
+        "id": "TY460g0Hbw8",
+        "title": "Munetaka Murakami is tied for the MLB LEAD with 15 home runs! 🤩 村上宗隆の15本塁打をプレイバック🚀 | MLB Highlights"
       },
       {
-        "id": "KHecWptG9_o",
-        "title": "Tyler Heineman 2025 Highlights"
+        "id": "gwK-CqZVmtE",
+        "title": "ALL 30 HOMERS: Munetaka Murakami has the first 30-HR rookie season by a Japanese-born player 🇯🇵"
       }
     ]
   },
-  "news": [
-    {
-      "headline": "Angels, catcher Tyler Heineman avoid arbitration with 1-year contract",
-      "url": "https://www.espn.com/mlb/story/_/id/50477559/angels-tyler-heineman-avoid-arbitration-1-year-deal"
-    },
-    {
-      "headline": "Mets claim Tyler Heineman, Cooper Hummel off waivers",
-      "url": "https://www.espn.com/mlb/story/_/id/39021483/mets-claim-tyler-heineman-cooper-hummel-waivers"
-    },
-    {
-      "headline": "Blue Jays activate catcher Alejandro Kirk off injured list",
-      "url": "https://www.espn.com/mlb/story/_/id/37935005/blue-jays-activate-catcher-alejandro-kirk-injured-list"
-    }
-  ]
+  "news": []
 }
