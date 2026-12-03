@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-04",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "4683747",
+    "name": "Jaylon Tyson",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683747.png",
+    "jersey": "#20",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nba/player/_/id/4683747/jaylon-tyson"
+  },
+  "team": {
+    "name": "Cleveland Cavaliers",
+    "abbreviation": "CLE",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+    "color": "860038"
+  },
+  "facts": {
+    "Age": 24,
+    "Height": "6' 6\"",
+    "Weight": "215 lbs",
+    "From": "Plano, TX",
+    "College": "California",
+    "Draft": "2024: Rd 1, Pk 20 (CLE)",
+    "Experience": "3rd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Jaylon La Rone Tyson (born December 2, 2002) is an American professional basketball player for the Cleveland Cavaliers of the National Basketball Association (NBA). He played college basketball for the Texas Longhorns, the Texas Tech Red Raiders and the California Golden Bears. He was drafted with the 20th overall pick in the 2024 NBA draft by the Cleveland Cavaliers."
+      },
+      {
+        "heading": "Early life and high school career",
+        "text": "Tyson was born on December 2, 2002, and grew up in Allen, Texas. He attended John Paul II High School in Plano and helped the team win their first state championship in his junior year, during which he averaged 23.3 points, 5.8 rebounds and 2.1 assists per game. Tyson then helped them reach the state semifinals with a 26–2 record as a senior, being named the district most valuable player and a first-team all-state selection while averaging 22.3 points, 4.7 rebounds, 4.1 assists and 2.1 steals per game. Ranked the 34th-best recruit in the 2021 class by Rivals, he committed to playing college basketball for Texas after having flipped from Texas Tech."
+      },
+      {
+        "heading": "College career",
+        "text": "In his first year at Texas in the 2021–22 season, Tyson appeared in eight games, averaging 6.9 minutes and 1.8 points per game. He then entered the NCAA transfer portal. Tyson ultimately committed to play for Texas Tech, whom he had previously committed to play for in high school before flipping to Texas. Tyson started 31 games for Texas Tech in 2022–23, the third most on the team, and averaged 10.7 points and 6.1 rebounds per game. He ranked eighth in the Big 12 Conference in rebounds. He entered the transfer portal for a second time after the season, citing \"racist\" comments made by head coach Mark Adams, who was later suspended and resigned."
+      },
+      {
+        "heading": "Lately",
+        "text": "On June 26, 2024, Tyson was selected with the 20th overall pick by the Cleveland Cavaliers in the 2024 NBA draft, and on July 3, he officially signed with the Cavs. Throughout his rookie season, was assigned several times to the Cleveland Charge. Tyson made 47 appearances (three starts) for Cleveland during the 2024–25 NBA season, averaging 3.6 points, 2.0 rebounds and 0.9 assists. On April 13, 2025, Tyson recorded a season-high 31 points, seven rebounds, four assists, and three steals in the Cavaliers' loss to the Indiana Pacers, 126–118."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Tyson’s older brother Berron played college football at South Alabama, where he now serves as a strength and conditioning coach, while his younger brother Jordyn currently plays wide receiver for the New Orleans Saints. His father John Tyson played football at Florida A&M."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Jaylon_Tyson",
+    "title": "Jaylon Tyson"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "12",
+          "24.0",
+          "8.0",
+          "3.6",
+          "2.4",
+          "39.1",
+          "29.8"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "125",
+          "20.1",
+          "9.1",
+          "3.8",
+          "1.8",
+          "47.2",
+          "41.2"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-02T00:00:00.000+00:00",
+      "opponent": "IND",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "124-107",
+      "stats": {
+        "MIN": "31",
+        "PTS": "10",
+        "REB": "6",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-11-29T20:30:00.000+00:00",
+      "opponent": "MIA",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "124-119",
+      "stats": {
+        "MIN": "25",
+        "PTS": "4",
+        "REB": "4",
+        "AST": "3"
+      }
+    },
+    {
+      "date": "2026-11-26T00:30:00.000+00:00",
+      "opponent": "NY",
+      "at_vs": "@",
+      "result": "L",
+      "score": "121-102",
+      "stats": {
+        "MIN": "29",
+        "PTS": "6",
+        "REB": "6",
+        "AST": "4"
+      }
+    },
+    {
+      "date": "2026-11-24T01:00:00.000+00:00",
+      "opponent": "CHI",
+      "at_vs": "@",
+      "result": "L",
+      "score": "122-108",
+      "stats": {
+        "MIN": "12",
+        "PTS": "0",
+        "REB": "2",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-15T00:30:00.000+00:00",
+      "opponent": "DAL",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "127-117",
+      "stats": {
+        "MIN": "34",
+        "PTS": "18",
+        "REB": "4",
+        "AST": "4"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Jaylon+Tyson+NBA+highlights",
+    "videos": [
+      {
+        "id": "m872jhv2GR8",
+        "title": "Jaylon Tyson Drops A CAREER-HIGH 39 PTS (7 THREES) In Philly | January 16, 2026"
+      },
+      {
+        "id": "cswFi8wdecc",
+        "title": "Jaylon Tyson 2025-2026 Full Season Highlights | Regular Season and Playoffs"
+      },
+      {
+        "id": "wmCi2dQDQmM",
+        "title": "JAYLON TYSON PLAYS HERO 🤩 Sets new career-high 39 PTS in Cavs' comeback in Philly 🔥 | NBA on ESPN"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Jaylon Tyson gets the basket plus the foul",
+      "url": "https://www.espn.com/video/clip/_/id/50136032/jaylon-tyson-gets-basket-plus-foul"
+    }
+  ]
+}
