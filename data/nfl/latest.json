@@ -1,73 +1,98 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "sport": "nfl",
   "league": "NFL",
   "player": {
-    "id": "4243186",
-    "name": "William Sherman",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243186.png",
-    "jersey": "#66",
-    "position": "Guard",
-    "espn_url": "https://www.espn.com/nfl/player/_/id/4243186/william-sherman"
+    "id": "4570296",
+    "name": "Dalen Cambre",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4570296.png",
+    "jersey": "#83",
+    "position": "Wide Receiver",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4570296/dalen-cambre"
   },
   "team": {
-    "name": "New Orleans Saints",
-    "abbreviation": "NO",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-    "color": "d3bc8d"
+    "name": "New York Giants",
+    "abbreviation": "NYG",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+    "color": "003c7f"
   },
   "facts": {
-    "Age": 27,
-    "Height": "6' 4\"",
-    "Weight": "300 lbs",
-    "From": "Allen, TX",
-    "College": "Colorado",
-    "Draft": "2021: Rd 6, Pk 197 (NE)",
+    "Age": 25,
+    "Height": "6' 0\"",
+    "Weight": "192 lbs",
+    "From": "Lafayette, LA",
+    "College": "Louisiana",
+    "Draft": "Undrafted",
     "Experience": "2nd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "William Sherman (born May 27, 1999) is an American professional football guard for the New Orleans Saints of the National Football League (NFL). He played college football for the Colorado Buffaloes, and was selected by the New England Patriots in the sixth round of the 2021 NFL draft."
+        "text": "Dalen Cambre (born April 10, 2001) is an American professional football wide receiver for the New York Giants of the National Football League (NFL). He previously played college football for the Louisiana Ragin' Cajuns."
       },
       {
         "heading": "Early life",
-        "text": "Sherman attended Allen High School under coach Terry Gambill, where he was teammates with Greg Little and Kyler Murray. He played varsity every year except his freshman one. He also threw the shot put and discus in track & field for Allen High School."
+        "text": "Cambre attended high school at St. Thomas More Catholic located in Lafayette, Louisiana. Coming out of high school, he committed to play college football for the Louisiana Ragin' Cajuns."
       },
       {
         "heading": "College career",
-        "text": "He played college football for the Colorado Buffaloes."
+        "text": "His most memorable moment as a Ragin' Cajun was in week seven of the 2023 season, where he blocked a punt late in the fourth quarter in a 34–30 victory over Texas State. During his collegiate career from 2020 through 2024, Cambre appeared in 63 games, where he hauled in ten receptions for 123 yards, and tallied 17 tackles, two blocked punts, a fumble recovery, and a touchdown, as he was known as a special team's ace."
       },
       {
         "heading": "Lately",
-        "text": "Sherman signed a reserve/future contract with the Broncos on January 13, 2025. On August 26, Sherman was waived by the Broncos for the fourth time in his career. On September 17, 2025, Sherman signed with the New Orleans Saints' practice squad. On December 3, he was signed to the active roster."
+        "text": "After not being selected in the 2025 NFL draft, Cambre signed with the New York Giants as an undrafted free agent. He entered the 2025 season, fighting for a 53-man roster spot, as a special teams ace and a standout in training camp. Cambre was waived on August 26 as part of final roster cuts and re-signed to the practice squad on September 15. He was promoted to the active roster on December 13. On August 30, 2026, Cambre was waived by the Giants; he was re-signed to the team's practice squad the following day. On September 12, Cambre was signed to the active roster off the practice squad, following the release of Darius Slayton. On September 14, he was waived by the Giants."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Will_Sherman_(offensive_lineman)",
-    "title": "Will Sherman (offensive lineman)"
+    "url": "https://en.wikipedia.org/wiki/Dalen_Cambre",
+    "title": "Dalen Cambre"
   },
   "stats": {
-    "labels": [],
+    "labels": [
+      "REC",
+      "TGTS",
+      "YDS",
+      "AVG",
+      "TD"
+    ],
     "rows": []
   },
-  "recent_games": [],
+  "recent_games": [
+    {
+      "date": "2026-10-11T17:00:00.000+00:00",
+      "opponent": "WSH",
+      "at_vs": "@",
+      "result": "T",
+      "score": "27-27 OT",
+      "stats": {
+        "REC": "0",
+        "TGTS": "0",
+        "YDS": "0",
+        "TD": "0"
+      }
+    }
+  ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=William+Sherman+NFL+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Dalen+Cambre+NFL+highlights",
     "videos": [
       {
-        "id": "Hot28xDopBw",
-        "title": "Will Sherman Highlights"
+        "id": "VZVlCav6ELA",
+        "title": "Dalen Cambre | Wide Receiver | Louisina Career Highlights | 2025 NFL Draft"
       },
       {
-        "id": "KAnRZuNBI2A",
-        "title": "Highlights | William Sherman, OL"
+        "id": "iR2jqrSB0pI",
+        "title": "Dalen Cambre 2014 Highlight Reel"
       },
       {
-        "id": "hvh0aFRvp5M",
-        "title": "Richard Sherman's Best Career Plays with the Seahawks | NFL Highlights"
+        "id": "WKHvDdlPZ6w",
+        "title": "Jameis Winston to Dalen Cambre - New York Giants Training Camp 2025"
       }
     ]
   },
-  "news": []
+  "news": [
+    {
+      "headline": "Touchdown! Dalen Cambre scores vs. Liberty",
+      "url": "http://www.espn.com/video/clip?id=32675142"
+    }
+  ]
 }
