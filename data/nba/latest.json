@@ -1,51 +1,55 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "sport": "nba",
   "league": "NBA",
   "player": {
-    "id": "4593049",
-    "name": "Orlando Robinson",
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593049.png",
-    "jersey": "#00",
-    "position": "Center",
-    "espn_url": "https://www.espn.com/nba/player/_/id/4593049/orlando-robinson"
+    "id": "4683747",
+    "name": "Jaylon Tyson",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683747.png",
+    "jersey": "#20",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nba/player/_/id/4683747/jaylon-tyson"
   },
   "team": {
-    "name": "Chicago Bulls",
-    "abbreviation": "CHI",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-    "color": "ce1141"
+    "name": "Cleveland Cavaliers",
+    "abbreviation": "CLE",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+    "color": "860038"
   },
   "facts": {
-    "Age": 26,
-    "Height": "6' 10\"",
-    "Weight": "235 lbs",
-    "From": "Las Vegas, NV",
-    "College": "Fresno State",
-    "Draft": "Undrafted",
+    "Age": 24,
+    "Height": "6' 6\"",
+    "Weight": "215 lbs",
+    "From": "Plano, TX",
+    "College": "California",
+    "Draft": "2024: Rd 1, Pk 20 (CLE)",
     "Experience": "3rd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Orlando Lamon Robinson Jr. (born July 10, 2000) is an American professional basketball player for the Windy City Bulls of the NBA G League. He played college basketball for Fresno State. Robinson has played for the Miami Heat, Sacramento Kings, Toronto Raptors and Orlando Magic in his NBA tenure."
+        "text": "Jaylon La Rone Tyson (born December 2, 2002) is an American professional basketball player for the Cleveland Cavaliers of the National Basketball Association (NBA). He played college basketball for the Texas Longhorns, the Texas Tech Red Raiders and the California Golden Bears. He was drafted with the 20th overall pick in the 2024 NBA draft by the Cleveland Cavaliers."
       },
       {
-        "heading": "High school career",
-        "text": "Robinson began his high school career at Centennial High School in Las Vegas. Prior to his junior season, he transferred to Cathedral High School in Los Angeles and scored 29 points in his first game. Robinson attended Middlebrooks Academy for his senior season. On October 11, 2018, he committed to Fresno State over offers from Oregon State, Georgia Tech and Boise State."
+        "heading": "Early life and high school career",
+        "text": "Tyson was born on December 2, 2002, and grew up in Allen, Texas. He attended John Paul II High School in Plano and helped the team win their first state championship in his junior year, during which he averaged 23.3 points, 5.8 rebounds and 2.1 assists per game. Tyson then helped them reach the state semifinals with a 26–2 record as a senior, being named the district most valuable player and a first-team all-state selection while averaging 22.3 points, 4.7 rebounds, 4.1 assists and 2.1 steals per game. Ranked the 34th-best recruit in the 2021 class by Rivals, he committed to playing college basketball for Texas after having flipped from Texas Tech."
       },
       {
         "heading": "College career",
-        "text": "Robinson averaged 12.2 points and 6.6 rebounds per game as a freshman. In the offseason, he worked on his ballhandling and strength training in the midst of the COVID-19 pandemic. On January 4, 2021, he scored a career-high 33 points and had 13 rebounds in an 81–61 win against Wyoming. As a sophomore, Robinson averaged 14.6 points, 9.2 rebounds and 2.1 assists per game and had 11 double-doubles. He was named to the Second Team All-Mountain West and received CoSIDA Academic All-District honors. Following the season, Robinson declared for the 2021 NBA draft while maintaining his college eligibility."
+        "text": "In his first year at Texas in the 2021–22 season, Tyson appeared in eight games, averaging 6.9 minutes and 1.8 points per game. He then entered the NCAA transfer portal. Tyson ultimately committed to play for Texas Tech, whom he had previously committed to play for in high school before flipping to Texas. Tyson started 31 games for Texas Tech in 2022–23, the third most on the team, and averaged 10.7 points and 6.1 rebounds per game. He ranked eighth in the Big 12 Conference in rebounds. He entered the transfer portal for a second time after the season, citing \"racist\" comments made by head coach Mark Adams, who was later suspended and resigned."
       },
       {
         "heading": "Lately",
-        "text": "On September 25, 2026, Robinson signed a training camp contract with the Chicago Bulls. On September 29, Robinson was acquired by the Windy City Bulls. On November 13, 2026, Robinson signed with the Chicago Bulls. He was waived on November 23."
+        "text": "On June 26, 2024, Tyson was selected with the 20th overall pick by the Cleveland Cavaliers in the 2024 NBA draft, and on July 3, he officially signed with the Cavs. Throughout his rookie season, was assigned several times to the Cleveland Charge. Tyson made 47 appearances (three starts) for Cleveland during the 2024–25 NBA season, averaging 3.6 points, 2.0 rebounds and 0.9 assists. On April 13, 2025, Tyson recorded a season-high 31 points, seven rebounds, four assists, and three steals in the Cavaliers' loss to the Indiana Pacers, 126–118."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Tyson’s older brother Berron played college football at South Alabama, where he now serves as a strength and conditioning coach, while his younger brother Jordyn currently plays wide receiver for the New Orleans Saints. His father John Tyson played football at Florida A&M."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Orlando_Robinson",
-    "title": "Orlando Robinson"
+    "url": "https://en.wikipedia.org/wiki/Jaylon_Tyson",
+    "title": "Jaylon Tyson"
   },
   "stats": {
     "labels": [
@@ -59,106 +63,119 @@
     ],
     "rows": [
       {
-        "name": "2025-26",
+        "name": "2026-27",
         "values": [
-          "4",
-          "6.3",
-          "1.8",
-          "1.0",
-          "0.8",
-          "60.0",
-          "50.0"
+          "12",
+          "24.0",
+          "8.0",
+          "3.6",
+          "2.4",
+          "39.1",
+          "29.8"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "115",
-          "13.3",
-          "4.6",
+          "125",
+          "20.1",
+          "9.1",
           "3.8",
-          "1.2",
-          "47.3",
-          "34.7"
+          "1.8",
+          "47.2",
+          "41.2"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2025-12-27T00:00:00.000+00:00",
-      "opponent": "CHA",
+      "date": "2026-12-02T00:00:00.000+00:00",
+      "opponent": "IND",
       "at_vs": "vs",
       "result": "L",
-      "score": "120-105",
+      "score": "124-107",
       "stats": {
-        "MIN": "3",
-        "PTS": "0",
-        "REB": "1",
-        "AST": "1"
+        "MIN": "31",
+        "PTS": "10",
+        "REB": "6",
+        "AST": "2"
       }
     },
     {
-      "date": "2025-11-26T01:00:00.000+00:00",
-      "opponent": "PHI",
-      "at_vs": "@",
-      "result": "W",
-      "score": "144-103",
+      "date": "2026-11-29T20:30:00.000+00:00",
+      "opponent": "MIA",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "124-119",
       "stats": {
-        "MIN": "7",
-        "PTS": "0",
-        "REB": "0",
-        "AST": "1"
+        "MIN": "25",
+        "PTS": "4",
+        "REB": "4",
+        "AST": "3"
       }
     },
     {
-      "date": "2025-11-23T23:00:00.000+00:00",
-      "opponent": "BOS",
+      "date": "2026-11-26T00:30:00.000+00:00",
+      "opponent": "NY",
       "at_vs": "@",
       "result": "L",
-      "score": "138-129",
+      "score": "121-102",
       "stats": {
-        "MIN": "13",
-        "PTS": "7",
-        "REB": "3",
-        "AST": "1"
+        "MIN": "29",
+        "PTS": "6",
+        "REB": "6",
+        "AST": "4"
       }
     },
     {
-      "date": "2025-10-30T23:00:00.000+00:00",
-      "opponent": "CHA",
+      "date": "2026-11-24T01:00:00.000+00:00",
+      "opponent": "CHI",
       "at_vs": "@",
-      "result": "W",
-      "score": "123-107",
+      "result": "L",
+      "score": "122-108",
       "stats": {
-        "MIN": "2",
+        "MIN": "12",
         "PTS": "0",
-        "REB": "0",
+        "REB": "2",
         "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-15T00:30:00.000+00:00",
+      "opponent": "DAL",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "127-117",
+      "stats": {
+        "MIN": "34",
+        "PTS": "18",
+        "REB": "4",
+        "AST": "4"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Orlando+Robinson+NBA+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Jaylon+Tyson+NBA+highlights",
     "videos": [
       {
-        "id": "Hcz9yHEbTzk",
-        "title": "Orlando Robinson || 2024-2025 Toronto Raptors/Sacramento Kings Highlights"
+        "id": "m872jhv2GR8",
+        "title": "Jaylon Tyson Drops A CAREER-HIGH 39 PTS (7 THREES) In Philly | January 16, 2026"
       },
       {
-        "id": "KAtE7ZXE6R0",
-        "title": "Orlando Robinson Erupted For A Career-High 44 PTS & 15 REB In Win Over Kings"
+        "id": "cswFi8wdecc",
+        "title": "Jaylon Tyson 2025-2026 Full Season Highlights | Regular Season and Playoffs"
       },
       {
-        "id": "IK7ncLhjY_s",
-        "title": "Orlando Robinson vs. Motor City Cruise | Windy City Bulls Highlights | NBA G League | 11.29.26"
+        "id": "wmCi2dQDQmM",
+        "title": "JAYLON TYSON PLAYS HERO 🤩 Sets new career-high 39 PTS in Cavs' comeback in Philly 🔥 | NBA on ESPN"
       }
     ]
   },
   "news": [
     {
-      "headline": "Orlando Robinson denies Minnesota Timberwolves with swat",
-      "url": "https://www.espn.com/video/clip/_/id/50199253/orlando-robinson-denies-minnesota-timberwolves-swat"
+      "headline": "Jaylon Tyson gets the basket plus the foul",
+      "url": "https://www.espn.com/video/clip/_/id/50136032/jaylon-tyson-gets-basket-plus-foul"
     }
   ]
 }
