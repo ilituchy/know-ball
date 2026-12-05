@@ -1,98 +1,179 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "sport": "nfl",
   "league": "NFL",
   "player": {
-    "id": "4570296",
-    "name": "Dalen Cambre",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4570296.png",
-    "jersey": "#83",
-    "position": "Wide Receiver",
-    "espn_url": "https://www.espn.com/nfl/player/_/id/4570296/dalen-cambre"
+    "id": "3125107",
+    "name": "Andrew Beck",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3125107.png",
+    "jersey": "#47",
+    "position": "Fullback",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/3125107/andrew-beck"
   },
   "team": {
-    "name": "New York Giants",
-    "abbreviation": "NYG",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-    "color": "003c7f"
+    "name": "New York Jets",
+    "abbreviation": "NYJ",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+    "color": "115740"
   },
   "facts": {
-    "Age": 25,
-    "Height": "6' 0\"",
-    "Weight": "192 lbs",
-    "From": "Lafayette, LA",
-    "College": "Louisiana",
+    "Age": 30,
+    "Height": "6' 3\"",
+    "Weight": "255 lbs",
+    "From": "Tampa, FL",
+    "College": "Texas",
     "Draft": "Undrafted",
-    "Experience": "2nd Season"
+    "Experience": "7th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Dalen Cambre (born April 10, 2001) is an American professional football wide receiver for the New York Giants of the National Football League (NFL). He previously played college football for the Louisiana Ragin' Cajuns."
+        "text": "Andrew Beck (born May 15, 1996) is an American professional football fullback for the New York Jets of the National Football League (NFL). He played college football for the Texas Longhorns."
       },
       {
         "heading": "Early life",
-        "text": "Cambre attended high school at St. Thomas More Catholic located in Lafayette, Louisiana. Coming out of high school, he committed to play college football for the Louisiana Ragin' Cajuns."
+        "text": "Beck attended and played high school football at Henry B. Plant High School."
       },
       {
         "heading": "College career",
-        "text": "His most memorable moment as a Ragin' Cajun was in week seven of the 2023 season, where he blocked a punt late in the fourth quarter in a 34–30 victory over Texas State. During his collegiate career from 2020 through 2024, Cambre appeared in 63 games, where he hauled in ten receptions for 123 yards, and tallied 17 tackles, two blocked punts, a fumble recovery, and a touchdown, as he was known as a special team's ace."
+        "text": "Beck was a member of the Texas Longhorns football team for five seasons. He became a starter at tight end and H-back for the team as a sophomore, catching eight passes for 77 yards while serving primarily as a blocker. In his junior season, Beck caught four passes for 82 yards and two touchdowns while blocking for the nation's leading rusher, D'Onta Foreman. He missed the entirety of his senior season and was forced to use a medical redshirt after breaking his foot in a preseason practice. As a redshirt senior, Beck had 28 receptions for 281 yards and two touchdowns and was named first-team All-Big 12 Conference."
       },
       {
         "heading": "Lately",
-        "text": "After not being selected in the 2025 NFL draft, Cambre signed with the New York Giants as an undrafted free agent. He entered the 2025 season, fighting for a 53-man roster spot, as a special teams ace and a standout in training camp. Cambre was waived on August 26 as part of final roster cuts and re-signed to the practice squad on September 15. He was promoted to the active roster on December 13. On August 30, 2026, Cambre was waived by the Giants; he was re-signed to the team's practice squad the following day. On September 12, Cambre was signed to the active roster off the practice squad, following the release of Darius Slayton. On September 14, he was waived by the Giants."
+        "text": "On February 7, 2025, Beck signed with the New York Jets. After playing all 17 games in 2025, he re-signed with the team on March 12, 2026. In Week 9 of 2026 against the Kansas City Chiefs, Beck served as the kickoff specialist. The Jets had surrendered a kickoff return touchdown the week prior and opted to replace usual kicker Jason Sanders with Beck to have an extra tackler."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Dalen_Cambre",
-    "title": "Dalen Cambre"
+    "url": "https://en.wikipedia.org/wiki/Andrew_Beck_(American_football)",
+    "title": "Andrew Beck (American football)"
   },
   "stats": {
     "labels": [
-      "REC",
-      "TGTS",
+      "CAR",
       "YDS",
       "AVG",
-      "TD"
+      "TD",
+      "REC"
     ],
-    "rows": []
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "4",
+          "4",
+          "1.0",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "13",
+          "15",
+          "1.2",
+          "2",
+          "31"
+        ]
+      }
+    ]
   },
   "recent_games": [
     {
-      "date": "2026-10-11T17:00:00.000+00:00",
-      "opponent": "WSH",
+      "date": "2026-11-29T18:00:00.000+00:00",
+      "opponent": "MIA",
       "at_vs": "@",
-      "result": "T",
-      "score": "27-27 OT",
+      "result": "W",
+      "score": "23-12",
       "stats": {
-        "REC": "0",
-        "TGTS": "0",
+        "CAR": "2",
+        "YDS": "3",
+        "TD": "1",
+        "REC": "0"
+      }
+    },
+    {
+      "date": "2026-11-22T21:05:00.000+00:00",
+      "opponent": "LAC",
+      "at_vs": "@",
+      "result": "W",
+      "score": "27-24",
+      "stats": {
+        "CAR": "0",
         "YDS": "0",
-        "TD": "0"
+        "TD": "0",
+        "REC": "0"
+      }
+    },
+    {
+      "date": "2026-11-15T18:00:00.000+00:00",
+      "opponent": "BUF",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "31-12",
+      "stats": {
+        "CAR": "1",
+        "YDS": "2",
+        "TD": "0",
+        "REC": "0"
+      }
+    },
+    {
+      "date": "2026-11-08T18:00:00.000+00:00",
+      "opponent": "KC",
+      "at_vs": "@",
+      "result": "L",
+      "score": "35-12",
+      "stats": {
+        "CAR": "0",
+        "YDS": "0",
+        "TD": "0",
+        "REC": "0"
+      }
+    },
+    {
+      "date": "2026-11-01T18:00:00.000+00:00",
+      "opponent": "LV",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "38-33",
+      "stats": {
+        "CAR": "0",
+        "YDS": "0",
+        "TD": "0",
+        "REC": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Dalen+Cambre+NFL+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Andrew+Beck+NFL+highlights",
     "videos": [
       {
-        "id": "VZVlCav6ELA",
-        "title": "Dalen Cambre | Wide Receiver | Louisina Career Highlights | 2025 NFL Draft"
+        "id": "k-7RaRGZ9wM",
+        "title": "Andrew Beck || 2019-20 Highlights || Denver Broncos TE\\FB"
       },
       {
-        "id": "iR2jqrSB0pI",
-        "title": "Dalen Cambre 2014 Highlight Reel"
+        "id": "82wenNkeUvA",
+        "title": "Andrew Beck || 2022-23 Highlights || Houston Texans TE/FB"
       },
       {
-        "id": "WKHvDdlPZ6w",
-        "title": "Jameis Winston to Dalen Cambre - New York Giants Training Camp 2025"
+        "id": "AbMvcwxgNis",
+        "title": "Amazing kick return by Isaiah Davis leads to rushing TD by Andrew Beck"
       }
     ]
   },
   "news": [
     {
-      "headline": "Touchdown! Dalen Cambre scores vs. Liberty",
-      "url": "http://www.espn.com/video/clip?id=32675142"
+      "headline": "Texans' Beck muffs kick, returns it for first fullback score since 2005",
+      "url": "https://www.espn.com/nfl/story/_/id/38480637/texans-fullback-beck-muffs-kick-returns-td"
+    },
+    {
+      "headline": "Denver Broncos TE Andrew Beck wins NFL's Salute to Service Award",
+      "url": "https://www.espn.com/nfl/story/_/id/33253109/denver-broncos-te-andrew-beck-wins-nfl-salute-service-award"
+    },
+    {
+      "headline": "Jimmy Graham, Andrew Beck, Jarret Johnson finalists for Salute to Service Award",
+      "url": "https://www.espn.com/nfl/story/_/id/33108416/jimmy-graham-andrew-beck-jarret-johnson-finalists-salute-service-award"
     }
   ]
 }
