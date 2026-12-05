@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-06",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "3138196",
+    "name": "Cameron Johnson",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png",
+    "jersey": "#23",
+    "position": "Forward",
+    "espn_url": "https://www.espn.com/nba/player/_/id/3138196/cameron-johnson"
+  },
+  "team": {
+    "name": "Denver Nuggets",
+    "abbreviation": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+    "color": "0e2240"
+  },
+  "facts": {
+    "Age": 30,
+    "Height": "6' 8\"",
+    "Weight": "210 lbs",
+    "From": "Moon Township, PA",
+    "College": "North Carolina",
+    "Draft": "2019: Rd 1, Pk 11 (MIN)",
+    "Experience": "8th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Cameron Jordan Johnson (born March 3, 1996) is an American professional basketball player for the Denver Nuggets of the National Basketball Association (NBA). He played college basketball for the Pittsburgh Panthers and the North Carolina Tar Heels. Drafted by the Minnesota Timberwolves with the eleventh overall pick in the 2019 NBA draft, Johnson was traded to the Phoenix Suns on draft night. During his sophomore season, he reached the 2021 NBA Finals with the Suns. He spent three full seasons in Phoenix before being traded to the Brooklyn Nets in February 2023. After nearly three full seasons with Brooklyn, Johnson was traded to the Nuggets in 2025."
+      },
+      {
+        "heading": "High school career",
+        "text": "As a junior in high school, Johnson was a 6-foot-2 point guard before having a growth spurt. He graduated from Our Lady of the Sacred Heart. As a senior at OLSH, Johnson averaged 27.8 points, eight rebounds and five assists per game. He finished his career with 1,175 points. He signed with Pittsburgh in April 2014."
+      },
+      {
+        "heading": "College career",
+        "text": "Johnson suffered a shoulder injury shortly into his first year at Pittsburgh and was allowed to redshirt during that season in order to undergo rehabilitation for his injury.  He was used as a substitute during his redshirt freshman year. As a redshirt sophomore at Pitt, Johnson averaged 11.9 points per game and hit 41.5% of his three-point attempts. Johnson graduated from Pittsburgh with a degree in communications in three years. He took advantage of the graduate transfer rule and moved to North Carolina without sitting out a year. The University of Pittsburgh initially refused to allow his release to their in-conference rival Tar Heels but eventually relented."
+      },
+      {
+        "heading": "Lately",
+        "text": "On November 19, 2024, Johnson had his best career game with the Nets, scoring 34 points and hitting 6 threes, leading them to a 1-point win over the Charlotte Hornets. On July 8, 2025, Johnson was traded to the Denver Nuggets in exchange for Michael Porter Jr. and a 2032 first-round pick. On December 25, Johnson was ruled out for four-to-six weeks after suffering a bone bruise and hyperextended right knee. On February 7, 2026, he returned from injury, scoring 14 points in 27 minutes during a 136–120 victory over the Chicago Bulls."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Johnson is Catholic. When the national anthem is played before games, he recites Psalm 23. In Phoenix he also wore the jersey number 23 in part because of Psalm 23. Johnson's brother, Donovan “Puff” Johnson, plays basketball for the Ohio State University Buckeyes. Johnson's mother, a Croatian American, is a school nurse. This inspired Johnson to give out special appreciation to healthcare workers and their families on their February 7, 2021 home game against the Boston Celtics, the Suns' first home game since March 8, 2020 to have fans enter their arena after dealing with the COVID-19 pandemic. Johnson is also a highly respected gamer, his favorite game being Kingdom Hearts 2."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Cameron_Johnson",
+    "title": "Cameron Johnson"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "17",
+          "29.5",
+          "12.9",
+          "3.4",
+          "2.4",
+          "43.9",
+          "34.3"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "411",
+          "27.2",
+          "12.8",
+          "3.9",
+          "2.0",
+          "45.6",
+          "39.4"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-03T00:00:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "@",
+      "result": "L",
+      "score": "119-103",
+      "stats": {
+        "MIN": "31",
+        "PTS": "11",
+        "REB": "3",
+        "AST": "3"
+      }
+    },
+    {
+      "date": "2026-12-01T00:00:00.000+00:00",
+      "opponent": "DET",
+      "at_vs": "@",
+      "result": "L",
+      "score": "112-99",
+      "stats": {
+        "MIN": "36",
+        "PTS": "18",
+        "REB": "3",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-11-29T23:00:00.000+00:00",
+      "opponent": "TOR",
+      "at_vs": "@",
+      "result": "L",
+      "score": "118-105",
+      "stats": {
+        "MIN": "27",
+        "PTS": "10",
+        "REB": "3",
+        "AST": "3"
+      }
+    },
+    {
+      "date": "2026-11-28T02:30:00.000+00:00",
+      "opponent": "UTAH",
+      "at_vs": "@",
+      "result": "W",
+      "score": "120-107",
+      "stats": {
+        "MIN": "28",
+        "PTS": "14",
+        "REB": "2",
+        "AST": "3"
+      }
+    },
+    {
+      "date": "2026-11-25T03:00:00.000+00:00",
+      "opponent": "DAL",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "120-101",
+      "stats": {
+        "MIN": "34",
+        "PTS": "17",
+        "REB": "5",
+        "AST": "3"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Cameron+Johnson+NBA+highlights",
+    "videos": [
+      {
+        "id": "iN8FIFG4JGw",
+        "title": "Cam Johnson *SEASON-HIGH* 23 Points | Game Highlights DEN vs. MEM"
+      },
+      {
+        "id": "j2SiTp14pEY",
+        "title": "Cam Johnson BEST HIGHLIGHTS 24-25 Season"
+      },
+      {
+        "id": "Kd9OeTdo8AY",
+        "title": "Cam Johnson Highlights vs. SAS 11/28/25"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Cameron Johnson is ejected after review for elbowing Austin Reaves",
+      "url": "https://www.espn.com/video/clip/_/id/50199856/cameron-johnson-ejected-review-elbowing-austin-reaves"
+    },
+    {
+      "headline": "Cameron Johnson drains it from downtown for Denver",
+      "url": "https://www.espn.com/video/clip/_/id/50163303/cameron-johnson-drains-downtown-denver"
+    },
+    {
+      "headline": "Cameron Johnson throws down powerful dunk vs. Utah Jazz",
+      "url": "https://www.espn.com/video/clip/_/id/50121377/cameron-johnson-throws-powerful-dunk-vs-utah-jazz"
+    }
+  ]
+}
