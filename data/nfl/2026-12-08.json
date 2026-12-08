@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-08",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4714771",
+    "name": "Drew Allar",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4714771.png",
+    "jersey": "#16",
+    "position": "Quarterback",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4714771/drew-allar"
+  },
+  "team": {
+    "name": "Pittsburgh Steelers",
+    "abbreviation": "PIT",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+    "color": "000000"
+  },
+  "facts": {
+    "Age": 22,
+    "Height": "6' 5\"",
+    "Weight": "228 lbs",
+    "From": "Medina, OH",
+    "College": "Penn State",
+    "Draft": "2026: Rd 3, Pk 76 (PIT)",
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Drew Patrick Allar (born March 8, 2004) is an American professional football quarterback for the Pittsburgh Steelers of the National Football League (NFL). He played college football for the Penn State Nittany Lions and was selected by the Steelers in the third round of the 2026 NFL draft."
+      },
+      {
+        "heading": "Early life",
+        "text": "Allar was born in Brunswick, Ohio, and grew up in Medina, Ohio, where he attended Medina High School. He became Medina's starting quarterback as a sophomore and passed for 1,802 yards and 23 touchdowns. Allar passed for 2,962 yards with 26 touchdowns during his junior season. As a senior, he completed 305 of 509 pass attempts (59.9%) for 4,444 yards and 48 touchdowns with seven interceptions and also rushed for 406 yards and nine touchdowns. Following the end of the season, Allar was named Ohio Mr. Football. Over the course of his high school career, Allar completed 630 of 1,149 pass attempts for 9,103 yards and 98 touchdowns with 20 interceptions."
+      },
+      {
+        "heading": "College career",
+        "text": "Allar joined the Penn State Nittany Lions as an early enrollee in January 2022. He was named the Nittany Lions' backup quarterback entering the 2022 season opener. Allar made his college debut in the season opener against Purdue, completing two passes on four attempts for 26 yards when starter Sean Clifford left the game due to an apparent knee injury. He played in nine games, all coming off of the bench, during his freshman season and completed 35 of 60 pass attempts for 344 yards and four touchdowns while also rushing for 52 yards and one touchdown. On October 11, 2025, Allar suffered a season-ending ankle injury in a loss against Northwestern."
+      },
+      {
+        "heading": "Lately",
+        "text": "Allar made his professional debut on August 13, 2026 during the first preseason game against the Green Bay Packers, where he completed 10 out of 13 passes for 153 yards and 3 touchdowns , 2 passing and 1 rushing. The 2026 season began with Allar being one of four quarterbacks on the Steelers' final 53-player roster. He was named third string quarterback alongside Will Howard behind Mason Rudolph and Aaron Rodgers."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Drew_Allar",
+    "title": "Drew Allar"
+  },
+  "stats": {
+    "labels": [
+      "CMP",
+      "ATT",
+      "CMP%",
+      "YDS",
+      "TD",
+      "INT",
+      "RTG"
+    ],
+    "rows": []
+  },
+  "recent_games": [],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Drew+Allar+NFL+highlights",
+    "videos": [
+      {
+        "id": "nSby5tQEV_A",
+        "title": "Drew Allar | 2025 Highlights"
+      },
+      {
+        "id": "xanshVryvDU",
+        "title": "Drew Allar 2026 Preseason Highlights"
+      },
+      {
+        "id": "fRxc6t_Cvlk",
+        "title": "Every Drew Allar Pass and Rush Attempt vs. Bills | 2026 Preseason Week 3"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Steelers keep QBs Rudolph, Howard, Allar on roster behind Rodgers",
+      "url": "https://www.espn.com/nfl/story/_/id/49777239/steelers-keep-mason-rudolph-howard-drew-allar-initial-53-man-roster-aaron-rodgers"
+    },
+    {
+      "headline": "Steelers QBs Howard, Allar sputter in preseason dud vs. Jets",
+      "url": "https://www.espn.com/nfl/story/_/id/49687242/steelers-qbs-howard-drew-allar-fail-move-offense-preseason-loss-jets"
+    },
+    {
+      "headline": "Howard, Allar to get all of Steelers' QB reps vs. Jets",
+      "url": "https://www.espn.com/nfl/story/_/id/49660895/howard-allar-get-all-steelers-qb-reps-vs-jets"
+    }
+  ]
+}
