@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-08",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "4433149",
+    "name": "LJ Cryer",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433149.png",
+    "jersey": "#18",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nba/player/_/id/4433149/lj-cryer"
+  },
+  "team": {
+    "name": "Golden State Warriors",
+    "abbreviation": "GS",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+    "color": "fdb927"
+  },
+  "facts": {
+    "Age": 25,
+    "Height": "6' 0\"",
+    "Weight": "200 lbs",
+    "From": "Katy, TX",
+    "College": "Houston",
+    "Draft": "Undrafted",
+    "Experience": "2nd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Lionel Cryer Jr. (born October 9, 2001) is an American professional basketball player for the Golden State Warriors of the National Basketball Association (NBA), on a two-way contract with the Santa Cruz Warriors of the NBA G League. He played college basketball for the Baylor Bears and Houston Cougars."
+      },
+      {
+        "heading": "High school career",
+        "text": "Cryer played basketball for Morton Ranch High School in Katy, Texas. As a junior, he averaged 27.5 points, 5.8 assists, and 2.9 rebounds per game, earning District 19-6A MVP honors. In the regular season finale of his senior season, Cryer had a 50-point, 10-assist game against Mayde Creek High School. In his senior season, Cryer averaged 34.2 points, 5.3 assists, 2.6 rebounds and 2.4 steals per game. He finished with 3,488 career points, the most in Houston area public school history. Cryer was selected as All-Greater Houston Player of the Year by the Houston Chronicle, and repeated as District 19-6A MVP."
+      },
+      {
+        "heading": "College career",
+        "text": "Cryer received limited playing time as a freshman at Baylor, averaging 3.4 points per game as his team won the national championship. On November 20, 2021, he scored 21 points in an 86–48 victory against Stanford. On January 29, 2022, Cryer was ruled out after aggravating a right foot injury. He averaged 13.5 points, 1.7 assists and 1.5 rebounds per game. As a junior, Cryer was named to the Third Team All-Big 12. He averaged 15.0 points, 2.1 rebounds and 2.0 assists per game. Following the season, Cryer transferred to Houston. He averaged 15.5 points, 2.4 rebounds, 1.9 assists, and 1.1 steals per game as a senior. Cryer was named to the Second Team All-Big 12."
+      },
+      {
+        "heading": "Lately",
+        "text": "After going undrafted in the 2025 NBA draft, Cryer joined the Golden State Warriors for the 2025 NBA Summer League. On June 27, 2025, he was signed to an Exhibit 10 contract. Cryer was waived by the Warriors on October 18. For the 2025–26 season, he was added to the training camp roster of the Warriors' NBA G League affiliate, the Santa Cruz Warriors. Cryer signed a two-way contract with Golden State on December 2. On April 1, 2026, Cryer made his first career start, recording a career-high 17 points, one rebound, and three assists in a 127–113 loss to the San Antonio Spurs. On 2 July, 2026, he joined the Warriors for the 2026 NBA Summer League."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Cryer's father, Lionel Sr., played college football as a linebacker for Grambling State. His younger brother, Justin, played the same position at Royal High School in Brookshire, Texas, where his father served as defensive coordinator."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/LJ_Cryer",
+    "title": "LJ Cryer"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "15",
+          "10.7",
+          "6.1",
+          "0.4",
+          "1.7",
+          "38.3",
+          "37.9"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "33",
+          "13.7",
+          "7.2",
+          "1.0",
+          "1.3",
+          "39.4",
+          "38.8"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-11-28T02:30:00.000+00:00",
+      "opponent": "POR",
+      "at_vs": "@",
+      "result": "L",
+      "score": "116-94",
+      "stats": {
+        "MIN": "2",
+        "PTS": "2",
+        "REB": "0",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-23T01:30:00.000+00:00",
+      "opponent": "BOS",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "88-87",
+      "stats": {
+        "MIN": "11",
+        "PTS": "3",
+        "REB": "0",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-11-20T01:00:00.000+00:00",
+      "opponent": "MEM",
+      "at_vs": "@",
+      "result": "L",
+      "score": "126-98",
+      "stats": {
+        "MIN": "12",
+        "PTS": "9",
+        "REB": "0",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-11-19T01:00:00.000+00:00",
+      "opponent": "DAL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "116-94",
+      "stats": {
+        "MIN": "19",
+        "PTS": "9",
+        "REB": "0",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-11-17T01:00:00.000+00:00",
+      "opponent": "NO",
+      "at_vs": "@",
+      "result": "L",
+      "score": "115-94",
+      "stats": {
+        "MIN": "24",
+        "PTS": "7",
+        "REB": "1",
+        "AST": "3"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=LJ+Cryer+NBA+highlights",
+    "videos": [
+      {
+        "id": "q1seGvV_Vgg",
+        "title": "LJ Cryer vs Blazers - 14 Points in 12 minutes - 10/8/25"
+      },
+      {
+        "id": "K_ta9A6SBHY",
+        "title": "Watch LJ Cryer highlights in Warriors’ loss vs. Spurs | NBC Sports BA"
+      },
+      {
+        "id": "lhX_9snu6rI",
+        "title": "LJ Cryer Player Full High Lowlights vs Rockets 11 11 2026 NBA Regular Season Game"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "LJ Cryer hits five 3s as Warriors top Knicks",
+      "url": "http://www.espn.com/nba-summer-league/recap/_/gameId/401881876/league/nba-summer-las-vegas"
+    },
+    {
+      "headline": "L.J. Cryer knocks down the 3-pointer",
+      "url": "https://www.espn.com/video/clip/_/id/49319501/lj-cryer-knocks-3-pointer"
+    }
+  ]
+}

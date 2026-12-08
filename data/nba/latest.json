@@ -1,55 +1,51 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "sport": "nba",
   "league": "NBA",
   "player": {
-    "id": "3138196",
-    "name": "Cameron Johnson",
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png",
+    "id": "5258459",
+    "name": "Ebuka Okorie",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5258459.png",
     "jersey": "#23",
-    "position": "Forward",
-    "espn_url": "https://www.espn.com/nba/player/_/id/3138196/cameron-johnson"
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nba/player/_/id/5258459/ebuka-okorie"
   },
   "team": {
-    "name": "Denver Nuggets",
-    "abbreviation": "DEN",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-    "color": "0e2240"
+    "name": "Detroit Pistons",
+    "abbreviation": "DET",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+    "color": "1d428a"
   },
   "facts": {
-    "Age": 30,
-    "Height": "6' 8\"",
-    "Weight": "210 lbs",
-    "From": "Moon Township, PA",
-    "College": "North Carolina",
-    "Draft": "2019: Rd 1, Pk 11 (MIN)",
-    "Experience": "8th Season"
+    "Age": 19,
+    "Height": "6' 2\"",
+    "Weight": "186 lbs",
+    "From": "Nashua, NH",
+    "College": "Stanford",
+    "Draft": "2026: Rd 1, Pk 17 (OKC)",
+    "Experience": "Rookie"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Cameron Jordan Johnson (born March 3, 1996) is an American professional basketball player for the Denver Nuggets of the National Basketball Association (NBA). He played college basketball for the Pittsburgh Panthers and the North Carolina Tar Heels. Drafted by the Minnesota Timberwolves with the eleventh overall pick in the 2019 NBA draft, Johnson was traded to the Phoenix Suns on draft night. During his sophomore season, he reached the 2021 NBA Finals with the Suns. He spent three full seasons in Phoenix before being traded to the Brooklyn Nets in February 2023. After nearly three full seasons with Brooklyn, Johnson was traded to the Nuggets in 2025."
+        "text": "Chukwuebuka Charles Okorie (born April 10, 2007) is an American professional basketball player for the Detroit Pistons of the National Basketball Association (NBA). He played college basketball for the Stanford Cardinal, where he set multiple Cardinal freshman records, including the most points scored in a career debut and most games of 30+ points by an underclassman. Okorie was selected with the 17th overall pick in the 2026 NBA Draft by the Oklahoma City Thunder, subsequently traded to the Memphis Grizzlies and then to the Detroit Pistons."
       },
       {
-        "heading": "High school career",
-        "text": "As a junior in high school, Johnson was a 6-foot-2 point guard before having a growth spurt. He graduated from Our Lady of the Sacred Heart. As a senior at OLSH, Johnson averaged 27.8 points, eight rebounds and five assists per game. He finished his career with 1,175 points. He signed with Pittsburgh in April 2014."
+        "heading": "Early life and high school",
+        "text": "Okorie is of Nigerian descent, raised in Nashua, New Hampshire. He attended Cushing Academy for 3 years, then transferred to Brewster Academy in Wolfeboro, New Hampshire for his senior year. Initially, Okorie committed to play college basketball for the Harvard Crimson. But after his senior season where he was named the New Hampshire Boys Gatorade Player of the Year, he flipped his commitment to play for the Stanford Cardinal."
       },
       {
         "heading": "College career",
-        "text": "Johnson suffered a shoulder injury shortly into his first year at Pittsburgh and was allowed to redshirt during that season in order to undergo rehabilitation for his injury.  He was used as a substitute during his redshirt freshman year. As a redshirt sophomore at Pitt, Johnson averaged 11.9 points per game and hit 41.5% of his three-point attempts. Johnson graduated from Pittsburgh with a degree in communications in three years. He took advantage of the graduate transfer rule and moved to North Carolina without sitting out a year. The University of Pittsburgh initially refused to allow his release to their in-conference rival Tar Heels but eventually relented."
+        "text": "Okorie entered his true freshman season as a starter for the Cardinal. In his collegiate debut on November 4, 2025, he put up 26 points in a victory over Portland State, a freshman debut record for the Cardinal. On November 8, Okorie dropped 29 points in a win versus Montana. On November 11, he recorded 21 points and three assists in a win over Montana State. On November 18, Okorie scored 26 points, while adding five assists in a victory against Louisiana. On November 27, he dropped 25 points in a win against Minnesota. In December 20, Okorie set the Cardinal single-game record for most points scored by a freshman with 32 in a victory over Colorado."
       },
       {
         "heading": "Lately",
-        "text": "On November 19, 2024, Johnson had his best career game with the Nets, scoring 34 points and hitting 6 threes, leading them to a 1-point win over the Charlotte Hornets. On July 8, 2025, Johnson was traded to the Denver Nuggets in exchange for Michael Porter Jr. and a 2032 first-round pick. On December 25, Johnson was ruled out for four-to-six weeks after suffering a bone bruise and hyperextended right knee. On February 7, 2026, he returned from injury, scoring 14 points in 27 minutes during a 136–120 victory over the Chicago Bulls."
-      },
-      {
-        "heading": "Personal life",
-        "text": "Johnson is Catholic. When the national anthem is played before games, he recites Psalm 23. In Phoenix he also wore the jersey number 23 in part because of Psalm 23. Johnson's brother, Donovan “Puff” Johnson, plays basketball for the Ohio State University Buckeyes. Johnson's mother, a Croatian American, is a school nurse. This inspired Johnson to give out special appreciation to healthcare workers and their families on their February 7, 2021 home game against the Boston Celtics, the Suns' first home game since March 8, 2020 to have fans enter their arena after dealing with the COVID-19 pandemic. Johnson is also a highly respected gamer, his favorite game being Kingdom Hearts 2."
+        "text": "On June 23, 2026, Okorie was selected 17th overall by the Oklahoma City Thunder in the 2026 NBA draft. He was then traded to the Memphis Grizzlies, who afterward traded him to the Detroit Pistons for three future second round picks and their original spot at pick 21 (Karim López). On November 11, 2026, Okorie was sent down to the Piston's G-League team, the Motor City Cruise."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Cameron_Johnson",
-    "title": "Cameron Johnson"
+    "url": "https://en.wikipedia.org/wiki/Ebuka_Okorie",
+    "title": "Ebuka Okorie"
   },
   "stats": {
     "labels": [
@@ -65,125 +61,125 @@
       {
         "name": "2026-27",
         "values": [
-          "17",
-          "29.5",
-          "12.9",
-          "3.4",
-          "2.4",
-          "43.9",
-          "34.3"
+          "5",
+          "4.0",
+          "2.2",
+          "0.4",
+          "0.6",
+          "33.3",
+          "0.0"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "411",
-          "27.2",
-          "12.8",
-          "3.9",
-          "2.0",
-          "45.6",
-          "39.4"
+          "5",
+          "4.0",
+          "2.2",
+          "0.4",
+          "0.6",
+          "33.3",
+          "0.0"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-12-03T00:00:00.000+00:00",
-      "opponent": "PHI",
-      "at_vs": "@",
-      "result": "L",
-      "score": "119-103",
+      "date": "2026-11-10T00:00:00.000+00:00",
+      "opponent": "WSH",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "122-111",
       "stats": {
-        "MIN": "31",
-        "PTS": "11",
-        "REB": "3",
-        "AST": "3"
+        "MIN": "6",
+        "PTS": "5",
+        "REB": "0",
+        "AST": "0"
       }
     },
     {
-      "date": "2026-12-01T00:00:00.000+00:00",
-      "opponent": "DET",
+      "date": "2026-11-03T00:30:00.000+00:00",
+      "opponent": "CHA",
       "at_vs": "@",
-      "result": "L",
-      "score": "112-99",
+      "result": "W",
+      "score": "124-91",
       "stats": {
-        "MIN": "36",
-        "PTS": "18",
-        "REB": "3",
+        "MIN": "6",
+        "PTS": "4",
+        "REB": "2",
         "AST": "1"
       }
     },
     {
-      "date": "2026-11-29T23:00:00.000+00:00",
-      "opponent": "TOR",
-      "at_vs": "@",
-      "result": "L",
-      "score": "118-105",
-      "stats": {
-        "MIN": "27",
-        "PTS": "10",
-        "REB": "3",
-        "AST": "3"
-      }
-    },
-    {
-      "date": "2026-11-28T02:30:00.000+00:00",
-      "opponent": "UTAH",
+      "date": "2026-10-30T23:30:00.000+00:00",
+      "opponent": "BKN",
       "at_vs": "@",
       "result": "W",
-      "score": "120-107",
+      "score": "110-94",
       "stats": {
-        "MIN": "28",
-        "PTS": "14",
-        "REB": "2",
-        "AST": "3"
+        "MIN": "3",
+        "PTS": "0",
+        "REB": "0",
+        "AST": "0"
       }
     },
     {
-      "date": "2026-11-25T03:00:00.000+00:00",
-      "opponent": "DAL",
-      "at_vs": "vs",
+      "date": "2026-10-28T00:00:00.000+00:00",
+      "opponent": "NY",
+      "at_vs": "@",
       "result": "L",
-      "score": "120-101",
+      "score": "111-97",
       "stats": {
-        "MIN": "34",
-        "PTS": "17",
-        "REB": "5",
-        "AST": "3"
+        "MIN": "4",
+        "PTS": "0",
+        "REB": "0",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-10-25T23:30:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "@",
+      "result": "W",
+      "score": "106-93",
+      "stats": {
+        "MIN": "2",
+        "PTS": "2",
+        "REB": "0",
+        "AST": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Cameron+Johnson+NBA+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Ebuka+Okorie+NBA+highlights",
     "videos": [
       {
-        "id": "iN8FIFG4JGw",
-        "title": "Cam Johnson *SEASON-HIGH* 23 Points | Game Highlights DEN vs. MEM"
+        "id": "Xi-xMdo6MoQ",
+        "title": "17th Overall Pick Ebuka Okorie BEST MOMENTS at 2026 NBA Summer League 🔥 18.6 PPG, 4.4 APG"
       },
       {
-        "id": "j2SiTp14pEY",
-        "title": "Cam Johnson BEST HIGHLIGHTS 24-25 Season"
+        "id": "VcgqYuI7lOQ",
+        "title": "Ebuka Okorie Had The Entire Bench LOSING IT After THIS 🔥"
       },
       {
-        "id": "Kd9OeTdo8AY",
-        "title": "Cam Johnson Highlights vs. SAS 11/28/25"
+        "id": "YtxVvla0mDc",
+        "title": "Ebuka Okorie | Every FGM/BLK/STL — 2026-27 Preseason Highlights"
       }
     ]
   },
   "news": [
     {
-      "headline": "Cameron Johnson is ejected after review for elbowing Austin Reaves",
-      "url": "https://www.espn.com/video/clip/_/id/50199856/cameron-johnson-ejected-review-elbowing-austin-reaves"
+      "headline": "Ebuka Okorie gets the and-1 to fall",
+      "url": "https://www.espn.com/video/clip/_/id/50438140/ebuka-okorie-gets-1-fall"
     },
     {
-      "headline": "Cameron Johnson drains it from downtown for Denver",
-      "url": "https://www.espn.com/video/clip/_/id/50163303/cameron-johnson-drains-downtown-denver"
+      "headline": "Ebuka Okorie buries shot vs. Phoenix Suns",
+      "url": "https://www.espn.com/video/clip/_/id/50113945/ebuka-okorie-buries-shot-vs-phoenix-suns"
     },
     {
-      "headline": "Cameron Johnson throws down powerful dunk vs. Utah Jazz",
-      "url": "https://www.espn.com/video/clip/_/id/50121377/cameron-johnson-throws-powerful-dunk-vs-utah-jazz"
+      "headline": "Ebuka Okorie drills 3 vs. Phoenix Suns",
+      "url": "https://www.espn.com/video/clip/_/id/49370931/ebuka-okorie-drills-3-vs-phoenix-suns"
     }
   ]
 }
