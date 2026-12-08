@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-09",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "4867424",
+    "name": "Spencer Jones",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4867424.png",
+    "jersey": "#78",
+    "position": "Center Fielder",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/4867424"
+  },
+  "team": {
+    "name": "New York Yankees",
+    "abbreviation": "NYY",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/nyy.png",
+    "color": "132448"
+  },
+  "facts": {
+    "Age": 25,
+    "Height": "6' 7\"",
+    "Weight": "240 lbs",
+    "From": "Encinitas, CA",
+    "College": "Vanderbilt",
+    "Draft": "2022: Rd 1, Pk 25 (NYY)",
+    "Experience": "1st Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Spencer George Jones (born May 14, 2001) is an American professional baseball outfielder for the New York Yankees of Major League Baseball (MLB). He made his MLB debut in 2026."
+      },
+      {
+        "heading": "Lately",
+        "text": "On May 8, 2026, the Yankees promoted Jones to the major leagues. He made his MLB debut that night as New York's designated hitter against the Milwaukee Brewers at American Family Field and went hitless across three at-bats with two strikeouts. He recorded his first MLB hit, a RBI single off Brewers pitcher Logan Henderson, on May 10. Jones was optioned back to Scranton/Wilkes-Barre on May 22 after hitting .167 with two RBI, three walks, and 12 strikeouts across 24 at-bats. Jones was recalled to the Yankees on June 5, taking the roster spot of the injured Aaron Judge. Against the Cleveland Guardians on June 9, he hit his first major league home run - a two-run home run off Slade Cecconi."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Spencer_Jones_(outfielder)",
+    "title": "Spencer Jones (outfielder)"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "AB",
+      "H",
+      "AVG",
+      "HR",
+      "RBI",
+      "BB",
+      "SO"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "86",
+          "261",
+          "64",
+          ".245",
+          "11",
+          "40",
+          "25",
+          "105"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "86",
+          "261",
+          "64",
+          ".245",
+          "11",
+          "40",
+          "25",
+          "105"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-10-08T00:00:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "4-3",
+      "stats": {
+        "AB": "2",
+        "H": "1",
+        "HR": "0",
+        "RBI": "1"
+      }
+    },
+    {
+      "date": "2026-10-06T00:00:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "@",
+      "result": "L",
+      "score": "5-2",
+      "stats": {
+        "AB": "4",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-10-03T22:30:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "@",
+      "result": "L",
+      "score": "1-0",
+      "stats": {
+        "AB": "3",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-10-01T00:00:00.000+00:00",
+      "opponent": "BOS",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "9-2",
+      "stats": {
+        "AB": "5",
+        "H": "1",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-09-30T00:00:00.000+00:00",
+      "opponent": "BOS",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "9-0",
+      "stats": {
+        "AB": "3",
+        "H": "1",
+        "HR": "0",
+        "RBI": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Spencer+Jones+MLB+highlights",
+    "videos": [
+      {
+        "id": "RehQEuDfi9o",
+        "title": "Spencer Jones | 2026 Highlights "
+      },
+      {
+        "id": "D9yyQZ1uuP0",
+        "title": "Spencer Jones drills his first homer at Yankee Stadium! 💪 | MLB Highlights"
+      },
+      {
+        "id": "7RhtkLzeyDg",
+        "title": "George Lombard Jr. and Spencer Jones go BACK-TO-BACK for the Yankees! 💥 | MLB Highlights"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Yankees rookie Spencer Jones flies out off catwalk in Game 2",
+      "url": "https://www.espn.com/mlb/story/_/id/50113752/yankees-rookie-spencer-jones-flies-catwalk-game-2"
+    },
+    {
+      "headline": "Fantasy baseball lineup advice for Tuesday: Jared Jones dominant down the stretch",
+      "url": "https://www.espn.com/fantasy/baseball/story/_/id/50000242/fantasy-baseball-pitcher-rankings-lineup-advice-tips-mlb-daily-notes-september-22-games"
+    },
+    {
+      "headline": "Fantasy baseball lineup advice: Look to Jared Jones, Martin Perez on short slate",
+      "url": "https://www.espn.com/fantasy/baseball/story/_/id/49883649/fantasy-baseball-pitcher-rankings-lineup-advice-tips-mlb-daily-notes-september-10-games"
+    }
+  ]
+}
