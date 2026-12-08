@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-09",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "3136777",
+    "name": "Jae'Sean Tate",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3136777.png",
+    "jersey": "#8",
+    "position": "Forward",
+    "espn_url": "https://www.espn.com/nba/player/_/id/3136777/jaesean-tate"
+  },
+  "team": {
+    "name": "Houston Rockets",
+    "abbreviation": "HOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+    "color": "ce0e2d"
+  },
+  "facts": {
+    "Age": 31,
+    "Height": "6' 4\"",
+    "Weight": "230 lbs",
+    "From": "Pickerington, OH",
+    "College": "Ohio State",
+    "Draft": "Undrafted",
+    "Experience": "7th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Jae'Sean Antoine Tate ( JAY-shawn; born October 28, 1995) is an American professional basketball player for the Houston Rockets of the National Basketball Association (NBA). He played college basketball for the Ohio State Buckeyes in the Big Ten Conference. Tate is represented by Beyond Athlete Management. Tate started his career overseas before joining the Rockets in 2020."
+      },
+      {
+        "heading": "Early life",
+        "text": "Tate is the oldest son of Jermaine Tate, who played basketball with the Ohio State Buckeyes in 1996–97 before transferring to Cincinnati and playing professionally overseas. His mother, Cori Key, was stabbed to death by her boyfriend Damiene Boles on July 31, 2004. Boles was convicted of the murder three years later. After his mother's death, Tate was raised by his father and stepmom Jenice alongside their three children. Tate went through anger management to process his emotions and has a tattoo of a key on his leg. Tate attended Pickerington High School Central, where he excelled at basketball and football."
+      },
+      {
+        "heading": "College career",
+        "text": "As a freshman, Tate posted 8.8 points and 5 rebounds per game. His averages climbed to 12.1 points and 5.5 rebounds per game since becoming a full-time starter against Northwestern on January 22, 2015. Tate was a Big Ten All-Freshman Team selection. Despite standing 6'4\", Tate sometimes played center on a Buckeyes team that featured 6'5\" point guard D'Angelo Russell. Tate averaged 11.7 points, 6.4 rebounds, and 1.5 assists per game as a sophomore. He missed the final seven games with a shoulder injury. He was a Big Ten Honorable Mention selection. Tate was an honorable mention All-Big Ten selection as a junior."
+      },
+      {
+        "heading": "Lately",
+        "text": "On February 23, 2026, Tate was ruled out for at least 4-to-6 weeks due to a Grade 2 MCL sprain in his right knee. He made 46 total appearances (including one start) for Houston during the 2025–26 season, averaging 2.8 points, 1.6 rebounds, and 0.5 assists. On July 23, 2026, Tate re–signed with the Rockets on a one–year, minimum–salary contract that included a partial guarantee."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Jae%27Sean_Tate",
+    "title": "Jae'Sean Tate"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "12",
+          "3.7",
+          "0.8",
+          "0.8",
+          "0.3",
+          "36.4",
+          "0.0"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "354",
+          "19.3",
+          "7.3",
+          "3.7",
+          "1.8",
+          "49.4",
+          "30.8"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-06T20:30:00.000+00:00",
+      "opponent": "PHX",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "121-110",
+      "stats": {
+        "MIN": "2",
+        "PTS": "0",
+        "REB": "0",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-29T01:30:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "131-93",
+      "stats": {
+        "MIN": "4",
+        "PTS": "2",
+        "REB": "0",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-19T00:00:00.000+00:00",
+      "opponent": "IND",
+      "at_vs": "@",
+      "result": "W",
+      "score": "119-104",
+      "stats": {
+        "MIN": "1",
+        "PTS": "0",
+        "REB": "0",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-11-17T00:30:00.000+00:00",
+      "opponent": "MIA",
+      "at_vs": "@",
+      "result": "L",
+      "score": "128-110",
+      "stats": {
+        "MIN": "12",
+        "PTS": "3",
+        "REB": "3",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-11-16T00:00:00.000+00:00",
+      "opponent": "WSH",
+      "at_vs": "@",
+      "result": "W",
+      "score": "147-119",
+      "stats": {
+        "MIN": "8",
+        "PTS": "4",
+        "REB": "2",
+        "AST": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Jae%27Sean+Tate+NBA+highlights",
+    "videos": [
+      {
+        "id": "HsJODMRHDgI",
+        "title": "Jae'Sean Tate Player Full High Lowlights vs Heat 16 11 2026 NBA Regular Season Game"
+      },
+      {
+        "id": "HKfA72IREsk",
+        "title": "Jae'Sean Tate | Scoring Highlights | Houston Rockets 2024-25"
+      },
+      {
+        "id": "n21BvBpJSTM",
+        "title": "Jae'Sean Tate | All Made Three Pointers | ROCKETS 22-23"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Jalen Green, Jae'Sean Tate banned 1 game for leaving bench",
+      "url": "https://www.espn.com/nba/story/_/id/35452581/jalen-green-jaesean-tate-banned-1-game-leaving-bench"
+    },
+    {
+      "headline": "Stephen Curry returns from 9-game absence, nets 47 as Warriors outlast Pelicans",
+      "url": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
+    }
+  ]
+}
