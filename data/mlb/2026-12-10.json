@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-10",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "4418686",
+    "name": "Jack Perkins",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4418686.png",
+    "jersey": "#50",
+    "position": "Starting Pitcher",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/4418686"
+  },
+  "team": {
+    "name": "Athletics",
+    "abbreviation": "ATH",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/ath.png",
+    "color": "003831"
+  },
+  "facts": {
+    "Age": 26,
+    "Height": "6' 1\"",
+    "Weight": "220 lbs",
+    "From": "Kokomo, IN",
+    "College": "Indiana",
+    "Draft": null,
+    "Experience": "2nd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Jackson Scott Perkins (born December 26, 1999) is an American professional baseball pitcher for the Athletics of Major League Baseball (MLB). He made his MLB debut in 2025."
+      },
+      {
+        "heading": "Lately",
+        "text": "Perkins missed the start of the 2025 season due to injury but made his season debut in May with the Triple-A Las Vegas Aviators. In nine starts, he posted a 3–2 record and 2.86 ERA with 68 strikeouts over 44 innings of work. On June 22, 2025, Perkins was promoted to the major leagues for the first time. He made his MLB debut that night versus the Cleveland Guardians at Sutter Health Park, pitching three scoreless innings in relief with two strikeouts. On June 28, Perkins recorded his first career save, pitching 3+1⁄3 scoreless innings of a 7–0 victory over the New York Yankees."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Jack_Perkins_(baseball)",
+    "title": "Jack Perkins (baseball)"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "GS",
+      "IP",
+      "ERA",
+      "BB",
+      "K"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "37",
+          "17",
+          "121.0",
+          "6.10",
+          "51",
+          "140"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "49",
+          "21",
+          "159.2",
+          "5.64",
+          "69",
+          "177"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-09-27T01:40:00.000+00:00",
+      "opponent": "HOU",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "13-2",
+      "stats": {
+        "IP": "5.0",
+        "H": "5",
+        "ER": "6",
+        "K": "9"
+      }
+    },
+    {
+      "date": "2026-09-20T17:40:00.000+00:00",
+      "opponent": "CLE",
+      "at_vs": "@",
+      "result": "L",
+      "score": "1-0",
+      "stats": {
+        "IP": "6.0",
+        "H": "5",
+        "ER": "1",
+        "K": "4"
+      }
+    },
+    {
+      "date": "2026-09-15T22:40:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "@",
+      "result": "L",
+      "score": "2-1",
+      "stats": {
+        "IP": "6.2",
+        "H": "4",
+        "ER": "0",
+        "K": "8"
+      }
+    },
+    {
+      "date": "2026-09-09T01:40:00.000+00:00",
+      "opponent": "TOR",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "4-2",
+      "stats": {
+        "IP": "5.0",
+        "H": "7",
+        "ER": "4",
+        "K": "3"
+      }
+    },
+    {
+      "date": "2026-09-04T01:40:00.000+00:00",
+      "opponent": "SEA",
+      "at_vs": "@",
+      "result": "W",
+      "score": "7-4",
+      "stats": {
+        "IP": "3.0",
+        "H": "4",
+        "ER": "3",
+        "K": "7"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Jack+Perkins+MLB+highlights",
+    "videos": [
+      {
+        "id": "U366TQphvck",
+        "title": "Jack Perkins 2025 MLB Highlights!"
+      },
+      {
+        "id": "Y-5uLMijFHM",
+        "title": "Jack Perkins credits fellow reliever Justin Sterner after Athletics' 2-1 win | NBC Sports CA"
+      },
+      {
+        "id": "hSH5ScgDM0I",
+        "title": "Mark Kotsay, Jack Perkins break down Athletics' blowout loss vs. Red Sox | NBC Sports California"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Fantasy baseball lineup advice for Thursday: Matchups bode well for Manaea, Perkins",
+      "url": "https://www.espn.com/fantasy/baseball/story/_/id/49307094/fantasy-baseball-pitcher-rankings-lineup-advice-tips-mlb-daily-notes-july-9-games"
+    },
+    {
+      "headline": "Fantasy baseball lineup advice for Saturday: Give Jack Perkins a chance?",
+      "url": "https://www.espn.com/fantasy/baseball/story/_/id/49143851/fantasy-baseball-pitcher-rankings-lineup-advice-tips-mlb-daily-notes-june-27-games"
+    }
+  ]
+}
