@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-10",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "3920814",
+    "name": "Austen Pleasants",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3920814.png",
+    "jersey": "#62",
+    "position": "Offensive Tackle",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/3920814/austen-pleasants"
+  },
+  "team": {
+    "name": "San Francisco 49ers",
+    "abbreviation": "SF",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+    "color": "aa0000"
+  },
+  "facts": {
+    "Age": 29,
+    "Height": "6' 7\"",
+    "Weight": "330 lbs",
+    "From": "Ironton, OH",
+    "College": "Ohio",
+    "Draft": "Undrafted",
+    "Experience": "2nd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Austen Pleasants (born August 22, 1997) is an American professional football offensive tackle for the San Francisco 49ers of the National Football League (NFL). He played college football for the Ohio Bobcats and signed with the Jacksonville Jaguars as an undrafted free agent in 2020. Pleasants has also been a member of the Carolina Panthers, Los Angeles Chargers, Chicago Bears, and Arizona Cardinals."
+      },
+      {
+        "heading": "Early life",
+        "text": "Pleasants was born on August 22, 1997, in Ironton, Ohio. He is the son of Michael Wilburn and Jennifer Vanderhoof-Pleasants and has a younger brother, Arik. Pleasants attended Dawson-Bryant High School in Coal Grove, Ohio, and was a four year letterman in football, basketball, and Track and Field. He earned multiple honors while playing as an offensive lineman and defensive tackle and was a two-star recruit as a lineman. Pleasants accepted a football scholarship offer from Ohio University over University of Akron and the University of Toledo."
+      },
+      {
+        "heading": "College career",
+        "text": "Pleasants redshirted his first college year for Ohio but finished his career with 28 games and 20 starts. Pleasants earned Second-team All-Mid-American Conference honors in 2019."
+      },
+      {
+        "heading": "Lately",
+        "text": "On December 17, 2024, Pleasants was signed to the San Francisco 49ers' practice squad. He was promoted to the active roster four days later. On April 17, 2025, Pleasants re-signed with the 49ers. On November 28, 2026, he was activated from injured reserve."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Austen_Pleasants",
+    "title": "Austen Pleasants"
+  },
+  "stats": {
+    "labels": [],
+    "rows": []
+  },
+  "recent_games": [],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Austen+Pleasants+NFL+highlights",
+    "videos": [
+      {
+        "id": "6onq-x1WzX0",
+        "title": "Everything You NEED To Know About 49ers New Starting Tackle: Austen Pleasants"
+      },
+      {
+        "id": "IcKddazRoUk",
+        "title": "LT #60 Austen Pleasants Senior Highlights"
+      },
+      {
+        "id": "kX9--jbqFck",
+        "title": "How Austen Pleasants Turned Fatherhood Into Impact | My Cause My Cleats"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Ohio OL Pleasants scores a TD",
+      "url": "https://www.espn.com/video/clip?id=27829891"
+    }
+  ]
+}
