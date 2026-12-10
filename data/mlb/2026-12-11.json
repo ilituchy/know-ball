@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-11",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "41293",
+    "name": "Brennen Davis",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/41293.png",
+    "jersey": "#78",
+    "position": "Center Fielder",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/41293"
+  },
+  "team": {
+    "name": "Seattle Mariners",
+    "abbreviation": "SEA",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/sea.png",
+    "color": "005c5c"
+  },
+  "facts": {
+    "Age": 27,
+    "Height": "6' 1\"",
+    "Weight": "210 lbs",
+    "From": "Chandler, AZ",
+    "College": null,
+    "Draft": "2018: Rd 2, Pk 62 (CHC)",
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Brennen Davis (born November 2, 1999) is an American professional baseball outfielder for the Seattle Mariners of Major League Baseball (MLB). He was selected by the Chicago Cubs in the 2nd round of the 2018 MLB draft."
+      },
+      {
+        "heading": "Lately",
+        "text": "On December 24, 2024, Davis signed a minor league contract with the New York Yankees. In 2025, he made 50 appearances for the Triple-A Scranton/Wilkes-Barre RailRiders, Double-A Somerset Patriots, and rookie-level Florida Complex League Yankees, batting a combined .271/.364/.612 with 17 home runs and 39 RBI. Davis elected free agency following the season on November 6, 2025. On December 18, 2025, Davis signed a minor league contract with the Seattle Mariners that included an invitation to spring training. On May 18, 2026, the Mariners added Davis to their 40-man roster and subsequently optioned him to the Triple-A Tacoma Rainiers."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Davis' father is former Chicago Bulls player Reggie Theus and his mother is Jakki Davis-Dollak. Theus never has been part of Davis' life. His mother is a former standout long jumper at the University of Washington."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Brennen_Davis",
+    "title": "Brennen Davis"
+  },
+  "stats": {
+    "labels": [],
+    "rows": []
+  },
+  "recent_games": [],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Brennen+Davis+MLB+highlights",
+    "videos": [
+      {
+        "id": "qQn-l-0NfDA",
+        "title": "BRENNEN DAVIS 2024 HIGHLIGHTS"
+      },
+      {
+        "id": "w0DB0aT_9XM",
+        "title": "Brennen Davis Goes Deep for the Smokies"
+      },
+      {
+        "id": "3WqtJnqkSHg",
+        "title": "Brennen Davis Hits Two Home Runs in the Futures Game"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Chicago Cubs prospect Brennen Davis hits two home runs, wins MVP award in National League's convincing Futures Game victory",
+      "url": "https://www.espn.com/mlb/story/_/id/31802660/chicago-cubs-prospect-brennen-davis-hits-two-home-runs-wins-mvp-award-national-league-convincing-futures-game-victory"
+    }
+  ]
+}
