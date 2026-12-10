@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-11",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "4432170",
+    "name": "Isaiah Jackson",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432170.png",
+    "jersey": "#23",
+    "position": "Forward",
+    "espn_url": "https://www.espn.com/nba/player/_/id/4432170/isaiah-jackson"
+  },
+  "team": {
+    "name": "LA Clippers",
+    "abbreviation": "LAC",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+    "color": "12173f"
+  },
+  "facts": {
+    "Age": 24,
+    "Height": "6' 8\"",
+    "Weight": "205 lbs",
+    "From": "Pontiac, MI",
+    "College": "Kentucky",
+    "Draft": "2021: Rd 1, Pk 22 (LAL)",
+    "Experience": "6th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Isaiah Ju'mar Jackson (born January 10, 2002) is an American professional basketball player for the Los Angeles Clippers of the National Basketball Association (NBA). He played college basketball for the Kentucky Wildcats. He was selected by the Los Angeles Lakers in the first round of the 2021 NBA draft before being traded to the Indiana Pacers."
+      },
+      {
+        "heading": "High school career",
+        "text": "As a freshman, Jackson played basketball for Lutheran Northwest High School in Rochester Hills, Michigan. He moved to Old Redford Academy in Detroit for his sophomore season. As a junior, Jackson competed for SPIRE Academy in Geneva, Ohio alongside LaMelo Ball and his Old Redford teammate Rocket Watts. He averaged 14.9 points and 10.4 rebounds per game. For his senior season, he transferred to Waterford Mott High School in Waterford, Michigan. Jackson averaged 19.1 points, 13 rebounds and 7.7 blocks per game as a senior. He was named to the Jordan Brand Classic roster."
+      },
+      {
+        "heading": "College career",
+        "text": "On December 1, 2020, Jackson recorded seven points, 12 rebounds and a career-high eight blocks in a 65–62 loss to seventh-ranked Kansas at the Champions Classic. He had the most single-game blocks by a Kentucky player since Willie Cauley-Stein in 2013. As a freshman, Jackson averaged 8.4 points, 6.6 rebounds and an SEC-high 2.6 blocks per game, earning SEC All-Defensive and All-Freshman Team honors. On March 17, 2021, he declared for the 2021 NBA draft while maintaining his college eligibility. He later signed with an agent, forgoing his remaining eligibility."
+      },
+      {
+        "heading": "Lately",
+        "text": "On July 11, 2025, Jackson re-signed with the Pacers on a three-year, $21 million contract. Jackson made 38 appearances (14 starts) for the Pacers during the 2025–26 season, recording averages of 6.4 points, 5.6 rebounds, and 0.8 assists. On February 5, 2026, Jackson, Bennedict Mathurin, two first-round picks and one second-round pick were traded to the Los Angeles Clippers in exchange for Ivica Zubac and Kobe Brown."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Isaiah_Jackson_(basketball)",
+    "title": "Isaiah Jackson (basketball)"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "21",
+          "16.9",
+          "7.9",
+          "4.7",
+          "1.6",
+          "62.9",
+          "37.5"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "240",
+          "15.4",
+          "7.1",
+          "4.5",
+          "0.8",
+          "60.7",
+          "22.2"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-07T00:00:00.000+00:00",
+      "opponent": "MIN",
+      "at_vs": "@",
+      "result": "L",
+      "score": "105-104",
+      "stats": {
+        "MIN": "22",
+        "PTS": "10",
+        "REB": "4",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-03T03:30:00.000+00:00",
+      "opponent": "MIN",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "124-122",
+      "stats": {
+        "MIN": "14",
+        "PTS": "11",
+        "REB": "5",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-12-02T02:00:00.000+00:00",
+      "opponent": "PHX",
+      "at_vs": "@",
+      "result": "W",
+      "score": "104-94",
+      "stats": {
+        "MIN": "17",
+        "PTS": "10",
+        "REB": "6",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-30T01:30:00.000+00:00",
+      "opponent": "GS",
+      "at_vs": "@",
+      "result": "L",
+      "score": "105-103",
+      "stats": {
+        "MIN": "17",
+        "PTS": "11",
+        "REB": "4",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-11-28T02:30:00.000+00:00",
+      "opponent": "NO",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "105-104",
+      "stats": {
+        "MIN": "10",
+        "PTS": "9",
+        "REB": "5",
+        "AST": "1"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Isaiah+Jackson+NBA+highlights",
+    "videos": [
+      {
+        "id": "e0Oa8FmPU3s",
+        "title": "Isaiah Jackson Player Full High Lowlights vs NUGGETS 14 10 2026 NBA PRESEASON Game"
+      },
+      {
+        "id": "bmlfKMN3a90",
+        "title": "Isaiah Jackson's 2023-24 Season Highlights | Indiana Pacers"
+      },
+      {
+        "id": "Ix0mwhDLy0Q",
+        "title": "Isaiah Jackson Player Full High Lowlights vs RAPTORS 10 10 2026 NBA PRESEASON Game"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Rudy Gobert posterized on vicious alley-oop by Isaiah Jackson",
+      "url": "https://www.espn.com/video/clip/_/id/50709545/rudy-gobert-posterized-vicious-alley-oop-isaiah-jackson"
+    },
+    {
+      "headline": "Isaiah Jackson with the massive block at the rim",
+      "url": "https://www.espn.com/video/clip/_/id/50672248/isaiah-jackson-massive-block-rim"
+    },
+    {
+      "headline": "Isaiah Jackson connects on alley-oop dunk",
+      "url": "https://www.espn.com/video/clip/_/id/50672084/isaiah-jackson-connects-alley-oop-dunk"
+    }
+  ]
+}
