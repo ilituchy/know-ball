@@ -1,74 +1,184 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "41293",
-    "name": "Brennen Davis",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/41293.png",
-    "jersey": "#78",
-    "position": "Center Fielder",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/41293"
+    "id": "42047",
+    "name": "Logan O'Hoppe",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/42047.png",
+    "jersey": "#4",
+    "position": "Designated Hitter",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/42047"
   },
   "team": {
-    "name": "Seattle Mariners",
-    "abbreviation": "SEA",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/sea.png",
-    "color": "005c5c"
+    "name": "Texas Rangers",
+    "abbreviation": "TEX",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/tex.png",
+    "color": "003278"
   },
   "facts": {
-    "Age": 27,
-    "Height": "6' 1\"",
-    "Weight": "210 lbs",
-    "From": "Chandler, AZ",
+    "Age": 26,
+    "Height": "6' 2\"",
+    "Weight": "225 lbs",
+    "From": "West Islip, NY",
     "College": null,
-    "Draft": "2018: Rd 2, Pk 62 (CHC)",
-    "Experience": "Rookie"
+    "Draft": "2018: Rd 23, Pk 677 (PHI)",
+    "Experience": "5th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Brennen Davis (born November 2, 1999) is an American professional baseball outfielder for the Seattle Mariners of Major League Baseball (MLB). He was selected by the Chicago Cubs in the 2nd round of the 2018 MLB draft."
+        "text": "Logan O'Hoppe ( oh-HOP-ee; born February 9, 2000) is an American professional baseball catcher for the Texas Rangers of Major League Baseball (MLB). He has previously played in MLB for the Los Angeles Angels. O'Hoppe was born in West Islip, New York, and attended St. John the Baptist Diocesan High School, committing to play college baseball for East Carolina University. He forewent his college commitment when he was drafted by the Philadelphia Phillies in the 23rd round of the 2018 Major League Baseball draft. O'Hoppe spent his first five professional seasons in the Phillies farm system, garnering media consideration as one of the team's top prospects."
+      },
+      {
+        "heading": "Early life",
+        "text": "Logan O'Hoppe was born on February 9, 2000, in West Islip, New York, and grew up on Long Island in Sayville, New York. O'Hoppe was born into a baseball-oriented family; his childhood home had a batting cage in the backyard and he practiced there with his father from a young age. He played travel baseball in his youth and trained with his father. He grew up attending games at Yankee Stadium in nearby New York City and idolized Derek Jeter as his favorite player. O'Hoppe attended St. John the Baptist Diocesan High School in West Islip. In 2018, O'Hoppe's senior season, he posted a .467 batting average with three home runs and 22 runs batted in (RBI) in 21 games."
       },
       {
         "heading": "Lately",
-        "text": "On December 24, 2024, Davis signed a minor league contract with the New York Yankees. In 2025, he made 50 appearances for the Triple-A Scranton/Wilkes-Barre RailRiders, Double-A Somerset Patriots, and rookie-level Florida Complex League Yankees, batting a combined .271/.364/.612 with 17 home runs and 39 RBI. Davis elected free agency following the season on November 6, 2025. On December 18, 2025, Davis signed a minor league contract with the Seattle Mariners that included an invitation to spring training. On May 18, 2026, the Mariners added Davis to their 40-man roster and subsequently optioned him to the Triple-A Tacoma Rainiers."
+        "text": "On June 9, 2024, O'Hoppe recorded five hits and three runs and hit the first walk-off home run of his career to aid the Angels in a comeback victory against the Houston Astros. During a game against the Texas Rangers on July 9, O'Hoppe went 3-for-4 with two game-tying home runs off Max Scherzer; all three hits came on the first pitch of each at-bat. On July 29, 2026, the Angels traded O'Hoppe to the Texas Rangers, along with Chase Silseth, in exchange for Angel Arredondo."
       },
       {
         "heading": "Personal life",
-        "text": "Davis' father is former Chicago Bulls player Reggie Theus and his mother is Jakki Davis-Dollak. Theus never has been part of Davis' life. His mother is a former standout long jumper at the University of Washington."
+        "text": "O'Hoppe attended a game at Yankee Stadium while still in high school in 2018 and was televised on YES Network catching a home run hit by Baltimore Orioles infielder Manny Machado. O'Hoppe threw the ball back onto the field from his second-deck seat, a common gesture among fans who catch visiting team home runs, and it landed near the infield. O'Hoppe's father, Michael, was diagnosed with non-Hodgkin lymphoma in August 2021. After multiple rounds of chemotherapy, Michael was determined to be cancer-free in April 2022. The O'Hoppe family was present at Angel Stadium for Logan's MLB debut in September 2022."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Brennen_Davis",
-    "title": "Brennen Davis"
+    "url": "https://en.wikipedia.org/wiki/Logan_O%27Hoppe",
+    "title": "Logan O'Hoppe"
   },
   "stats": {
-    "labels": [],
-    "rows": []
+    "labels": [
+      "GP",
+      "AB",
+      "H",
+      "AVG",
+      "HR",
+      "RBI",
+      "BB",
+      "SO"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "85",
+          "251",
+          "55",
+          ".219",
+          "4",
+          "24",
+          "17",
+          "67"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "396",
+          "1349",
+          "309",
+          ".229",
+          "57",
+          "154",
+          "90",
+          "412"
+        ]
+      }
+    ]
   },
-  "recent_games": [],
+  "recent_games": [
+    {
+      "date": "2026-09-12T01:40:00.000+00:00",
+      "opponent": "ARI",
+      "at_vs": "@",
+      "result": "L",
+      "score": "9-1",
+      "stats": {
+        "AB": "1",
+        "H": "1",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-09-09T20:10:00.000+00:00",
+      "opponent": "SEA",
+      "at_vs": "@",
+      "result": "L",
+      "score": "3-2",
+      "stats": {
+        "AB": "2",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-09-06T18:35:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "8-6",
+      "stats": {
+        "AB": "3",
+        "H": "2",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-09-04T00:05:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "6-0",
+      "stats": {
+        "AB": "2",
+        "H": "1",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-09-02T00:05:00.000+00:00",
+      "opponent": "ATH",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "8-5",
+      "stats": {
+        "AB": "1",
+        "H": "0",
+        "HR": "0",
+        "RBI": "1"
+      }
+    }
+  ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Brennen+Davis+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Logan+O%27Hoppe+MLB+highlights",
     "videos": [
       {
-        "id": "qQn-l-0NfDA",
-        "title": "BRENNEN DAVIS 2024 HIGHLIGHTS"
+        "id": "UmltgaQl8FE",
+        "title": "Logan O'Hoppe 2025 MLB Highlights"
       },
       {
-        "id": "w0DB0aT_9XM",
-        "title": "Brennen Davis Goes Deep for the Smokies"
+        "id": "-hUl5ywD5H0",
+        "title": "Logan O'Hoppe 2026 MLB Highlights! (Los Angeles Angels)"
       },
       {
-        "id": "3WqtJnqkSHg",
-        "title": "Brennen Davis Hits Two Home Runs in the Futures Game"
+        "id": "gy1i8-U_HV0",
+        "title": "Logan O'Hoppe 2026 Defensive Highlights! (Los Angeles Angels)"
       }
     ]
   },
   "news": [
     {
-      "headline": "Chicago Cubs prospect Brennen Davis hits two home runs, wins MVP award in National League's convincing Futures Game victory",
-      "url": "https://www.espn.com/mlb/story/_/id/31802660/chicago-cubs-prospect-brennen-davis-hits-two-home-runs-wins-mvp-award-national-league-convincing-futures-game-victory"
+      "headline": "Angels trade Silseth, O'Hoppe to Rangers for minor league 3B",
+      "url": "https://www.espn.com/mlb/story/_/id/49484938/angels-trade-silseth-ohoppe-rangers-minor-league-3b"
+    },
+    {
+      "headline": "Los Angeles Angels place C Logan O'Hoppe on concussion IL",
+      "url": "https://www.espn.com/mlb/story/_/id/46202167/los-angeles-angels-place-c-logan-ohoppe-concussion-il"
     }
   ]
 }

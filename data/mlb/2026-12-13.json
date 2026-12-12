@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-13",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "5264594",
+    "name": "Jose Rodriguez",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/5264594.png",
+    "jersey": "#64",
+    "position": "Relief Pitcher",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/5264594"
+  },
+  "team": {
+    "name": "Toronto Blue Jays",
+    "abbreviation": "TOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/tor.png",
+    "color": "134a8e"
+  },
+  "facts": {
+    "Age": 25,
+    "Height": "6' 6\"",
+    "Weight": "200 lbs",
+    "From": "Oaxaca, Mexico",
+    "College": null,
+    "Draft": null,
+    "Experience": "1st Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "José Rodríguez (February 23, 1894 – January 21, 1953), nicknamed \"Joseíto\" or \"El Hombre Goma\" in Spanish and \"Joe\" in English, was a Cuban infielder who played in Major League Baseball from 1916 to 1918 and in the Cuban League from 1914 to 1939. In the majors, he played for the New York Giants and was primarily a second baseman, while in the Cuban League and the U.S. minor leagues he mostly played first base. A defensive specialist, according to Roberto González Echevarría, Rodríguez \"was considered the best defensive first baseman in Cuba\" of his time. He was also a long-time manager in the Cuban League and managed for one season in the minors."
+      },
+      {
+        "heading": "Personal life and death",
+        "text": "Rodríguez was born in Havana in 1894. His younger brother, Oscar Rodríguez, also became a baseball player and manager in the Cuban League and the minor leagues and joined José as a member of the Cuban Baseball Hall of Fame in 1960. Rodríguez was a coach on the Venezuela national baseball team under Manuel \"Pollo\" Malpica that played at the 1941 Amateur World Series in Havana. He died in 1953 at the age of 58."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Rodr%C3%ADguez_(infielder,_born_1894)",
+    "title": "José Rodríguez (infielder, born 1894)"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "GS",
+      "IP",
+      "ERA",
+      "BB",
+      "K"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "4",
+          "0",
+          "4.2",
+          "0.00",
+          "0",
+          "5"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "4",
+          "0",
+          "4.2",
+          "0.00",
+          "0",
+          "5"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-09-23T17:35:00.000+00:00",
+      "opponent": "BAL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "4-2",
+      "stats": {
+        "IP": "1.0",
+        "H": "0",
+        "ER": "0",
+        "K": "2"
+      }
+    },
+    {
+      "date": "2026-09-21T22:35:00.000+00:00",
+      "opponent": "BAL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "4-3",
+      "stats": {
+        "IP": "1.0",
+        "H": "1",
+        "ER": "0",
+        "K": "0"
+      }
+    },
+    {
+      "date": "2026-09-20T18:35:00.000+00:00",
+      "opponent": "TEX",
+      "at_vs": "@",
+      "result": "W",
+      "score": "7-2",
+      "stats": {
+        "IP": "1.0",
+        "H": "1",
+        "ER": "0",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-09-19T00:05:00.000+00:00",
+      "opponent": "TEX",
+      "at_vs": "@",
+      "result": "L",
+      "score": "7-1",
+      "stats": {
+        "IP": "1.2",
+        "H": "1",
+        "ER": "0",
+        "K": "2"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Jose+Rodriguez+MLB+highlights",
+    "videos": [
+      {
+        "id": "1Z-pmsCjyR8",
+        "title": "Jose Rodriguez 2026 MLB Highlights!"
+      },
+      {
+        "id": "rN8RzKKzUBg",
+        "title": "ULTIMATE Ivan \"Pudge\" Rodriguez defense reel! (DON'T RUN ON PUDGE!)"
+      },
+      {
+        "id": "q56Aki3cNTY",
+        "title": "JOSE RODRÍGUEZ, DODGERS VS MARINERS 06 MARZO 2025"
+      }
+    ]
+  },
+  "news": []
+}
