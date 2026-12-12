@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-13",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4685030",
+    "name": "Brandon Coleman",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685030.png",
+    "jersey": "#74",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4685030/brandon-coleman"
+  },
+  "team": {
+    "name": "Washington Commanders",
+    "abbreviation": "WSH",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+    "color": "5a1414"
+  },
+  "facts": {
+    "Age": 26,
+    "Height": "6' 6\"",
+    "Weight": "320 lbs",
+    "From": "Denton, TX",
+    "College": "TCU",
+    "Draft": "2024: Rd 3, Pk 67 (WSH)",
+    "Experience": "3rd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Brandon Coleman (born October 12, 2000) is an American professional football offensive tackle for the Washington Commanders of the National Football League (NFL). He grew up in Berlin, Germany, moving back to the U.S. for high school prior to playing college football for the Trinity Valley Cardinals and TCU Horned Frogs. Coleman was selected by the Commanders in the third round of the 2024 NFL draft."
+      },
+      {
+        "heading": "Early life",
+        "text": "Coleman was born on October 12, 2000, in Newport News, Virginia, to an American military serviceman and a German woman. He spent his childhood in Berlin, Germany, before returning to the United States in 2016 and enrolling at Denton High School in Denton, Texas. He played basketball as a guard in Germany and first played American football in high school as a defensive lineman before playing on the offensive line as a senior."
+      },
+      {
+        "heading": "College career",
+        "text": "Coleman began his college football career with the Cardinals of Trinity Valley Community College, appearing in seven games as a freshman in 2019. He was ranked a three-star junior college recruit and the eighth offensive tackle nationally by 247Sports, committing to play for the TCU Horned Frogs in 2020. Coleman played in the first four games of the 2020 season at TCU before his year ended due to injury. He became a starter in 2021, finishing the season with 11 games played, eight as a starter. He started all 15 games in 2022 and helped the team have one of the best offenses nationally while reaching the national championship, being named honorable mention All-Big 12 Conference."
+      },
+      {
+        "heading": "Lately",
+        "text": "Coleman was selected by the Washington Commanders in the third round (67th overall) of the 2024 NFL draft. He signed his four-year rookie contract on June 14, 2024. As a rookie, he appeared in 16 games and started 12 at left tackle. Coleman moved to left guard in 2025 following the team's acquisition of offensive tackles Laremy Tunsil and Josh Conerly Jr. After starting the first two games of the 2025 season, Coleman was removed as the starting left guard in Week 3 in favor of Chris Paul. The Commanders designated him as a healthy inactive for five consecutive games. In Week 8, Coleman stepped in at left tackle after Tunsil left the game in the first quarter with a hamstring injury."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Coleman is fluent in the German language."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Brandon_Coleman_(offensive_lineman)",
+    "title": "Brandon Coleman (offensive lineman)"
+  },
+  "stats": {
+    "labels": [],
+    "rows": []
+  },
+  "recent_games": [],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Brandon+Coleman+NFL+highlights",
+    "videos": [
+      {
+        "id": "pkt9reWgvbs",
+        "title": "Brandon Coleman Week 1 Highlights | All-22🎥🔥"
+      },
+      {
+        "id": "JanjxbPCiZg",
+        "title": "Brandon Coleman Commanders NFL Debut | All 22 Film 🎥🔥"
+      },
+      {
+        "id": "Q_byRjX1cGE",
+        "title": "Brandon Coleman All-22 Film - (NO AUDIO) Commanders O-Line vs Giants D-Line (11-3-2024)"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Brandon Coleman eager to fill in for injured Laremy Tunsil",
+      "url": "https://www.espn.com/nfl/story/_/id/49577471/washington-commanders-brandon-coleman-left-tackle"
+    },
+    {
+      "headline": "Addressing key questions for Commanders ahead of rookie minicamp",
+      "url": "https://www.espn.com/nfl/story/_/id/40107344/washington-commanders-rookie-minicamp-focus-brandon-coleman"
+    }
+  ]
+}
