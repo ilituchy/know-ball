@@ -1,43 +1,47 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "5264594",
-    "name": "Jose Rodriguez",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/5264594.png",
-    "jersey": "#64",
+    "id": "4683356",
+    "name": "Mitchell Parker",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4683356.png",
+    "jersey": "#70",
     "position": "Relief Pitcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/5264594"
+    "espn_url": "https://www.espn.com/mlb/player/_/id/4683356"
   },
   "team": {
-    "name": "Toronto Blue Jays",
-    "abbreviation": "TOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/tor.png",
-    "color": "134a8e"
+    "name": "Atlanta Braves",
+    "abbreviation": "ATL",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/atl.png",
+    "color": "0c2340"
   },
   "facts": {
-    "Age": 25,
-    "Height": "6' 6\"",
-    "Weight": "200 lbs",
-    "From": "Oaxaca, Mexico",
-    "College": null,
-    "Draft": null,
-    "Experience": "1st Season"
+    "Age": 27,
+    "Height": "6' 4\"",
+    "Weight": "239 lbs",
+    "From": "Albuquerque, NM",
+    "College": "San Jacinto",
+    "Draft": "2020: Rd 5, Pk 153 (WSH)",
+    "Experience": "3rd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "José Rodríguez (February 23, 1894 – January 21, 1953), nicknamed \"Joseíto\" or \"El Hombre Goma\" in Spanish and \"Joe\" in English, was a Cuban infielder who played in Major League Baseball from 1916 to 1918 and in the Cuban League from 1914 to 1939. In the majors, he played for the New York Giants and was primarily a second baseman, while in the Cuban League and the U.S. minor leagues he mostly played first base. A defensive specialist, according to Roberto González Echevarría, Rodríguez \"was considered the best defensive first baseman in Cuba\" of his time. He was also a long-time manager in the Cuban League and managed for one season in the minors."
+        "text": "Mitchell James Parker (born September 27, 1999) is an American professional baseball pitcher for the Atlanta Braves of Major League Baseball (MLB). He has previously played in MLB for the Washington Nationals."
       },
       {
-        "heading": "Personal life and death",
-        "text": "Rodríguez was born in Havana in 1894. His younger brother, Oscar Rodríguez, also became a baseball player and manager in the Cuban League and the minor leagues and joined José as a member of the Cuban Baseball Hall of Fame in 1960. Rodríguez was a coach on the Venezuela national baseball team under Manuel \"Pollo\" Malpica that played at the 1941 Amateur World Series in Havana. He died in 1953 at the age of 58."
+        "heading": "Lately",
+        "text": "Parker was optioned to Triple-A Rochester to begin the 2026 season. He was recalled to the  major league club on April 14, 2026. Parker made 22 appearances for Washington, logging a 3–3 record and 6.58 ERA with 34 strikeouts and one save across 39+2⁄3 innings pitched. On July 30, Parker underwent UCL surgery with an internal brace, ending his season. On November 2, 2026, Parker was claimed off of waivers by the Atlanta Braves."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Mitchell Parker secretly eloped with his high school sweetheart Hayleigh Patterson on January 23, 2024, in Las Vegas, Nevada. They later had a formal ceremony on their 1 year anniversary.  Their first child, Juliette, was born on December 23, 2025."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Rodr%C3%ADguez_(infielder,_born_1894)",
-    "title": "José Rodríguez (infielder, born 1894)"
+    "url": "https://en.wikipedia.org/wiki/Mitchell_Parker",
+    "title": "Mitchell Parker"
   },
   "stats": {
     "labels": [
@@ -52,97 +56,115 @@
       {
         "name": "2026",
         "values": [
-          "4",
+          "22",
           "0",
-          "4.2",
-          "0.00",
-          "0",
-          "5"
+          "39.2",
+          "6.58",
+          "13",
+          "34"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "4",
-          "0",
-          "4.2",
-          "0.00",
-          "0",
-          "5"
+          "84",
+          "59",
+          "355.1",
+          "5.19",
+          "114",
+          "270"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-09-23T17:35:00.000+00:00",
+      "date": "2026-06-28T17:35:00.000+00:00",
       "opponent": "BAL",
       "at_vs": "@",
-      "result": "L",
-      "score": "4-2",
+      "result": "W",
+      "score": "6-4",
       "stats": {
-        "IP": "1.0",
-        "H": "0",
-        "ER": "0",
+        "IP": "1.2",
+        "H": "2",
+        "ER": "2",
         "K": "2"
       }
     },
     {
-      "date": "2026-09-21T22:35:00.000+00:00",
-      "opponent": "BAL",
-      "at_vs": "@",
+      "date": "2026-06-25T22:45:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "vs",
       "result": "L",
-      "score": "4-3",
+      "score": "10-5",
       "stats": {
-        "IP": "1.0",
-        "H": "1",
-        "ER": "0",
-        "K": "0"
-      }
-    },
-    {
-      "date": "2026-09-20T18:35:00.000+00:00",
-      "opponent": "TEX",
-      "at_vs": "@",
-      "result": "W",
-      "score": "7-2",
-      "stats": {
-        "IP": "1.0",
-        "H": "1",
-        "ER": "0",
+        "IP": "0.1",
+        "H": "2",
+        "ER": "3",
         "K": "1"
       }
     },
     {
-      "date": "2026-09-19T00:05:00.000+00:00",
-      "opponent": "TEX",
-      "at_vs": "@",
+      "date": "2026-06-23T22:45:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "vs",
       "result": "L",
-      "score": "7-1",
+      "score": "14-9",
       "stats": {
-        "IP": "1.2",
+        "IP": "1.1",
+        "H": "2",
+        "ER": "1",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-06-20T20:10:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "@",
+      "result": "W",
+      "score": "4-3",
+      "stats": {
+        "IP": "2.1",
         "H": "1",
         "ER": "0",
         "K": "2"
       }
+    },
+    {
+      "date": "2026-06-17T17:05:00.000+00:00",
+      "opponent": "KC",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "6-2",
+      "stats": {
+        "IP": "2.0",
+        "H": "4",
+        "ER": "2",
+        "K": "0"
+      }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Jose+Rodriguez+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Mitchell+Parker+MLB+highlights",
     "videos": [
       {
-        "id": "1Z-pmsCjyR8",
-        "title": "Jose Rodriguez 2026 MLB Highlights!"
+        "id": "brqknDGlzWg",
+        "title": "Mitchell Parker 2026 MLB Highlights!"
       },
       {
-        "id": "rN8RzKKzUBg",
-        "title": "ULTIMATE Ivan \"Pudge\" Rodriguez defense reel! (DON'T RUN ON PUDGE!)"
+        "id": "KJ7JgU2mOoQ",
+        "title": "Mitchell Parker 2025 MLB Highlights!"
       },
       {
-        "id": "q56Aki3cNTY",
-        "title": "JOSE RODRÍGUEZ, DODGERS VS MARINERS 06 MARZO 2025"
+        "id": "I4Bh1d0QolI",
+        "title": "Mitchell Parker, April 21, 2024 | MLB highlights"
       }
     ]
   },
-  "news": []
+  "news": [
+    {
+      "headline": "Fantasy baseball advice for Tuesday: Baz, Parker top streamers",
+      "url": "https://www.espn.com/fantasy/baseball/story/_/id/41290797/fantasy-baseball-pitcher-rankings-lineup-advice-mlb-espn-daily-notes-tuesday-september-17-2024"
+    }
+  ]
 }
