@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-15",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "5157587",
+    "name": "Rocco Zikarsky",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5157587.png",
+    "jersey": "#44",
+    "position": "Center",
+    "espn_url": "https://www.espn.com/nba/player/_/id/5157587/rocco-zikarsky"
+  },
+  "team": {
+    "name": "Minnesota Timberwolves",
+    "abbreviation": "MIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+    "color": "266092"
+  },
+  "facts": {
+    "Age": 20,
+    "Height": "7' 3\"",
+    "Weight": "254 lbs",
+    "From": null,
+    "College": null,
+    "Draft": "2025: Rd 2, Pk 45 (CHI)",
+    "Experience": "2nd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Rocco Zikarsky (born 11 July 2006) is an Australian professional basketball player for the Minnesota Timberwolves of the National Basketball Association (NBA), on a two-way contract with the Iowa Wolves of the NBA G League. He previously played for the Brisbane Bullets of the National Basketball League (NBL). He was drafted by the Chicago Bulls in the second round of the 2025 NBA draft."
+      },
+      {
+        "heading": "Early life and career",
+        "text": "Zikarsky was born in Hurstville (Sydney), New South Wales to German Olympic medal-winning swimmer Björn Zikarsky and Australian champion ironwoman Kylie Zikarsky. He grew up on the Sunshine Coast, Queensland, excelled in Queensland representative teams and was a standout player at the NBA Global Academy in Canberra. He attended Brisbane Grammar School throughout his early teenage years. He has 3 siblings, Ruben, Jade and Lennox. He is the nephew of Bengt Zikarsky. In 2023, Zikarsky played for the BA Centre of Excellence in the NBL1 East, averaging 9.9 points, six rebounds, and 2.3 blocks in seven games."
+      },
+      {
+        "heading": "Lately",
+        "text": "Zikarsky returned to the Bullets for the 2024–25 NBL season, entering his second season as one of the top prospects for the 2025 NBA draft. In the Bullets' season opener, Zikarsky played six minutes, scored four points and grabbed three rebounds. He struggled to break into the starting lineup ahead of fellow centre Tyrell Harrison. On 29 November 2024, he made his first NBL start with Harrison out with illness, recording thirteen points, eight rebounds and three blocks in a 117–89 loss to the Perth Wildcats. Zikarsky declared his eligibility for the 2025 NBA draft on 30 April 2025 and later attended the NBA draft combine. He was selected with the 45th overall pick by the Chicago Bulls."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Rocco_Zikarsky",
+    "title": "Rocco Zikarsky"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "1",
+          "2.0",
+          "0.0",
+          "1.0",
+          "0.0",
+          "0.0",
+          "0.0"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "6",
+          "6.3",
+          "2.3",
+          "2.5",
+          "0.3",
+          "62.5",
+          "0.0"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-11-09T00:00:00.000+00:00",
+      "opponent": "UTAH",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "115-100",
+      "stats": {
+        "MIN": "2",
+        "PTS": "0",
+        "REB": "1",
+        "AST": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Rocco+Zikarsky+NBA+highlights",
+    "videos": [
+      {
+        "id": "ER43GkfzmZk",
+        "title": "7'3\" Rookie Rocco Zikarsky Scored 24 PTS in 25 MIN for Wolves"
+      },
+      {
+        "id": "kcPducW7EYY",
+        "title": "Rocco Zikarsky NBL 2024-25 Season Highlights!"
+      },
+      {
+        "id": "eZ_MR8YxA8o",
+        "title": "Rocco Zikarsky Player Full High Lowlights vs PELICANS 12 04 2026 NBA REGULAR SEASON Game"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Rocco Zikarsky gets the and-1 to fall",
+      "url": "https://www.espn.com/video/clip/_/id/49388326/rocco-zikarsky-gets-1-fall"
+    },
+    {
+      "headline": "Rocco Zikarsky denies Denver Nuggets with block",
+      "url": "https://www.espn.com/video/clip/_/id/49338830/rocco-zikarsky-denies-denver-nuggets-block"
+    }
+  ]
+}
