@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Know Ball</title>
+<meta name="description" content="One under-the-radar player a day from the NBA, NFL and MLB: who they are, how they got here, and how they're playing.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏀</text></svg>">
+<style>
+  :root {
+    color-scheme: light dark;
+    --primary-background-color: #f4f4f2;
+    --card-background-color: #ffffff;
+    --secondary-background-color: #ebebe8;
+    --primary-text-color: #16181b;
+    --secondary-text-color: #61656b;
+    --divider-color: #dcdcd8;
+    --primary-color: #c2410c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --primary-background-color: #111214;
+      --card-background-color: #1b1d20;
+      --secondary-background-color: #24272b;
+      --primary-text-color: #eceef0;
+      --secondary-text-color: #9a9fa6;
+      --divider-color: #33363b;
+      --primary-color: #fb923c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--primary-background-color);
+    color: var(--primary-text-color);
+    font-family: Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  header { max-width: 1500px; margin: 0 auto; padding: 28px 16px 18px; }
+  header h1 { margin: 0; font-size: clamp(30px, 6vw, 44px); letter-spacing: -0.02em; }
+  header p { margin: 6px 0 0; color: var(--secondary-text-color); font-size: 16px; }
+  main { padding: 0 16px 40px; }
+  footer { max-width: 1500px; margin: 0 auto; padding: 0 16px 32px; font-size: 13px; color: var(--secondary-text-color); }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Know Ball</h1>
+  <p id="today">One player a day from each league you should know.</p>
+</header>
+<main><know-ball-card></know-ball-card></main>
+<footer>New players every day. Bios from Wikipedia, stats from ESPN. <a href="https://github.com/ilituchy/know-ball">Source</a></footer>
+<script>
+  // The card was written for Home Assistant, which supplies <ha-card>; this stands in for it.
+  customElements.define("ha-card", class extends HTMLElement {
+    constructor() {
+      super();
+      this.attachShadow({ mode: "open" }).innerHTML =
+        "<style>:host{display:block;background:var(--card-background-color);border-radius:14px;" +
+        "box-shadow:0 1px 3px rgba(0,0,0,.08);color:var(--primary-text-color)}</style><slot></slot>";
+    }
+  });
+  document.getElementById("today").textContent =
+    new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" }) +
+    " · one player from each league you should know.";
+</script>
+<script src="ha/know-ball-card.js"></script>
+<script>
+  const card = document.querySelector("know-ball-card");
+  card.setConfig({});
+  card.hass = {};
+</script>
+</body>
+</html>
