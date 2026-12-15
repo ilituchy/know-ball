@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-16",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "39635",
+    "name": "Hunter Greene",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/39635.png",
+    "jersey": "#21",
+    "position": "Starting Pitcher",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/39635"
+  },
+  "team": {
+    "name": "Cincinnati Reds",
+    "abbreviation": "CIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/cin.png",
+    "color": "c6011f"
+  },
+  "facts": {
+    "Age": 27,
+    "Height": "6' 5\"",
+    "Weight": "242 lbs",
+    "From": "Los Angeles, CA",
+    "College": null,
+    "Draft": "2017: Rd 1, Pk 2 (CIN)",
+    "Experience": "5th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Christian Hunter Greene (born August 6, 1999) is an American professional baseball pitcher for the Cincinnati Reds of Major League Baseball (MLB). The Reds selected him second overall in the 2017 MLB draft. Born in Los Angeles, California, Greene learned how to pitch at the Major League Baseball Urban Youth Academy in Compton. His fastball velocity was already 93 mph (150 km/h) during his first year at Notre Dame High School, and by the time he graduated in 2017, it was up to 102 mph (164 km/h). The Reds drafted Greene out of high school, and he joined their farm system rather than playing college baseball."
+      },
+      {
+        "heading": "Early life",
+        "text": "Greene was born on August 6, 1999, in Los Angeles, California. His mother Senta worked as an educational consultant, while his father Russell worked as a private investigator for Johnnie Cochran. In 2007, when he was seven years old, he joined the Major League Baseball Urban Youth Academy in Compton, California. Greene learned how to pitch at the instructional facility and appeared in several youth showcase events hosted by Major League Baseball (MLB), such as the Junior Home Run Derby at the 2016 MLB All-Star Game at Petco Park. At Notre Dame High School in Sherman Oaks, Los Angeles, Greene played shortstop when he was not pitching."
+      },
+      {
+        "heading": "Lately",
+        "text": "On May 7, Greene exited a game against the Atlanta Braves after pitching only three innings, having sustained a groin injury. A day later, it was revealed that Greene had suffered a grade 1 groin strain; he was placed on the 15-day injured list. Greene made his return from the IL on May 23 against the Chicago Cubs, where he pitched four innings, giving up three hits, two earned runs and walking a batter while striking out three. However, the Cubs scored 11 runs in the last three innings off of Cincinnati's bullpen, defeating the Reds, 13–6, and leaving Greene with a no decision."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Greene and his family live in Stevenson Ranch, California. He has two younger siblings. His sister was diagnosed with leukemia when she was five years old but went into remission four years later. Outside of baseball, Greene enjoys painting and playing the violin. He has a French Bulldog, Ross."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Hunter_Greene",
+    "title": "Hunter Greene"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "GS",
+      "IP",
+      "ERA",
+      "BB",
+      "K"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "5",
+          "5",
+          "27.2",
+          "6.83",
+          "9",
+          "33"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "96",
+          "96",
+          "523.1",
+          "3.82",
+          "188",
+          "650"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-07-31T22:10:00.000+00:00",
+      "opponent": "PIT",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "8-7",
+      "stats": {
+        "IP": "6.0",
+        "H": "7",
+        "ER": "4",
+        "K": "4"
+      }
+    },
+    {
+      "date": "2026-07-25T23:15:00.000+00:00",
+      "opponent": "STL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "7-0",
+      "stats": {
+        "IP": "5.1",
+        "H": "8",
+        "ER": "6",
+        "K": "3"
+      }
+    },
+    {
+      "date": "2026-07-19T19:10:00.000+00:00",
+      "opponent": "COL",
+      "at_vs": "@",
+      "result": "W",
+      "score": "9-6",
+      "stats": {
+        "IP": "6.0",
+        "H": "4",
+        "ER": "3",
+        "K": "7"
+      }
+    },
+    {
+      "date": "2026-07-10T23:10:00.000+00:00",
+      "opponent": "CHC",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "4-0",
+      "stats": {
+        "IP": "7.0",
+        "H": "3",
+        "ER": "0",
+        "K": "12"
+      }
+    },
+    {
+      "date": "2026-07-04T23:10:00.000+00:00",
+      "opponent": "BAL",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "8-5",
+      "stats": {
+        "IP": "3.1",
+        "H": "7",
+        "ER": "8",
+        "K": "7"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Hunter+Greene+MLB+highlights",
+    "videos": [
+      {
+        "id": "Sjph1hhwS9I",
+        "title": "Hunter Greene continues to emerge as a top starter in MLB! 🔥 (2025 season highlights)"
+      },
+      {
+        "id": "vUxgtj1OZIk",
+        "title": "Hunter Greene | 2025 Highlights"
+      },
+      {
+        "id": "pNxl8o2NWNw",
+        "title": "Hunter Greene Strikes Out 12 over 7 Shutout Innings vs Cubs!"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Reds' Greene could miss 2027 season after Tommy John surgery",
+      "url": "https://www.espn.com/mlb/story/_/id/49601602/reds-greene-miss-2027-season-tommy-john-surgery"
+    },
+    {
+      "headline": "Reds' Hunter Greene to have season-ending surgery for torn UCL",
+      "url": "https://www.espn.com/mlb/story/_/id/49574527/reds-hunter-greene-season-ending-surgery-torn-ucl"
+    },
+    {
+      "headline": "Reds' Hunter Greene put on IL with right elbow soreness",
+      "url": "https://www.espn.com/mlb/story/_/id/49540629/reds-hunter-greene-placed-il-right-elbow-soreness"
+    }
+  ]
+}

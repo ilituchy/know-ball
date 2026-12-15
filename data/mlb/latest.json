@@ -1,47 +1,55 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "4683356",
-    "name": "Mitchell Parker",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4683356.png",
-    "jersey": "#70",
-    "position": "Relief Pitcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/4683356"
+    "id": "4692526",
+    "name": "Cade Horton",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4692526.png",
+    "jersey": "#22",
+    "position": "Starting Pitcher",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/4692526"
   },
   "team": {
-    "name": "Atlanta Braves",
-    "abbreviation": "ATL",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/atl.png",
-    "color": "0c2340"
+    "name": "Chicago Cubs",
+    "abbreviation": "CHC",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/chc.png",
+    "color": "0e3386"
   },
   "facts": {
-    "Age": 27,
-    "Height": "6' 4\"",
-    "Weight": "239 lbs",
-    "From": "Albuquerque, NM",
-    "College": "San Jacinto",
-    "Draft": "2020: Rd 5, Pk 153 (WSH)",
-    "Experience": "3rd Season"
+    "Age": 25,
+    "Height": "6' 1\"",
+    "Weight": "211 lbs",
+    "From": "Oklahoma City, OK",
+    "College": "Oklahoma",
+    "Draft": "2022: Rd 1, Pk 7 (CHC)",
+    "Experience": "2nd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Mitchell James Parker (born September 27, 1999) is an American professional baseball pitcher for the Atlanta Braves of Major League Baseball (MLB). He has previously played in MLB for the Washington Nationals."
+        "text": "Cade Michael Horton (born August 20, 2001) is an American professional baseball pitcher for the Chicago Cubs of Major League Baseball (MLB). Horton played college baseball for the Oklahoma Sooners and was selected by the Cubs in the first round with the seventh overall selection in the 2022 MLB draft. He made his MLB debut in 2025."
+      },
+      {
+        "heading": "Early life",
+        "text": "Horton was born August 20, 2001, in Oklahoma City, Oklahoma, and was raised in Norman, Oklahoma, by his parents Mike and Cari. He followed his older brother Cale into baseball but took up American football as well. Horton attended Norman High School, where he played baseball and football. Horton committed to play college baseball at Oklahoma and to join the school's football team as a walk-on. In his senior football season, he passed for 3,084 yards and 26 touchdowns with seven interceptions and also rushed for 1,149 yards and 15 touchdowns."
+      },
+      {
+        "heading": "College career",
+        "text": "Horton tore the ulnar collateral ligament in his pitching elbow prior to the start of his freshman season (2021), requiring him to undergo Tommy John surgery and redshirt the year. He then began his redshirt freshman season playing third base and occasionally pitching in relief while he was still recovering from his elbow surgery. Horton was later moved to the Sooners' starting rotation. He reached the 2022 Men's College World Series with the Sooners, where he started in two games. In the MCWS Finals game versus Ole Miss he registered a career high 13 strikeouts in 7.1 innings."
       },
       {
         "heading": "Lately",
-        "text": "Parker was optioned to Triple-A Rochester to begin the 2026 season. He was recalled to the  major league club on April 14, 2026. Parker made 22 appearances for Washington, logging a 3–3 record and 6.58 ERA with 34 strikeouts and one save across 39+2⁄3 innings pitched. On July 30, Parker underwent UCL surgery with an internal brace, ending his season. On November 2, 2026, Parker was claimed off of waivers by the Atlanta Braves."
+        "text": "On May 10, 2025, Horton was promoted to the major leagues for the first time. Horton made his MLB debut that day against the New York Mets, pitching four innings in relief. He allowed three runs on four hits while striking out five batters, earning his first career win.  After pitching to just a 4.45 ERA through his first 10 starts, Horton dominated after the All-Star break. In 12 starts from July 20 through the end of his season, he went 8-1 with a 1.03 ERA, allowing just seven earned runs in 61+1⁄3 innings."
       },
       {
         "heading": "Personal life",
-        "text": "Mitchell Parker secretly eloped with his high school sweetheart Hayleigh Patterson on January 23, 2024, in Las Vegas, Nevada. They later had a formal ceremony on their 1 year anniversary.  Their first child, Juliette, was born on December 23, 2025."
+        "text": "Cade is the middle of five children. On December 4, 2024, he married Blaire Davis in the Dominican Republic."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Mitchell_Parker",
-    "title": "Mitchell Parker"
+    "url": "https://en.wikipedia.org/wiki/Cade_Horton",
+    "title": "Cade Horton"
   },
   "stats": {
     "labels": [
@@ -56,115 +64,84 @@
       {
         "name": "2026",
         "values": [
-          "22",
-          "0",
-          "39.2",
-          "6.58",
-          "13",
-          "34"
+          "2",
+          "2",
+          "7.1",
+          "2.45",
+          "2",
+          "4"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "84",
-          "59",
-          "355.1",
-          "5.19",
-          "114",
-          "270"
+          "25",
+          "24",
+          "125.1",
+          "2.66",
+          "35",
+          "101"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-06-28T17:35:00.000+00:00",
-      "opponent": "BAL",
+      "date": "2026-04-03T20:10:00.000+00:00",
+      "opponent": "CLE",
       "at_vs": "@",
-      "result": "W",
-      "score": "6-4",
-      "stats": {
-        "IP": "1.2",
-        "H": "2",
-        "ER": "2",
-        "K": "2"
-      }
-    },
-    {
-      "date": "2026-06-25T22:45:00.000+00:00",
-      "opponent": "PHI",
-      "at_vs": "vs",
       "result": "L",
-      "score": "10-5",
+      "score": "4-1",
       "stats": {
-        "IP": "0.1",
-        "H": "2",
-        "ER": "3",
-        "K": "1"
-      }
-    },
-    {
-      "date": "2026-06-23T22:45:00.000+00:00",
-      "opponent": "PHI",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "14-9",
-      "stats": {
-        "IP": "1.1",
-        "H": "2",
-        "ER": "1",
-        "K": "1"
-      }
-    },
-    {
-      "date": "2026-06-20T20:10:00.000+00:00",
-      "opponent": "TB",
-      "at_vs": "@",
-      "result": "W",
-      "score": "4-3",
-      "stats": {
-        "IP": "2.1",
-        "H": "1",
+        "IP": "1.0",
+        "H": "0",
         "ER": "0",
-        "K": "2"
+        "K": "0"
       }
     },
     {
-      "date": "2026-06-17T17:05:00.000+00:00",
-      "opponent": "KC",
+      "date": "2026-03-28T18:20:00.000+00:00",
+      "opponent": "WSH",
       "at_vs": "vs",
-      "result": "L",
-      "score": "6-2",
+      "result": "W",
+      "score": "10-2",
       "stats": {
-        "IP": "2.0",
+        "IP": "6.1",
         "H": "4",
         "ER": "2",
-        "K": "0"
+        "K": "4"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Mitchell+Parker+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Cade+Horton+MLB+highlights",
     "videos": [
       {
-        "id": "brqknDGlzWg",
-        "title": "Mitchell Parker 2026 MLB Highlights!"
+        "id": "9hpmz6AxFzw",
+        "title": "Cade Horton was DOMINANT on the North Side for the Cubs as a rookie! 🐻 (Full 2025 season highlights)"
       },
       {
-        "id": "KJ7JgU2mOoQ",
-        "title": "Mitchell Parker 2025 MLB Highlights!"
+        "id": "rXXgmxqtqTI",
+        "title": "Cade Horton 2025 MLB Rookie Highlights"
       },
       {
-        "id": "I4Bh1d0QolI",
-        "title": "Mitchell Parker, April 21, 2024 | MLB highlights"
+        "id": "FqXMT6_50uk",
+        "title": "Cade Horton | 2025 Highlights"
       }
     ]
   },
   "news": [
     {
-      "headline": "Fantasy baseball advice for Tuesday: Baz, Parker top streamers",
-      "url": "https://www.espn.com/fantasy/baseball/story/_/id/41290797/fantasy-baseball-pitcher-rankings-lineup-advice-mlb-espn-daily-notes-tuesday-september-17-2024"
+      "headline": "Cubs put closer Daniel Palencia on IL with oblique strain",
+      "url": "https://www.espn.com/mlb/story/_/id/48514788/cubs-put-closer-daniel-palencia-il-oblique-strain"
+    },
+    {
+      "headline": "Cubs' Cade Horton to have season-ending elbow surgery",
+      "url": "https://www.espn.com/mlb/story/_/id/48422982/cubs-cade-horton-season-ending-elbow-surgery"
+    },
+    {
+      "headline": "Cubs' Cade Horton placed on 15-day IL, set for tests on arm",
+      "url": "https://www.espn.com/mlb/story/_/id/48404504/cubs-cade-horton-placed-15-day-il-set-tests-arm"
     }
   ]
 }
