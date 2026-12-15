@@ -71,3 +71,15 @@ The card shows a tile per league. Tapping one opens that player's full page, and
 ## Rosters
 
 `roster.html` shows any NBA, NFL or MLB team as a zoomable tree (team → unit → position group → player cards) back to 1995. The current season comes from ESPN's live roster, with active, injured and practice-squad status. Past seasons come from ESPN's league-wide season stats, which list every team a player suited up for. `data/teams.json` is a saved copy of ESPN's team lists, because that endpoint blocks browsers.
+
+The page reads a few files built from ESPN, so it never pulls ESPN's 14 MB season pages itself:
+
+- `data/seasons/<sport>/<season>.json`: every player's teams and stat totals for a season (`python -m knowball.seasons`). MLB merges ESPN's separate batting and pitching lists.
+- `data/leaders/<sport>.json`: each season's stat leaders, such as "AL ERA leader" (`python -m knowball.leaders`). NBA per-game titles need 70% of games; MLB rate titles need 2.7 at-bats or 1 inning per team game.
+- `data/colleges/<sport>.json`: each player's college (`python -m knowball.colleges`, which only looks up new players).
+
+The daily workflow refreshes the current season and all three files. A card turns gold, silver or orange only for what the player won in the season on screen: gold for MVP-level awards, silver for other major awards, orange for stat titles. The profile lists all of them.
+
+## Logo
+
+`assets/` holds the mark (a ball whose seams form a K), the full wordmark, the icons and the link-preview image. `assets/make_logo.py` redraws the SVGs.

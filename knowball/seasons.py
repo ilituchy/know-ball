@@ -31,16 +31,32 @@ def empty(values: list | None) -> bool:
 
 
 def slim(sport: str, season: int) -> dict:
+    data = slim_one(sport, season, "")
+    if sport == "mlb":
+        # ESPN's default MLB list is batters only; pitchers come from a second list.
+        pitchers = slim_one(sport, season, "&category=pitching")
+        by_id = {a["i"]: a for a in data["athletes"]}
+        for a in pitchers["athletes"]:
+            if a["i"] in by_id:
+                by_id[a["i"]]["s"].update(a["s"])
+            else:
+                data["athletes"].append(a)
+        data["labels"].update(pitchers["labels"])
+    return data
+
+
+def slim_one(sport: str, season: int, extra: str) -> dict:
     path = PATHS[sport]
-    first = get_json(STATS.format(path=path, season=season, page=1))
+    url = lambda page: STATS.format(path=path, season=season, page=page) + extra
+    first = get_json(url(1))
     pages = [first] + [
-        get_json(STATS.format(path=path, season=season, page=p))
+        get_json(url(p))
         for p in range(2, (first.get("pagination") or {}).get("pages", 1) + 1)
     ]
     # Page 1 can come without pagination; keep asking until a page is empty.
     p = len(pages) + 1
     while pages[-1].get("athletes") and len(pages[-1]["athletes"]) >= 1000:
-        pages.append(get_json(STATS.format(path=path, season=season, page=p)))
+        pages.append(get_json(url(p)))
         p += 1
 
     labels = {c["name"]: c.get("labels", []) for c in first.get("categories", [])}

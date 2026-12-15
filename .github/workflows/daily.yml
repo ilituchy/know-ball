@@ -33,6 +33,11 @@ jobs:
       - name: Refresh this season's roster stats
         run: python -m knowball.seasons --sport ${{ matrix.sport }} --current
         continue-on-error: true
+      - name: Colleges for new players, and this season's stat leaders
+        run: |
+          python -m knowball.colleges --sport ${{ matrix.sport }}
+          python -m knowball.leaders
+        continue-on-error: true
       - name: Commit today's player
         run: |
           git config user.name "know-ball-bot"

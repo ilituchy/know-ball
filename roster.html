@@ -5,7 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <title>Know Ball · Rosters</title>
 <meta name="description" content="Every NBA, NFL and MLB roster as a zoomable tree of player cards, back to 1995.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🏀</text></svg>">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#08090b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Know Ball">
+<meta property="og:title" content="Know Ball · Rosters">
+<meta property="og:description" content="Every NBA, NFL and MLB roster as a zoomable tree of player cards, back to 1995.">
+<meta property="og:url" content="https://knowball.wiki/roster.html">
+<meta property="og:image" content="https://knowball.wiki/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Know Ball: one under-the-radar player a day from the NBA, NFL and MLB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Know Ball · Rosters">
+<meta name="twitter:description" content="Every NBA, NFL and MLB roster as a zoomable tree of player cards, back to 1995.">
+<meta name="twitter:image" content="https://knowball.wiki/assets/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -17,7 +33,8 @@
 
   .bar { position: relative; z-index: 5; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid #1c1f24;
     background: rgba(8,9,11,.92); backdrop-filter: blur(8px); flex-wrap: wrap; }
-  .logo { font: 700 20px Oswald; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; margin-right: 4px; }
+  .logo { display: flex; align-items: center; text-decoration: none; margin-right: 4px; }
+  .logo img { height: 26px; display: block; }
   .logo small { color: var(--muted); font: 600 11px Inter; letter-spacing: .16em; margin-left: 8px; }
   .switch { display: flex; background: #15171b; border-radius: 99px; padding: 4px; }
   .switch button { all: unset; cursor: pointer; padding: 6px 14px; border-radius: 99px; font: 600 13px Inter; color: var(--muted); }
@@ -72,6 +89,8 @@
   .avatar.mlb { background-size: 120%; background-position: center 18%; }
   .front .txt { min-width: 0; }
   .front .nm { font: 700 15px/1.1 Oswald; text-transform: uppercase; letter-spacing: .01em; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .front .col { font: 600 13px/1.15 Oswald; text-transform: uppercase; letter-spacing: .03em; color: color-mix(in srgb, var(--team) 55%, #fff); margin-top: 3px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .front .ps { font-size: 11px; color: var(--muted); margin-top: 3px; }
   .front .ln { font-size: 11px; color: #cfd2d7; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
   .badge { position: absolute; top: 7px; right: 7px; font: 700 9px Inter; letter-spacing: .08em; text-transform: uppercase; padding: 3px 6px; border-radius: 5px;
@@ -83,19 +102,21 @@
   /* Award winners: gold for MVP-level hardware, silver for other major honors. */
   .card.gold { --medal: #f2c94c; --medal-2: #b8862b; --medal-bg: #2b230f; }
   .card.silver { --medal: #d5dbe3; --medal-2: #8b95a3; --medal-bg: #1e2228; }
-  .card.gold .face, .card.silver .face { border-color: var(--medal); background: linear-gradient(135deg, var(--medal-bg), var(--panel) 60%);
+  .card.leader { --medal: #ff7a3d; --medal-2: #c2410c; --medal-bg: #2a170e; }
+  .card.medal .face { border-color: var(--medal); background: linear-gradient(135deg, var(--medal-bg), var(--panel) 60%);
     box-shadow: 0 0 0 1px var(--medal), 0 8px 28px -10px var(--medal); }
-  .card.gold .front::before, .card.silver .front::before { background: linear-gradient(var(--medal), var(--medal-2)); width: 4px; }
-  .card.gold .avatar, .card.silver .avatar { box-shadow: 0 0 0 3px var(--medal); }
-  .card.gold .face::after, .card.silver .face::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  .card.medal .front::before { background: linear-gradient(var(--medal), var(--medal-2)); width: 4px; }
+  .card.medal .avatar { box-shadow: 0 0 0 3px var(--medal); }
+  .card.medal .face::after { content: ""; position: absolute; inset: 0; pointer-events: none;
     background: linear-gradient(115deg, transparent 35%, color-mix(in srgb, var(--medal) 22%, transparent) 50%, transparent 65%);
     background-size: 300% 100%; animation: shine 5s ease-in-out infinite; }
-  .card.silver .face::after { animation-duration: 7s; }
+  .card.silver .face::after, .card.leader .face::after { animation-duration: 7s; }
   @keyframes shine { 0% { background-position: 120% 0; } 45%, 100% { background-position: -20% 0; } }
   .front .aw { font: 700 10px Inter; letter-spacing: .05em; text-transform: uppercase; color: var(--medal); margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .front .aw::before { content: "★ "; }
-  .card.pick.gold .face, .card.pick.silver .face { box-shadow: 0 0 0 2px var(--pick), 0 0 30px -4px var(--pick); }
-  .world.far .card.gold .avatar, .world.far .card.silver .avatar { box-shadow: 0 0 0 5px var(--medal), 0 0 30px var(--medal); }
+  .card.leader .aw::before { content: "▲ "; }
+  .card.pick.medal .face { box-shadow: 0 0 0 2px var(--pick), 0 0 30px -4px var(--pick); }
+  .world.far .card.medal .avatar { box-shadow: 0 0 0 5px var(--medal), 0 0 30px var(--medal); }
   @media (prefers-reduced-motion: reduce) { .card .face::after { animation: none !important; } }
   .card.match .face { border-color: #fff; box-shadow: 0 0 0 2px #fff; }
   .card.dim { opacity: .25; }
@@ -125,7 +146,7 @@
 </head>
 <body>
 <div class="bar" id="bar">
-  <a class="logo" href="./">Know Ball<small>Rosters</small></a>
+  <a class="logo" href="./"><img src="assets/logo-full-small.svg" alt="Know Ball"><small>Rosters</small></a>
   <div class="switch" id="league" role="tablist"></div>
   <select id="team" aria-label="Team"></select>
   <select id="season" aria-label="Season"></select>
@@ -143,12 +164,13 @@
 <div class="hint">Scroll or pinch to zoom · drag to move · tap a group to dive in · tap a player for the full profile</div>
 <script src="kb.js"></script>
 <script src="player.js"></script>
+<script src="search.js"></script>
 <script>
 const ESPN = {
   nba: "basketball/nba", nfl: "football/nfl", mlb: "baseball/mlb",
 };
 const FIRST_SEASON = 1995;
-const CARD_W = 184, CARD_H = 112, GAP_X = 14, GAP_Y = 12;
+const CARD_W = 196, CARD_H = 124, GAP_X = 14, GAP_Y = 12;
 
 // Where each position sits in the tree: [unit, group]. Order here is the order on screen.
 const TREE = {
@@ -410,14 +432,16 @@ function cardHTML(p) {
   const pick = state.picks.includes(p.id);
   const line = statLine(sport, p.group, p.stats).map((s) => `${esc(s.v)} ${esc(s.l)}`).join(" · ");
   const initials = p.name.split(" ").map((w) => w[0]).slice(0, 2).join("");
-  const aw = awardSummary(p.id);
-  return `<div class="card${st?.[0] === "out" ? " out" : ""}${pick ? " pick" : ""}${aw ? ` ${aw.tier}` : ""}" data-id="${esc(p.id)}" style="left:${p.x}px;top:${p.y}px"
+  const aw = honors(p.id);
+  const college = p.college || colleges[state.sport]?.[p.id] || "";
+  return `<div class="card${st?.[0] === "out" ? " out" : ""}${pick ? " pick" : ""}${aw ? ` medal ${aw.tier}` : ""}" data-id="${esc(p.id)}" style="left:${p.x}px;top:${p.y}px"
       tabindex="0" role="button" aria-label="${esc(p.name)}, open profile"${aw ? ` title="${esc(aw.title)}"` : ""}>
     <div class="in">
       <div class="face front">
         <div class="avatar${sport === "mlb" ? " mlb" : ""}" ${p.headshot ? `style="background-image:url('${esc(p.headshot)}')"` : ""}>${p.headshot ? "" : esc(initials)}</div>
         <div class="txt">
           <div class="nm">${esc(p.name)}</div>
+          ${college ? `<div class="col">${esc(college)}</div>` : ""}
           <div class="ps">${p.jersey ? `#${esc(p.jersey)} · ` : ""}${esc(p.pos)}${p.age ? ` · ${esc(p.age)}` : ""}</div>
           ${line ? `<div class="ln">${line}</div>` : ""}
           ${aw ? `<div class="aw">${esc(aw.label)}</div>` : ""}
@@ -458,28 +482,41 @@ async function awardsFor(sport, id) {
   return a;
 }
 
-// Honors up to the season being viewed, so a 2010 roster shows what they'd won by then.
-function awardSummary(id) {
-  const list = awardCache.get(`kb-aw-${state.sport}-${id}`);
-  if (!list) return null;
-  const by = new Map();
-  for (const [aid, season] of list) {
+// A card shows only what the player earned in the season on screen: awards from ESPN, and
+// stat titles from data/leaders (built by knowball/leaders.py). The profile lists everything.
+const leaders = {}, colleges = {};
+async function loadSportData(sport) {
+  const get = async (path) => { try { const r = await fetch(path); return r.ok ? r.json() : {}; } catch { return {}; } };
+  if (!leaders[sport]) [leaders[sport], colleges[sport]] = await Promise.all([get(`data/leaders/${sport}.json`), get(`data/colleges/${sport}.json`)]);
+}
+
+function honors(id) {
+  const items = [];
+  for (const [aid, season] of awardCache.get(`kb-aw-${state.sport}-${id}`) || []) {
     const def = AWARDS[state.sport][aid];
-    if (!def || season > state.season) continue;
-    const e = by.get(def[0]) || { name: def[0], tier: def[1], seasons: [] };
-    e.seasons.push(season);
-    by.set(def[0], e);
+    if (def && season === state.season && !items.some((x) => x.name === def[0])) items.push({ name: def[0], tier: def[1] });
   }
-  const all = [...by.values()].sort((a, b) => b.tier - a.tier || b.seasons.length - a.seasons.length);
-  const top = all[0];
-  if (!top || top.tier < 2) return null;
-  const n = (e) => (e.seasons.length > 1 ? `${e.seasons.length}× ` : "");
-  const majors = all.filter((e) => e.tier >= 2);
+  for (const [season, title] of leaders[state.sport]?.[id] || []) if (season === state.season) items.push({ name: title, tier: 1.5 });
+  if (!items.length) return null;
+  items.sort((a, b) => b.tier - a.tier);
+  const top = items[0].tier;
+  if (top < 1.5) return null; // minor honors alone (All-Star MVP, All-Rookie) don't color a card
   return {
-    tier: top.tier === 3 ? "gold" : "silver",
-    label: `${n(top)}${top.name}${majors.length > 1 ? ` +${majors.length - 1}` : ""}`,
-    title: all.map((e) => `${n(e)}${e.name} (${e.seasons.sort().map((y) => seasonName(state.sport, y)).join(", ")})`).join("\n"),
+    tier: top === 3 ? "gold" : top === 2 ? "silver" : "leader",
+    label: items.map((x) => x.name).join(" · "),
+    title: `${seasonName(state.sport, state.season)}: ${items.map((x) => x.name).join(", ")}`,
   };
+}
+
+function paintHonors(el) {
+  const aw = honors(el.dataset.id);
+  el.classList.remove("medal", "gold", "silver", "leader");
+  el.querySelector(".aw")?.remove();
+  el.removeAttribute("title");
+  if (!aw) return;
+  el.classList.add("medal", aw.tier);
+  el.title = aw.title;
+  el.querySelector(".txt").insertAdjacentHTML("beforeend", `<div class="aw">${esc(aw.label)}</div>`);
 }
 
 async function loadAwards(id) {
@@ -491,23 +528,22 @@ async function loadAwards(id) {
       const pid = ids[next++];
       try { await awardsFor(sport, pid); } catch { continue; }
       if (id !== loadId) return;
-      const aw = awardSummary(pid);
       const el = document.querySelector(`.card[data-id="${CSS.escape(pid)}"]`);
-      if (!aw || !el) continue;
-      el.classList.add(aw.tier);
-      el.title = aw.title;
-      el.querySelector(".txt").insertAdjacentHTML("beforeend", `<div class="aw">${esc(aw.label)}</div>`);
+      if (el) paintHonors(el);
       updateMedalLegend();
     }
   };
+  updateMedalLegend();
   await Promise.all(Array.from({ length: 10 }, worker));
 }
 
 function updateMedalLegend() {
-  const g = document.querySelectorAll(".card.gold").length, s = document.querySelectorAll(".card.silver").length;
+  const n = (c) => document.querySelectorAll(`.card.${c}`).length;
+  const g = n("gold"), sv = n("silver"), l = n("leader");
   let el = $("legend").querySelector(".medals");
+  if (!g && !sv && !l) { el?.remove(); return; }
   if (!el) { el = document.createElement("span"); el.className = "medals"; el.style.cssText = "--c:#f2c94c"; $("legend").prepend(el); }
-  el.textContent = `${g} MVP-level · ${s} major award${s === 1 ? "" : "s"}`;
+  el.textContent = [g && `${g} MVP-level`, sv && `${sv} award${sv === 1 ? "" : "s"}`, l && `${l} stat leader${l === 1 ? "" : "s"}`].filter(Boolean).join(" · ");
 }
 
 function draw() {
@@ -699,6 +735,7 @@ async function load({ focus } = {}) {
     const [roster, stats] = await Promise.all([
       live ? liveRoster(state.sport, state.team) : pastRoster(state.sport, state.team, state.season),
       seasonStats(state.sport, state.season).catch(() => null),
+      loadSportData(state.sport),
     ]);
     if (id !== loadId) return;
     if (!roster.players.length) {
@@ -758,6 +795,7 @@ $("find").addEventListener("input", () => {
 });
 addEventListener("resize", () => document.documentElement.style.setProperty("--bar-h", `${$("bar").offsetHeight}px`));
 document.documentElement.style.setProperty("--bar-h", `${$("bar").offsetHeight}px`);
+kbSearch($("find"));
 
 (async () => {
   const q = new URLSearchParams(location.search);

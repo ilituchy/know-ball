@@ -52,6 +52,11 @@
   .kbp-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
   .kbp-pills span { background: #15171b; border: 1px solid #23262c; border-radius: 99px; padding: 6px 12px; font-size: 13px; color: #d3d6db; }
   .kbp-pills span b { color: #8a8f98; font-weight: 500; margin-right: 6px; }
+  .kbp-college { font: 700 clamp(20px, 2.4vw, 28px)/1.1 Oswald; text-transform: uppercase; letter-spacing: .04em; color: color-mix(in srgb, var(--kbp-team) 50%, #fff); margin: 2px 0 6px; }
+  .kbp-college::before { content: "College · "; font: 600 11px Inter; letter-spacing: .16em; color: #8a8f98; vertical-align: middle; }
+  .kbp-pills.titles span { border-color: color-mix(in srgb, #ff7a3d 45%, #23262c); color: #ffc3a3; }
+  .kbp-pills.titles span::before { content: "▲ "; color: #ff7a3d; }
+  .kbp-pills.titles span b { color: #b98a73; font-weight: 500; margin: 0 0 0 4px; }
   .kbp-pills.awards span { border-color: color-mix(in srgb, #ffd23f 40%, #23262c); color: #ffe08a; }
   .kbp-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .kbp-cta a { color: #fff; text-decoration: none; font: 600 14px Inter; padding: 11px 16px; border-radius: 10px; background: var(--kbp-team); }
@@ -233,7 +238,7 @@
 
   const shortDate = (iso) => (iso ? new Date(iso).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "");
 
-  function render({ sport, a, ov, stats, wiki, vids, yt, team }) {
+  function render({ sport, a, ov, stats, wiki, vids, yt, team, titles }) {
     const name = a.displayName;
     const [first, ...rest] = name.split(" ");
     const head = https(a.headshot?.href);
@@ -254,7 +259,13 @@
     const splitBlocks = splits.map((s, i) => `<div class="kbp-stats" data-for="s${i}" ${i ? "hidden" : ""}>${pick(st.labels, s.stats)
       .map((x) => `<div class="kbp-stat"><b>${esc(x.v)}</b><span>${esc(x.l)}</span></div>`).join("")}</div>`).join("");
     const splitTabs = splits.length > 1 ? `<div class="kbp-tabs">${splits.map((s, i) => `<button data-split="s${i}" aria-pressed="${!i}">${esc(s.displayName)}</button>`).join("")}</div>` : "";
-    const awards = (ov?.awards || []).slice(0, 8).map((w) => `<span>${esc(w.displayCount && w.displayCount !== "1x" ? `${w.displayCount} ` : "")}${esc(w.name)}</span>`).join("");
+    // Stat titles from data/leaders, grouped: "2× AL HR leader · 2017, 2022".
+    const byTitle = new Map();
+    for (const [season, t] of titles || []) byTitle.set(t, [...(byTitle.get(t) || []), season]);
+    const yr = (y) => (sport === "nba" ? `${y - 1}-${String(y).slice(2)}` : String(y));
+    const titlePills = [...byTitle].sort((x, y) => y[1].length - x[1].length)
+      .map(([t, ys]) => `<span title="${esc(ys.map(yr).join(", "))}">${ys.length > 1 ? `${ys.length}× ` : ""}${esc(t)} <b>${esc(ys.length > 3 ? `${yr(ys[0])}–${yr(ys[ys.length - 1])}` : ys.map(yr).join(", "))}</b></span>`).join("");
+    const awards = (ov?.awards || []).slice(0, 12).map((w) => `<span>${esc(w.displayCount && w.displayCount !== "1x" ? `${w.displayCount} ` : "")}${esc(w.name)}</span>`).join("");
 
     const q = encodeURIComponent(`${name} ${sport.toUpperCase()} highlights`);
     const video = [
@@ -296,11 +307,13 @@
         <div class="kbp-info">
           <div class="kbp-kicker">${logo ? `<img src="${esc(logo)}" alt="">` : ""}${esc(sport.toUpperCase())}${team?.displayName || a.team?.displayName ? ` · ${esc(team?.displayName || a.team?.displayName)}` : ""}</div>
           <h1><span class="first">${esc(first)}</span><span>${esc(rest.join(" "))}</span></h1>
+          ${a.college?.name ? `<div class="kbp-college">${esc(a.college.name)}</div>` : ""}
           <div class="kbp-meta">${esc(a.position?.displayName || "")}${a.jersey ? ` · #${esc(a.jersey)}` : ""}</div>
           ${lede ? `<p class="kbp-lede">${esc(lede)}</p>` : `<div style="height:20px"></div>`}
           ${splitTabs}${splitBlocks}
           <div class="kbp-pills">${facts.map(([k, v]) => `<span><b>${esc(k)}</b>${esc(v)}</span>`).join("")}</div>
           ${awards ? `<div class="kbp-pills awards">${awards}</div>` : ""}
+          ${titlePills ? `<div class="kbp-pills titles">${titlePills}</div>` : ""}
           <div class="kbp-cta">
             <a href="#kbp-video">▶ Highlights</a>
             ${wiki ? `<a class="ghost" href="#kbp-story">Their story</a>` : ""}
@@ -364,10 +377,14 @@
       const a = bio.athlete;
       const team = a.team;
       if (!color && window.kbAccent) root.style.setProperty("--kbp-team", kbAccent({ team }));
-      const [wiki, vids] = await Promise.all([wikipedia(a.displayName, sport).catch(() => null), clips(ov?.news).catch(() => [])]);
+      const [wiki, vids, titles] = await Promise.all([
+        wikipedia(a.displayName, sport).catch(() => null),
+        clips(ov?.news).catch(() => []),
+        fetch(`data/leaders/${sport}.json`).then((r) => (r.ok ? r.json() : {})).then((d) => (d[String(id)] || []).sort((x, y) => x[0] - y[0])).catch(() => []),
+      ]);
       if (mine !== token || !root.classList.contains("open")) return;
       root.classList.toggle("quiet", !!preview);
-      root.innerHTML = render({ sport, a, ov, stats, wiki, vids, yt: videos, team });
+      root.innerHTML = render({ sport, a, ov, stats, wiki, vids, yt: videos, team, titles });
       root.querySelectorAll('.kbp-cta a[href^="#kbp-"]').forEach((l) => l.addEventListener("click", (e) => {
         e.preventDefault();
         root.querySelector(l.getAttribute("href"))?.scrollIntoView({ behavior: "smooth" });
