@@ -304,6 +304,7 @@
           <div class="kbp-cta">
             <a href="#kbp-video">▶ Highlights</a>
             ${wiki ? `<a class="ghost" href="#kbp-story">Their story</a>` : ""}
+            ${team?.abbreviation && !location.pathname.endsWith("roster.html") ? `<a class="ghost" href="roster.html?league=${sport}&team=${esc(team.abbreviation.toLowerCase())}&player=${esc(a.id)}">See the ${esc(team.name || team.displayName)} roster</a>` : ""}
             <a class="ghost" href="${REF[sport]}${encodeURIComponent(name)}" target="_blank" rel="noopener">Sports-Reference</a>
           </div>
         </div>

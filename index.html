@@ -9,88 +9,86 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root { --bg: #08090b; --ink: #fff; --muted: #8a8f98; }
+  :root { --bg: #08090b; --ink: #fff; --muted: #8a8f98; --line: #1c1f24; }
   * { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; overflow-x: hidden; }
-  .bar { display: flex; align-items: center; gap: 14px; padding: 14px 20px; border-bottom: 1px solid #1c1f24; }
-  .live { display: flex; align-items: center; gap: 7px; font: 700 12px Inter; letter-spacing: .14em; color: #ff3b3b; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; }
+  body { min-height: 100vh; display: flex; flex-direction: column; }
+  .bar { display: flex; align-items: center; gap: 14px; padding: 14px 20px; border-bottom: 1px solid var(--line); }
+  .live { display: flex; align-items: center; gap: 7px; font: 700 12px Inter; letter-spacing: .14em; color: #ff3b3b; text-transform: uppercase; }
   .live::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #ff3b3b; animation: blink 1.4s infinite; }
   @keyframes blink { 50% { opacity: .2; } }
-  .logo { font: 700 22px Oswald; letter-spacing: .04em; text-transform: uppercase; margin-right: auto; }
-  .nav { color: var(--muted); font: 600 13px Inter; text-decoration: none; padding: 7px 12px; border-radius: 99px; border: 1px solid #23262c; }
+  .logo { font: 700 22px Oswald; letter-spacing: .04em; text-transform: uppercase; }
+  .date { color: var(--muted); font-size: 13px; margin-right: auto; }
+  .nav { color: var(--muted); font: 600 13px Inter; text-decoration: none; padding: 7px 14px; border-radius: 99px; border: 1px solid #23262c; margin-left: auto; }
+  .date + .nav { margin-left: 0; }
   .nav:hover { color: #fff; border-color: #3a3f47; }
-  .cta { flex-wrap: wrap; }
-  .photo img, h1 { cursor: pointer; }
-  .switch { display: flex; background: #15171b; border-radius: 99px; padding: 4px; }
-  .switch button { all: unset; cursor: pointer; padding: 7px 16px; border-radius: 99px; font: 600 13px Inter; color: var(--muted); transition: background .25s, color .25s; }
-  .switch button[aria-selected="true"] { background: var(--team); color: #fff; }
-  .switch button:focus-visible { outline: 2px solid #fff; }
+  .nav:focus-visible { outline: 2px solid #fff; }
 
-  .stage { position: relative; min-height: calc(100vh - 110px); display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; overflow: hidden; }
-  .glow { position: absolute; inset: 0; background: radial-gradient(800px 500px at 28% 70%, color-mix(in srgb, var(--team) 55%, transparent), transparent 70%); transition: background .6s; }
-  .big { position: absolute; left: -2vw; bottom: -4vw; font: 700 clamp(160px, 30vw, 420px)/0.8 Oswald; color: rgba(255,255,255,.04); letter-spacing: -0.04em; pointer-events: none; white-space: nowrap; }
-  .photo { position: relative; align-self: end; display: flex; justify-content: center; }
-  .photo img { width: min(100%, 620px); display: block; animation: rise .8s cubic-bezier(.2,.8,.2,1); filter: drop-shadow(0 30px 40px rgba(0,0,0,.6)); }
-  .photo img.portrait { width: min(70%, 380px); margin-bottom: 40px; border-radius: 16px; aspect-ratio: 3/4; object-fit: cover; object-position: center 25%; }
-  @keyframes rise { from { opacity: 0; transform: translateY(40px) scale(.97); } to { opacity: 1; transform: none; } }
-  .info { position: relative; padding: 40px 32px 40px 8px; max-width: 620px; }
-  .kicker { display: inline-flex; align-items: center; gap: 10px; font: 600 12px Inter; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
-  .kicker img { width: 28px; height: 28px; }
-  h1 { font: 700 clamp(48px, 7vw, 96px)/.9 Oswald; text-transform: uppercase; margin: 10px 0 8px; letter-spacing: -0.01em; }
-  h1 .first { display: block; color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.85); }
-  .h1 { overflow: hidden; }
-  .h1 span { display: block; animation: slide .7s cubic-bezier(.2,.8,.2,1) both; }
-  .h1 span + span { animation-delay: .08s; }
-  @keyframes slide { from { transform: translateY(100%); } to { transform: none; } }
-  .meta { color: #c9ccd2; font-size: 15px; }
-  .lede { color: #b7bbc2; font-size: 15px; line-height: 1.6; margin: 18px 0 22px; max-width: 54ch; }
-  .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: #23262c; border-radius: 12px; overflow: hidden; }
-  .stat { background: #111317; padding: 14px 10px; }
-  .stat b { display: block; font: 700 30px Oswald; font-variant-numeric: tabular-nums; }
-  .stat span { font-size: 11px; color: var(--muted); letter-spacing: .1em; }
-  .stat i { display: block; height: 3px; margin-top: 8px; background: var(--team); border-radius: 2px; transform-origin: left; animation: grow 1s .3s cubic-bezier(.2,.8,.2,1) both; }
-  @keyframes grow { from { transform: scaleX(0); } }
-  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-  .facts span { background: #15171b; border: 1px solid #23262c; border-radius: 99px; padding: 6px 12px; font-size: 13px; color: #d3d6db; }
-  .facts span b { color: var(--muted); font-weight: 500; margin-right: 6px; }
-  .cta { display: flex; gap: 10px; margin-top: 22px; }
-  .cta a { color: #fff; text-decoration: none; font: 600 14px Inter; padding: 11px 16px; border-radius: 10px; background: var(--team); }
-  .cta a.ghost { background: transparent; border: 1px solid #2d3138; }
-  .ticker { border-top: 1px solid #1c1f24; background: #0d0f12; overflow: hidden; white-space: nowrap; }
-  .ticker .track { display: inline-flex; gap: 40px; padding: 12px 0; animation: scroll 40s linear infinite; }
-  .ticker:hover .track { animation-play-state: paused; }
-  .ticker .g { font: 500 13px Inter; color: #c9ccd2; }
-  .ticker .g b { font-family: Oswald; font-size: 14px; letter-spacing: .04em; margin-right: 8px; }
-  .ticker .W { color: #3ddc84; } .ticker .L { color: #ff5c5c; }
-  @keyframes scroll { to { transform: translateX(-50%); } }
-  .keys { position: absolute; right: 20px; bottom: 14px; font-size: 11px; color: var(--muted); letter-spacing: .08em; }
-  @media (max-width: 860px) {
-    .stage { grid-template-columns: 1fr; }
-    .photo { order: -1; } .photo img { width: min(90%, 440px); }
-    .info { padding: 8px 16px 36px; }
-    .stats { grid-template-columns: repeat(3, 1fr); }
-    .keys { display: none; }
+  /* Three panels, one per league. Hovering one widens it a little. */
+  .row { flex: 1; display: flex; gap: 14px; padding: 18px 20px 22px; min-height: 640px; }
+  .panel { --team: #e4572e; position: relative; flex: 1 1 0; min-width: 0; border-radius: 20px; overflow: hidden; cursor: pointer; isolation: isolate;
+    background: #0e1013; border: 1px solid #1f2227; transition: flex-grow .5s cubic-bezier(.2,.8,.2,1), border-color .3s;
+    animation: enter .7s cubic-bezier(.2,.8,.2,1) both; display: flex; flex-direction: column; text-align: left; color: inherit; font: inherit; padding: 0; }
+  .panel:nth-child(2) { animation-delay: .08s; } .panel:nth-child(3) { animation-delay: .16s; }
+  @keyframes enter { from { opacity: 0; transform: translateY(30px); } }
+  @media (hover: hover) { .row:hover .panel { flex-grow: .9; } .row .panel:hover { flex-grow: 1.35; border-color: var(--team); } }
+  .panel:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  .glow { position: absolute; inset: 0; z-index: -1; background: radial-gradient(130% 70% at 50% 100%, color-mix(in srgb, var(--team) 60%, transparent), transparent 70%); transition: opacity .4s; opacity: .75; }
+  .panel:hover .glow { opacity: 1; }
+  .big { position: absolute; right: -10px; top: 40px; z-index: -1; font: 700 clamp(180px, 22vw, 340px)/.8 Oswald; color: rgba(255,255,255,.05); letter-spacing: -.04em; pointer-events: none; }
+  .top { padding: 22px 22px 0; }
+  .kicker { display: flex; align-items: center; gap: 10px; font: 600 11px Inter; letter-spacing: .16em; text-transform: uppercase; color: #c9ccd2; }
+  .kicker img { width: 30px; height: 30px; }
+  .kicker .lg { margin-left: auto; background: var(--team); color: #fff; padding: 4px 9px; border-radius: 99px; letter-spacing: .1em; }
+  .panel h2 { font: 700 clamp(40px, 4.2vw, 64px)/.9 Oswald; text-transform: uppercase; margin: 16px 0 6px; letter-spacing: -.01em; }
+  .panel h2 span { display: block; }
+  .panel h2 .first { color: transparent; -webkit-text-stroke: 1.4px rgba(255,255,255,.85); }
+  .meta { color: #c9ccd2; font-size: 14px; }
+  .lede { color: #aeb3ba; font-size: 14px; line-height: 1.55; margin: 12px 0 0; max-width: 46ch; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .photo { position: relative; flex: 1; min-height: 220px; display: flex; align-items: flex-end; justify-content: center; }
+  .photo img { width: min(100%, 460px); max-height: 100%; object-fit: contain; object-position: bottom; display: block; filter: drop-shadow(0 24px 30px rgba(0,0,0,.6));
+    transition: transform .6s cubic-bezier(.2,.8,.2,1); transform-origin: bottom center; }
+  .panel:hover .photo img { transform: scale(1.04); }
+  .photo img.portrait { width: auto; height: 86%; max-height: 330px; aspect-ratio: 3/4; object-fit: cover; object-position: center 25%; border-radius: 16px; margin-bottom: 18px; }
+  .stats { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: #23262c; margin: 0 14px; border-radius: 12px; overflow: hidden; }
+  .stat { background: #111317e6; backdrop-filter: blur(8px); padding: 12px 12px 10px; }
+  .stat b { display: block; font: 700 28px Oswald; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 10px; color: var(--muted); letter-spacing: .1em; }
+  .go { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px 16px; font: 600 13px Inter; color: #8a8f98; }
+  .go b { color: #fff; display: inline-flex; align-items: center; gap: 8px; }
+  .go b::after { content: "→"; transition: transform .3s; }
+  .panel:hover .go b::after { transform: translateX(4px); }
+  .skeleton { background: linear-gradient(100deg, #0e1013 40%, #16191d 50%, #0e1013 60%) 0 0 / 300% 100%; animation: shimmer 1.4s infinite; cursor: default; }
+  @keyframes shimmer { to { background-position: -100% 0; } }
+  .empty { margin: auto; color: var(--muted); }
+  @media (max-width: 900px) {
+    .row { flex-direction: column; padding: 14px; min-height: 0; }
+    .panel { min-height: 560px; flex: none; }
+    .date { display: none; }
   }
+  @media (prefers-reduced-motion: reduce) { .panel, .photo img, .skeleton { animation: none; transition: none; } }
 </style>
 </head>
 <body>
 <div class="bar">
   <div class="live">Today</div>
   <div class="logo">Know Ball</div>
+  <div class="date" id="date"></div>
   <a class="nav" href="roster.html">Rosters</a>
-  <div class="switch" id="switch" role="tablist"></div>
 </div>
-<div class="stage" id="stage"></div>
-<div class="ticker"><div class="track" id="ticker"></div></div>
+<div class="row" id="row">
+  <div class="panel skeleton"></div><div class="panel skeleton"></div><div class="panel skeleton"></div>
+</div>
 <script src="kb.js"></script>
 <script src="player.js"></script>
 <script>
-  let pages = [], cur = 0;
+  let pages = [];
+  document.getElementById("date").textContent = new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric", timeZone: "America/New_York" });
 
   function countUp(el) {
-    const target = parseFloat(el.dataset.v);
-    if (!isFinite(target)) return;
-    const dec = (el.dataset.v.split(".")[1] || "").length, t0 = performance.now();
+    const raw = el.dataset.v, target = parseFloat(raw);
+    if (!/^-?\d+(\.\d+)?$/.test(raw)) return;
+    const dec = (raw.split(".")[1] || "").length, t0 = performance.now();
     const step = (t) => {
       const k = Math.min((t - t0) / 900, 1), e = 1 - Math.pow(1 - k, 3);
       el.textContent = (target * e).toFixed(dec);
@@ -99,63 +97,41 @@
     requestAnimationFrame(step);
   }
 
-  function render() {
-    const d = pages[cur], p = d.player, f = d.facts || {};
-    document.body.style.setProperty("--team", kbAccent(d));
-    document.getElementById("switch").innerHTML = pages.map((x, i) =>
-      `<button role="tab" aria-selected="${i === cur}" data-i="${i}">${x.league}</button>`).join("");
+  function panel(d, i) {
+    const p = d.player;
     const [first, ...rest] = p.name.split(" ");
     const portrait = (p.headshot || "").includes("mlbstatic");
-    const stats = kbSeason(d);
-    const max = Math.max(...stats.map((s) => parseFloat(s.value) || 0), 1);
-    const vid = d.highlights?.videos?.[0];
-    document.getElementById("stage").innerHTML = `
+    // Games played says little; the next three numbers say more.
+    const stats = kbSeason(d).filter((s) => !/^(GP|G)$/.test(s.label)).slice(0, 3);
+    return `<button class="panel" style="--team:${kbAccent(d)}" data-i="${i}" aria-label="${kbEsc(p.name)}, ${kbEsc(d.league)}. Open full profile">
       <div class="glow"></div>
-      <div class="big">${kbEsc((p.jersey || d.team.abbreviation || "").replace("#", ""))}</div>
-      <div class="photo">${p.headshot ? `<img class="${portrait ? "portrait" : ""}" src="${kbEsc(p.headshot)}" alt="">` : ""}</div>
-      <div class="info">
-        <div class="kicker"><img src="${kbEsc(d.team.logo)}" alt="">${kbEsc(d.league)} · ${kbEsc(d.team.name)}</div>
-        <h1 class="h1"><span class="first">${kbEsc(first)}</span><span>${kbEsc(rest.join(" "))}</span></h1>
+      <div class="big">${kbEsc((p.jersey || "").replace("#", ""))}</div>
+      <div class="top">
+        <div class="kicker">${d.team.logo ? `<img src="${kbEsc(d.team.logo)}" alt="">` : ""}${kbEsc(d.team.name)}<span class="lg">${kbEsc(d.league)}</span></div>
+        <h2><span class="first">${kbEsc(first)}</span><span>${kbEsc(rest.join(" "))}</span></h2>
         <div class="meta">${kbEsc(p.position)}${p.jersey ? ` · ${kbEsc(p.jersey)}` : ""}</div>
-        <p class="lede">${kbEsc(kbBlurb(d, 300))}</p>
-        ${stats.length ? `<div class="stats">${stats.map((s) => `<div class="stat"><b data-v="${kbEsc(s.value)}">${kbEsc(s.value)}</b><span>${kbEsc(s.label)}</span><i style="width:${Math.max(8, ((parseFloat(s.value) || 0) / max) * 100)}%"></i></div>`).join("")}</div>` : ""}
-        <div class="facts">${["Age", "Height", "From", "College", "Draft"].filter((k) => f[k]).map((k) => `<span><b>${k}</b>${kbEsc(f[k])}</span>`).join("")}</div>
-        <div class="cta">
-          <a href="#p=${kbEsc(d.sport)}-${kbEsc(p.id)}" data-profile>Full profile</a>
-          ${vid ? `<a class="ghost" href="https://www.youtube.com/watch?v=${kbEsc(vid.id)}" target="_blank" rel="noopener">▶ Highlights</a>` : ""}
-          <a class="ghost" href="roster.html?league=${kbEsc(d.sport)}&team=${kbEsc((d.team.abbreviation || "").toLowerCase())}&player=${kbEsc(p.id)}">See the ${kbEsc(d.team.name.split(" ").pop())} roster</a>
-          <a class="ghost" href="${kbEsc(d.background?.url || p.espn_url)}" target="_blank" rel="noopener">Full story</a>
-        </div>
+        <p class="lede">${kbEsc(kbBlurb(d, 220))}</p>
       </div>
-      <div class="keys">← → to switch leagues</div>`;
-    document.querySelectorAll(".stat b").forEach(countUp);
-    const games = (d.recent_games || []).map((g) =>
-      `<span class="g"><b>${kbEsc(d.team.abbreviation)} ${kbEsc(g.at_vs)} ${kbEsc(g.opponent)}</b><span class="${kbEsc(g.result)}">${kbEsc(g.result)} ${kbEsc(g.score)}</span> · ${Object.entries(g.stats || {}).map(([k, v]) => `${kbEsc(v)} ${kbEsc(k)}`).join(" · ")}</span>`);
-    const line = games.length ? games.join("") : `<span class="g">No recent games</span>`;
-    document.getElementById("ticker").innerHTML = line + line;
+      <div class="photo">${p.headshot ? `<img class="${portrait ? "portrait" : ""}" src="${kbEsc(p.headshot)}" alt="">` : ""}</div>
+      ${stats.length ? `<div class="stats">${stats.map((s) => `<div class="stat"><b data-v="${kbEsc(s.value)}">${kbEsc(s.value)}</b><span>${kbEsc(s.label)}</span></div>`).join("")}</div>` : ""}
+      <div class="go"><span>${kbEsc(d.stats?.rows?.[0]?.season || "")}</span><b>Full profile</b></div>
+    </button>`;
   }
 
-  document.getElementById("stage").addEventListener("click", (e) => {
-    if (!e.target.closest("[data-profile], .photo img, h1")) return;
-    e.preventDefault();
-    const d = pages[cur];
-    kbOpenPlayer({ sport: d.sport, id: d.player.id, videos: d.highlights?.videos, color: kbAccent(d) });
+  function render() {
+    const row = document.getElementById("row");
+    row.innerHTML = pages.length ? pages.map(panel).join("") : `<p class="empty">Today's players aren't in yet. Check back soon.</p>`;
+    row.querySelectorAll(".stat b").forEach(countUp);
+  }
+
+  document.getElementById("row").addEventListener("click", (e) => {
+    const el = e.target.closest(".panel[data-i]");
+    if (!el) return;
+    const d = pages[+el.dataset.i];
+    kbOpenPlayer({ sport: d.sport, id: d.player.id, videos: d.highlights?.videos, color: kbAccent(d), from: el,
+      preview: { name: d.player.name, headshot: d.player.headshot } });
   });
-  document.getElementById("switch").addEventListener("click", (e) => {
-    const b = e.target.closest("button"); if (b) { cur = +b.dataset.i; render(); }
-  });
-  document.addEventListener("keydown", (e) => {
-    if (document.querySelector(".kbp.open")) return;
-    if (e.key === "ArrowRight") { cur = (cur + 1) % pages.length; render(); }
-    if (e.key === "ArrowLeft") { cur = (cur + pages.length - 1) % pages.length; render(); }
-  });
-  let x0 = null;
-  document.addEventListener("touchstart", (e) => (x0 = e.touches[0].clientX), { passive: true });
-  document.addEventListener("touchend", (e) => {
-    if (x0 === null) return;
-    const dx = e.changedTouches[0].clientX - x0; x0 = null;
-    if (Math.abs(dx) > 60) { cur = (cur + (dx < 0 ? 1 : pages.length - 1)) % pages.length; render(); }
-  });
+
   kbLoad().then((p) => { pages = p; render(); });
 </script>
 </body>
