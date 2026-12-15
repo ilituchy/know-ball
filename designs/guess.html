@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Know Ball · Guess</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #f5f1e8; --ink: #141414; --muted: #6d6a63; --line: #141414; --good: #18a058; --bad: #e5484d; --pop: #ffd23f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Space Grotesk", system-ui, sans-serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 16px 60px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .brand { font-size: 30px; font-weight: 700; letter-spacing: -0.03em; }
+  .brand span { background: var(--pop); padding: 0 6px; border: 2px solid var(--line); border-radius: 6px; box-shadow: 3px 3px 0 var(--line); }
+  .score { display: flex; gap: 8px; }
+  .pill { border: 2px solid var(--line); border-radius: 99px; padding: 6px 12px; font-weight: 700; font-size: 14px; background: #fff; }
+  .tabs { display: flex; gap: 8px; margin: 22px 0 16px; }
+  .tab { flex: 1; border: 2px solid var(--line); background: #fff; border-radius: 12px; padding: 10px; font: 700 15px "Space Grotesk"; cursor: pointer;
+    box-shadow: 3px 3px 0 var(--line); transition: transform .1s, box-shadow .1s; }
+  .tab:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--line); }
+  .tab[aria-selected="true"] { background: var(--ink); color: #fff; }
+  .tab .mark { margin-left: 6px; }
+  .stage { border: 2px solid var(--line); border-radius: 18px; background: #fff; box-shadow: 6px 6px 0 var(--line); overflow: hidden; }
+  .hero { position: relative; height: 260px; display: grid; place-items: center; background: repeating-linear-gradient(45deg, #fbf8f1 0 14px, #f3eee3 14px 28px);
+    border-bottom: 2px solid var(--line); overflow: hidden; }
+  .hero img.p { height: 240px; position: absolute; bottom: 0; filter: brightness(0) contrast(1); transition: filter .8s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
+  .hero img.p.portrait { height: 220px; bottom: 20px; border-radius: 12px; }
+  .hero.revealed img.p { filter: none; transform: scale(1.04); }
+  .hero .q { position: absolute; top: 14px; left: 16px; font-weight: 700; background: var(--pop); border: 2px solid var(--line); border-radius: 8px; padding: 4px 10px; }
+  .hero .pts { position: absolute; top: 14px; right: 16px; font-weight: 700; font-size: 22px; }
+  .body { padding: 18px 20px 22px; }
+  .name { font-size: 30px; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 2px; min-height: 1.2em; }
+  .name.hidden { color: transparent; background: repeating-linear-gradient(90deg, #141414 0 18px, transparent 18px 24px); background-clip: text; -webkit-background-clip: text; }
+  .clues { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 8px; }
+  .clues li { display: flex; gap: 10px; align-items: baseline; padding: 10px 12px; border: 2px solid var(--line); border-radius: 10px; animation: pop .35s cubic-bezier(.2,1.4,.4,1); }
+  .clues li b { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); min-width: 84px; }
+  @keyframes pop { from { transform: scale(.92); opacity: 0; } to { transform: none; opacity: 1; } }
+  .row { display: flex; gap: 10px; align-items: center; margin-top: 14px; flex-wrap: wrap; }
+  button.act { border: 2px solid var(--line); background: var(--pop); border-radius: 10px; padding: 10px 14px; font: 700 14px "Space Grotesk"; cursor: pointer; box-shadow: 3px 3px 0 var(--line); }
+  button.act:disabled { opacity: .4; cursor: default; }
+  .ask { font-weight: 700; margin: 18px 0 10px; }
+  .choices { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .choice { aspect-ratio: 1; border: 2px solid var(--line); border-radius: 14px; background: #fff; cursor: pointer; display: grid; place-items: center; padding: 12px;
+    box-shadow: 3px 3px 0 var(--line); transition: transform .1s; }
+  .choice:hover:not(:disabled) { transform: translate(-2px, -2px) rotate(-2deg); }
+  .choice img { width: 100%; height: 100%; object-fit: contain; }
+  .choice.right { background: #d9f7e5; border-color: var(--good); box-shadow: 3px 3px 0 var(--good); }
+  .choice.wrong { background: #ffe1e2; border-color: var(--bad); box-shadow: 3px 3px 0 var(--bad); animation: shake .35s; }
+  .choice:disabled { cursor: default; }
+  @keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+  .result { margin-top: 18px; padding: 14px 16px; border-radius: 12px; border: 2px dashed var(--line); line-height: 1.5; display: none; }
+  .result.show { display: block; animation: pop .4s; }
+  .result a { color: var(--ink); font-weight: 700; }
+  .share { text-align: center; margin-top: 22px; display: none; }
+  .share.show { display: block; }
+  .share pre { font: 700 22px "Space Grotesk"; margin: 8px 0 12px; }
+  .burst { position: fixed; pointer-events: none; font-size: 22px; animation: fly 1s ease-out forwards; }
+  @keyframes fly { to { transform: translate(var(--dx), var(--dy)) rotate(var(--r)); opacity: 0; } }
+  @media (max-width: 520px) { .choices { grid-template-columns: repeat(2, 1fr); } .hero { height: 220px; } .hero img.p { height: 200px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand">Know <span>Ball</span></div>
+    <div class="score"><div class="pill" id="total">0 pts</div><div class="pill" id="streak">🔥 0</div></div>
+  </div>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="stage" id="stage"></div>
+  <div class="share" id="share"><div>Today's run</div><pre id="grid"></pre><button class="act" id="copy">Copy result</button></div>
+</div>
+<script src="kb.js"></script>
+<script>
+  const TEAMS = {
+    nba: "atl bos bkn cha chi cle dal den det gs hou ind lac lal mem mia mil min no ny okc orl phi phx por sac sa tor utah wsh".split(" "),
+    nfl: "ari atl bal buf car chi cin cle dal den det gb hou ind jax kc lv lac lar mia min ne no nyg nyj phi pit sf sea tb ten wsh".split(" "),
+    mlb: "ari atl bal bos chc chw cin cle col det hou kc laa lad mia mil min nym nyy phi pit sd sf sea stl tb tex tor wsh".split(" "),
+  };
+  const CLUE_COST = 20;
+  const store = {
+    get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+  };
+  const day = kbToday();
+  let pages = [], cur = 0;
+  let state = store.get(`kb-guess-${day}`, {});
+
+  // Seeded shuffle so the four options don't move around on reload.
+  function seeded(seed) { let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0; return () => ((h = (h * 1103515245 + 12345) >>> 0) / 2 ** 32); }
+  function options(d) {
+    const abbr = (d.team.logo.match(/\/([a-z]+)\.png/) || [])[1];
+    const rnd = seeded(day + d.sport);
+    const pool = TEAMS[d.sport].filter((t) => t !== abbr).sort(() => rnd() - 0.5).slice(0, 3);
+    return [abbr, ...pool].sort(() => rnd() - 0.5).map((a) => ({ a, right: a === abbr, logo: `https://a.espncdn.com/i/teamlogos/${d.sport}/500/${a}.png` }));
+  }
+  function clues(d) {
+    const f = d.facts || {}, s = kbSeason(d).map((x) => `${x.value} ${x.label}`).join(" · ");
+    return [
+      ["Plays", `${d.league} ${d.player.position}`],
+      // The draft line names the drafting team, which can give the answer away.
+      ["From", f.From], ["College", f.College], ["Draft", (f.Draft || "").replace(/\s*\([A-Z]+\)/, "")],
+      ["Size", [f.Height, f.Weight, f.Age && `${f.Age} yrs`].filter(Boolean).join(" · ")],
+      ["This year", s],
+    ].filter(([, v]) => v);
+  }
+  const st = (d) => (state[d.sport] ??= { shown: 1, picked: null });
+
+  function render() {
+    const d = pages[cur], s = st(d), cl = clues(d), done = s.picked !== null;
+    const right = done && options(d).find((o) => o.a === s.picked)?.right;
+    const pts = Math.max(100 - (s.shown - 1) * CLUE_COST, 20);
+    document.getElementById("tabs").innerHTML = pages.map((p, i) => {
+      const ps = state[p.sport];
+      const mark = ps?.picked == null ? "" : options(p).find((o) => o.a === ps.picked)?.right ? "✓" : "✗";
+      return `<button class="tab" role="tab" aria-selected="${i === cur}" data-i="${i}">${p.league}<span class="mark">${mark}</span></button>`;
+    }).join("");
+    const portrait = (d.player.headshot || "").includes("mlbstatic");
+    document.getElementById("stage").innerHTML = `
+      <div class="hero${done ? " revealed" : ""}">
+        <div class="q">${done ? (right ? "Nailed it" : "Now you know") : "Who's this?"}</div>
+        <div class="pts">${done ? (right ? `+${s.pts}` : "+0") : `${pts} pts`}</div>
+        ${d.player.headshot ? `<img class="p${portrait ? " portrait" : ""}" src="${kbEsc(d.player.headshot)}" alt="">` : ""}
+      </div>
+      <div class="body">
+        <div class="name${done ? "" : " hidden"}">${kbEsc(done ? d.player.name : d.player.name.replace(/\S/g, "■"))}</div>
+        <ul class="clues">${cl.slice(0, done ? cl.length : s.shown).map(([k, v]) => `<li><b>${k}</b><span>${kbEsc(v)}</span></li>`).join("")}</ul>
+        ${done ? "" : `<div class="row"><button class="act" id="more" ${s.shown >= cl.length ? "disabled" : ""}>Another clue (−${CLUE_COST})</button></div>`}
+        <div class="ask">Which team does he play for?</div>
+        <div class="choices">${options(d).map((o) => `<button class="choice${done && o.right ? " right" : ""}${done && o.a === s.picked && !o.right ? " wrong" : ""}" data-a="${o.a}" ${done ? "disabled" : ""} aria-label="${o.a.toUpperCase()}"><img src="${o.logo}" alt=""></button>`).join("")}</div>
+        <div class="result${done ? " show" : ""}">${done ? `<b>${kbEsc(d.player.name)}</b>, ${kbEsc(d.team.name)}. ${kbEsc(kbBlurb(d, 300))} <a href="${kbEsc(d.background?.url || d.player.espn_url)}" target="_blank" rel="noopener">Read more</a>` : ""}</div>
+      </div>`;
+    scoreboard();
+  }
+
+  function scoreboard() {
+    const total = Object.values(state).reduce((a, s) => a + (s.pts || 0), 0);
+    document.getElementById("total").textContent = `${total} pts`;
+    document.getElementById("streak").textContent = `🔥 ${store.get("kb-streak", 0)}`;
+    const finished = pages.every((p) => state[p.sport]?.picked != null);
+    document.getElementById("share").classList.toggle("show", finished);
+    if (finished) document.getElementById("grid").textContent = pages.map((p) => {
+      const s = state[p.sport];
+      return `${p.league} ${s.pts ? "🟩".repeat(Math.round(s.pts / 20)) + "⬜".repeat(5 - Math.round(s.pts / 20)) : "🟥⬜⬜⬜⬜"}`;
+    }).join("\n");
+  }
+
+  function burst(x, y) {
+    for (let i = 0; i < 14; i++) {
+      const e = document.createElement("div");
+      e.className = "burst"; e.textContent = ["🏀", "🏈", "⚾", "⭐", "🔥"][i % 5];
+      e.style.left = `${x}px`; e.style.top = `${y}px`;
+      e.style.setProperty("--dx", `${(Math.random() - 0.5) * 260}px`);
+      e.style.setProperty("--dy", `${-80 - Math.random() * 160}px`);
+      e.style.setProperty("--r", `${(Math.random() - 0.5) * 540}deg`);
+      document.body.appendChild(e); setTimeout(() => e.remove(), 1000);
+    }
+  }
+
+  document.addEventListener("click", (e) => {
+    const tab = e.target.closest(".tab");
+    if (tab) { cur = +tab.dataset.i; render(); return; }
+    if (e.target.closest("#more")) { st(pages[cur]).shown++; store.set(`kb-guess-${day}`, state); render(); return; }
+    const ch = e.target.closest(".choice");
+    if (ch && !ch.disabled) {
+      const d = pages[cur], s = st(d), right = options(d).find((o) => o.a === ch.dataset.a).right;
+      s.picked = ch.dataset.a; s.pts = right ? Math.max(100 - (s.shown - 1) * CLUE_COST, 20) : 0;
+      store.set("kb-streak", right ? store.get("kb-streak", 0) + 1 : 0);
+      store.set(`kb-guess-${day}`, state);
+      if (right) { const r = ch.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2); }
+      render();
+      const next = pages.findIndex((p) => state[p.sport]?.picked == null);
+      if (next >= 0) setTimeout(() => { cur = next; render(); }, 2600);
+    }
+    if (e.target.closest("#copy")) {
+      navigator.clipboard?.writeText(`Know Ball ${day}\n${document.getElementById("grid").textContent}\nknowball.wiki`);
+      e.target.textContent = "Copied";
+    }
+  });
+
+  kbLoad().then((p) => { pages = p; render(); });
+</script>
+</body>
+</html>

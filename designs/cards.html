@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Know Ball · Cards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #0d0f12; --ink: #f2f2ee; --muted: #8b9098; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: radial-gradient(1200px 600px at 50% -10%, #23272e, var(--bg)); color: var(--ink);
+    font-family: Inter, system-ui, sans-serif; }
+  header { text-align: center; padding: 44px 16px 8px; }
+  h1 { font-family: "Archivo Black", sans-serif; font-size: clamp(40px, 8vw, 76px); margin: 0; letter-spacing: -0.02em; line-height: .95; }
+  h1 span { background: linear-gradient(90deg, #ff8a3d, #ffd23f 40%, #4fd1c5 70%, #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .sub { color: var(--muted); margin: 10px 0 0; font-size: 15px; }
+  .hint { color: var(--muted); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; margin-top: 18px; }
+  .deck { display: flex; flex-wrap: wrap; justify-content: center; gap: 34px; padding: 30px 16px 60px; perspective: 1400px; }
+
+  .card { width: 300px; height: 440px; position: relative; cursor: pointer; transform-style: preserve-3d;
+    transition: transform .6s cubic-bezier(.2,.8,.2,1); opacity: 0; animation: deal .7s cubic-bezier(.2,.8,.2,1) forwards; }
+  .card:nth-child(2) { animation-delay: .12s; } .card:nth-child(3) { animation-delay: .24s; }
+  @keyframes deal { from { opacity: 0; transform: translateY(60px) rotate(-6deg); } to { opacity: 1; transform: none; } }
+  .tilt { position: absolute; inset: 0; transform-style: preserve-3d; transition: transform .15s ease-out;
+    transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+  .card.flipped .tilt { transform: rotateY(180deg) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .6s cubic-bezier(.2,.8,.2,1); }
+  .face { position: absolute; inset: 0; border-radius: 18px; overflow: hidden; backface-visibility: hidden;
+    box-shadow: 0 30px 60px -20px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.08) inset; }
+  .front { background: linear-gradient(160deg, var(--team) 0%, color-mix(in srgb, var(--team) 35%, #0d0f12) 75%); }
+  .front::before { content: ""; position: absolute; inset: 10px; border-radius: 12px; border: 1px solid rgba(255,255,255,.35); pointer-events: none; z-index: 3; }
+  .foil { position: absolute; inset: 0; z-index: 4; pointer-events: none; mix-blend-mode: color-dodge; opacity: 0; transition: opacity .3s;
+    background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,.55), transparent 45%),
+      linear-gradient(115deg, transparent 20%, rgba(255,0,170,.35) 35%, rgba(0,255,230,.35) 50%, rgba(255,230,0,.35) 65%, transparent 80%);
+    background-size: 100% 100%, 250% 250%; background-position: center, var(--mx, 50%) var(--my, 50%); }
+  .card:hover .foil { opacity: .7; }
+  .logo-bg { position: absolute; right: -40px; top: -30px; width: 230px; opacity: .14; filter: grayscale(1) brightness(3); }
+  .league { position: absolute; top: 22px; left: 24px; z-index: 2; font: 700 12px Inter; letter-spacing: .2em; background: rgba(0,0,0,.35);
+    padding: 5px 9px; border-radius: 6px; }
+  .num { position: absolute; top: 18px; right: 24px; z-index: 2; font: 28px "Archivo Black"; opacity: .85; }
+  .shot { position: absolute; left: 50%; bottom: 112px; transform: translateX(-50%); width: 112%; max-width: none; z-index: 1;
+    filter: drop-shadow(0 12px 18px rgba(0,0,0,.45)); }
+  .shot.portrait { width: 70%; bottom: 120px; border-radius: 10px; aspect-ratio: 3/4; object-fit: cover; object-position: center 25%; }
+  .plate { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 18px 24px 22px; background: linear-gradient(transparent, rgba(0,0,0,.85) 35%); }
+  .plate .name { font: 26px/1 "Archivo Black"; text-transform: uppercase; letter-spacing: -0.01em; }
+  .plate .meta { font-size: 13px; color: rgba(255,255,255,.75); margin-top: 6px; }
+
+  .back { transform: rotateY(180deg); background: #16191e; padding: 22px; display: flex; flex-direction: column; gap: 12px; border-top: 6px solid var(--team); }
+  .back h2 { font: 20px/1.05 "Archivo Black"; margin: 0; text-transform: uppercase; }
+  .back .blurb { font-size: 13px; line-height: 1.5; color: #c9ccd1; margin: 0; }
+  .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; background: #0d0f12; border-radius: 10px; padding: 10px 6px; text-align: center; }
+  .stats b { display: block; font: 18px "Archivo Black"; }
+  .stats span { font-size: 10px; color: var(--muted); letter-spacing: .08em; }
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; font-size: 12px; margin: 0; }
+  .facts dt { color: var(--muted); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+  .facts dd { margin: 0; font-weight: 600; }
+  .back a { margin-top: auto; color: var(--ink); font-size: 12px; font-weight: 600; text-decoration: none; display: flex; align-items: center; gap: 8px;
+    background: #22262d; padding: 9px 12px; border-radius: 9px; }
+  .back a:hover { background: #2b3038; }
+  .back a::before { content: "▶"; color: #ff4d4d; }
+  .reroll { display: block; margin: 0 auto 50px; background: none; color: var(--muted); border: 1px solid #2c3037; border-radius: 99px; padding: 10px 18px;
+    font: 600 13px Inter; cursor: pointer; }
+  .reroll:hover { color: var(--ink); border-color: #4a505a; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Know <span>Ball</span></h1>
+  <p class="sub" id="date"></p>
+  <div class="hint">Tap a card to flip it</div>
+</header>
+<div class="deck" id="deck"></div>
+<button class="reroll" id="shuffle">Shuffle the deck</button>
+<script src="kb.js"></script>
+<script>
+  document.getElementById("date").textContent =
+    new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" }) + " · three players you should know";
+
+  function card(d) {
+    const p = d.player, t = d.team, f = d.facts || {};
+    const portrait = (p.headshot || "").includes("mlbstatic");
+    const shot = p.headshot
+      ? `<img class="shot${portrait ? " portrait" : ""}" src="${kbEsc(p.headshot)}" alt="">`
+      : `<img class="shot portrait" src="${kbEsc(t.logo)}" alt="" style="object-fit:contain">`;
+    const stats = kbSeason(d).map((s) => `<div><b>${kbEsc(s.value)}</b><span>${kbEsc(s.label)}</span></div>`).join("");
+    const facts = ["Age", "Height", "College", "Draft"].filter((k) => f[k])
+      .map((k) => `<div><dt>${k}</dt><dd>${kbEsc(f[k])}</dd></div>`).join("");
+    const vid = d.highlights?.videos?.[0];
+    const link = vid ? `<a href="https://www.youtube.com/watch?v=${kbEsc(vid.id)}" target="_blank" rel="noopener">Watch highlights</a>` : "";
+    return `<div class="card" tabindex="0" style="--team:${kbAccent(d)}">
+      <div class="tilt">
+        <div class="face front">
+          <img class="logo-bg" src="${kbEsc(t.logo)}" alt="">
+          <div class="league">${kbEsc(d.league)}</div>
+          <div class="num">${kbEsc(p.jersey || "")}</div>
+          ${shot}
+          <div class="plate"><div class="name">${kbEsc(p.name)}</div><div class="meta">${kbEsc(t.name)} · ${kbEsc(p.position)}</div></div>
+          <div class="foil"></div>
+        </div>
+        <div class="face back">
+          <h2>${kbEsc(p.name)}</h2>
+          <p class="blurb">${kbEsc(kbBlurb(d, 230))}</p>
+          ${stats ? `<div class="stats">${stats}</div>` : ""}
+          <dl class="facts">${facts}</dl>
+          ${link}
+        </div>
+      </div>
+    </div>`;
+  }
+
+  function wire(el) {
+    const tilt = el.querySelector(".tilt");
+    el.addEventListener("pointermove", (e) => {
+      const r = el.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      tilt.style.setProperty("--ry", `${(x - 0.5) * 18}deg`);
+      tilt.style.setProperty("--rx", `${(0.5 - y) * 18}deg`);
+      el.style.setProperty("--mx", `${x * 100}%`);
+      el.style.setProperty("--my", `${y * 100}%`);
+    });
+    el.addEventListener("pointerleave", () => { tilt.style.setProperty("--rx", "0deg"); tilt.style.setProperty("--ry", "0deg"); });
+    const flip = (e) => { if (e.target.closest("a")) return; el.classList.toggle("flipped"); };
+    el.addEventListener("click", flip);
+    el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(e); } });
+  }
+
+  let pages = [];
+  function render() {
+    const deck = document.getElementById("deck");
+    deck.innerHTML = pages.map(card).join("");
+    deck.querySelectorAll(".card").forEach(wire);
+  }
+  document.getElementById("shuffle").onclick = () => { pages.sort(() => Math.random() - 0.5); render(); };
+  kbLoad().then((p) => { pages = p; render(); });
+</script>
+</body>
+</html>
