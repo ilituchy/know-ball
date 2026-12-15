@@ -1,55 +1,47 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "sport": "nba",
   "league": "NBA",
   "player": {
-    "id": "4591725",
-    "name": "Ryan Rollins",
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4591725.png",
-    "jersey": "#13",
-    "position": "Guard",
-    "espn_url": "https://www.espn.com/nba/player/_/id/4591725/ryan-rollins"
+    "id": "5157587",
+    "name": "Rocco Zikarsky",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5157587.png",
+    "jersey": "#44",
+    "position": "Center",
+    "espn_url": "https://www.espn.com/nba/player/_/id/5157587/rocco-zikarsky"
   },
   "team": {
-    "name": "Milwaukee Bucks",
-    "abbreviation": "MIL",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-    "color": "00471b"
+    "name": "Minnesota Timberwolves",
+    "abbreviation": "MIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+    "color": "266092"
   },
   "facts": {
-    "Age": 24,
-    "Height": "6' 3\"",
-    "Weight": "180 lbs",
-    "From": "Macomb, MI",
-    "College": "Toledo",
-    "Draft": "2022: Rd 2, Pk 44 (ATL)",
-    "Experience": "5th Season"
+    "Age": 20,
+    "Height": "7' 3\"",
+    "Weight": "254 lbs",
+    "From": null,
+    "College": null,
+    "Draft": "2025: Rd 2, Pk 45 (CHI)",
+    "Experience": "2nd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Ryan Anthony Rollins (born July 3, 2002) is an American professional basketball player for the Milwaukee Bucks of the National Basketball Association (NBA). He played college basketball for the Toledo Rockets."
+        "text": "Rocco Zikarsky (born 11 July 2006) is an Australian professional basketball player for the Minnesota Timberwolves of the National Basketball Association (NBA), on a two-way contract with the Iowa Wolves of the NBA G League. He previously played for the Brisbane Bullets of the National Basketball League (NBL). He was drafted by the Chicago Bulls in the second round of the 2025 NBA draft."
       },
       {
-        "heading": "Early life",
-        "text": "Rollins was born and raised in Detroit, Michigan. He played basketball for Dakota High School in Macomb Township, Michigan. As a junior, he averaged 17.1 points, seven rebounds, 3.2 assists and 2.5 steals per game, missing the second half of the season with a hamstring injury. In his senior season, Rollins averaged 25.5 points, nine rebounds and five assists per game, earning second-team All-State honors from the Associated Press. A three-star recruit, he committed to playing college basketball for Toledo after the program prioritized him early in the recruiting process."
-      },
-      {
-        "heading": "College career",
-        "text": "Rollins immediately made an impact as a freshman at Toledo. He averaged 13.7 points, 5.2 rebounds and 2.5 assists per game, and was named Mid-American Conference (MAC) Freshman of the Year after helping his team win the MAC regular season title. Rollins assumed a leading role in his sophomore season with the transfer of Marreon Jackson. On November 24, 2021, he scored a career-high 35 points in a 79–70 victory over Coastal Carolina to win the Nassau Championship, where he was named tournament most valuable player. Rollins helped Toledo repeat as MAC regular season champions. As a sophomore, he averaged 18.9 points, six rebounds and 3.6 assists per game, earning first-team All-MAC honors."
+        "heading": "Early life and career",
+        "text": "Zikarsky was born in Hurstville (Sydney), New South Wales to German Olympic medal-winning swimmer Björn Zikarsky and Australian champion ironwoman Kylie Zikarsky. He grew up on the Sunshine Coast, Queensland, excelled in Queensland representative teams and was a standout player at the NBA Global Academy in Canberra. He attended Brisbane Grammar School throughout his early teenage years. He has 3 siblings, Ruben, Jade and Lennox. He is the nephew of Bengt Zikarsky. In 2023, Zikarsky played for the BA Centre of Excellence in the NBL1 East, averaging 9.9 points, six rebounds, and 2.3 blocks in seven games."
       },
       {
         "heading": "Lately",
-        "text": "On July 8, 2025, Rollins signed a three-year, $12 million contract to return to the Bucks. Entering the 2025–26 season, he was named the starting point guard after the team waived Damian Lillard. On October 30, Rollins put up a career-high 32 points in a 120–110 win over the Golden State Warriors. The 2025-2026 season proved to be a break out year for Rollins, with him becoming the team's starting point guard. He played 74 games and averaged 17.4 points, 4.6 rebounds, 5.6 assists and 1.5 steals a game."
-      },
-      {
-        "heading": "Personal life",
-        "text": "Rollins' family consists of mother Toni, father Chris, and brother Christopher. Christopher played college basketball for Davenport. On January 12, 2024, Rollins was charged with seven counts of petty larceny after being caught shoplifting household items from a local Target store on seven occasions."
+        "text": "Zikarsky returned to the Bullets for the 2024–25 NBL season, entering his second season as one of the top prospects for the 2025 NBA draft. In the Bullets' season opener, Zikarsky played six minutes, scored four points and grabbed three rebounds. He struggled to break into the starting lineup ahead of fellow centre Tyrell Harrison. On 29 November 2024, he made his first NBL start with Harrison out with illness, recording thirteen points, eight rebounds and three blocks in a 117–89 loss to the Perth Wildcats. Zikarsky declared his eligibility for the 2025 NBA draft on 30 April 2025 and later attended the NBA draft combine. He was selected with the 45th overall pick by the Chicago Bulls."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Ryan_Rollins",
-    "title": "Ryan Rollins"
+    "url": "https://en.wikipedia.org/wiki/Rocco_Zikarsky",
+    "title": "Rocco Zikarsky"
   },
   "stats": {
     "labels": [
@@ -65,121 +57,69 @@
       {
         "name": "2026-27",
         "values": [
-          "23",
-          "25.2",
-          "11.2",
-          "4.3",
-          "4.2",
-          "38.6",
-          "34.7"
+          "1",
+          "2.0",
+          "0.0",
+          "1.0",
+          "0.0",
+          "0.0",
+          "0.0"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "178",
-          "22.0",
-          "11.0",
-          "3.2",
-          "3.6",
-          "46.0",
-          "39.8"
+          "6",
+          "6.3",
+          "2.3",
+          "2.5",
+          "0.3",
+          "62.5",
+          "0.0"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-12-12T22:00:00.000+00:00",
-      "opponent": "MEM",
-      "at_vs": "@",
-      "result": "L",
-      "score": "136-103",
-      "stats": {
-        "MIN": "20",
-        "PTS": "5",
-        "REB": "2",
-        "AST": "2"
-      }
-    },
-    {
-      "date": "2026-12-11T01:00:00.000+00:00",
-      "opponent": "TOR",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "130-119",
-      "stats": {
-        "MIN": "17",
-        "PTS": "4",
-        "REB": "1",
-        "AST": "2"
-      }
-    },
-    {
-      "date": "2026-12-06T22:00:00.000+00:00",
+      "date": "2026-11-09T00:00:00.000+00:00",
       "opponent": "UTAH",
-      "at_vs": "@",
-      "result": "L",
-      "score": "136-109",
-      "stats": {
-        "MIN": "29",
-        "PTS": "12",
-        "REB": "5",
-        "AST": "5"
-      }
-    },
-    {
-      "date": "2026-12-03T01:00:00.000+00:00",
-      "opponent": "NY",
       "at_vs": "vs",
       "result": "W",
-      "score": "114-103",
+      "score": "115-100",
       "stats": {
-        "MIN": "33",
-        "PTS": "13",
-        "REB": "0",
-        "AST": "6"
-      }
-    },
-    {
-      "date": "2026-12-01T01:00:00.000+00:00",
-      "opponent": "SA",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "132-125",
-      "stats": {
-        "MIN": "34",
-        "PTS": "21",
-        "REB": "7",
-        "AST": "8"
+        "MIN": "2",
+        "PTS": "0",
+        "REB": "1",
+        "AST": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Ryan+Rollins+NBA+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Rocco+Zikarsky+NBA+highlights",
     "videos": [
       {
-        "id": "Q3B9xSzudrU",
-        "title": "Highlights: Ryan Rollins Scores 21 Points vs. Spurs | 11.30.26"
+        "id": "ER43GkfzmZk",
+        "title": "7'3\" Rookie Rocco Zikarsky Scored 24 PTS in 25 MIN for Wolves"
       },
       {
-        "id": "fEoS1ieGY10",
-        "title": "RYAN ROLLINS IS LETHAL 😤 | Best Highlights 2025-26"
+        "id": "kcPducW7EYY",
+        "title": "Rocco Zikarsky NBL 2024-25 Season Highlights!"
       },
       {
-        "id": "gmtRKrO7fJQ",
-        "title": "Ryan Rollins' CAREER-HIGH 32 Points vs Warriors | October 30, 2025"
+        "id": "eZ_MR8YxA8o",
+        "title": "Rocco Zikarsky Player Full High Lowlights vs PELICANS 12 04 2026 NBA REGULAR SEASON Game"
       }
     ]
   },
   "news": [
     {
-      "headline": "Ryan Rollins gets the hoop and the harm",
-      "url": "https://www.espn.com/video/clip/_/id/50403762/ryan-rollins-gets-hoop-harm"
+      "headline": "Rocco Zikarsky gets the and-1 to fall",
+      "url": "https://www.espn.com/video/clip/_/id/49388326/rocco-zikarsky-gets-1-fall"
     },
     {
-      "headline": "Tyrese Haliburton gets heated and T'ed up after foul by Ryan Rollins",
-      "url": "https://www.espn.com/video/clip/_/id/50198840/tyrese-haliburton-gets-heated-ted-foul-ryan-rollins"
+      "headline": "Rocco Zikarsky denies Denver Nuggets with block",
+      "url": "https://www.espn.com/video/clip/_/id/49338830/rocco-zikarsky-denies-denver-nuggets-block"
     }
   ]
 }
