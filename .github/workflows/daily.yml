@@ -30,12 +30,15 @@ jobs:
           python-version: "3.12"
       - run: python -m unittest discover -s tests -t .
       - run: python -m knowball.generate --sport ${{ matrix.sport }} ${{ inputs.force && '--force' || '' }}
+      - name: Refresh this season's roster stats
+        run: python -m knowball.seasons --sport ${{ matrix.sport }} --current
+        continue-on-error: true
       - name: Commit today's player
         run: |
           git config user.name "know-ball-bot"
           git config user.email "know-ball-bot@users.noreply.github.com"
           git add data
           git diff --cached --quiet && exit 0
-          git commit -m "${{ matrix.sport }}: player for $(date -u +%F)"
+          git commit -m "${{ matrix.sport }}: player and season stats for $(date -u +%F)"
           git pull --rebase
           git push

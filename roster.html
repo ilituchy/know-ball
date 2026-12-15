@@ -233,7 +233,36 @@ async function teamsFor(sport) {
 
 // Every player with stats in a season, keyed by ESPN id. The league-wide list is the only
 // ESPN source that still knows who played where in past seasons.
+// A slimmed copy of ESPN's season stats lives next to this page (data/seasons/), built by
+// knowball/seasons.py: a few hundred KB instead of ESPN's 14 MB pages. ESPN is the fallback.
 async function seasonStats(sport, season) {
+  try {
+    const bust = season === state.current ? `?d=${new Date().toISOString().slice(0, 10)}` : "";
+    const r = await fetch(`data/seasons/${sport}/${season}.json${bust}`);
+    if (r.ok) return fromSlim(sport, await r.json());
+  } catch {}
+  return espnSeasonStats(sport, season);
+}
+
+function fromSlim(sport, d) {
+  const byId = new Map();
+  for (const a of d.athletes) {
+    const stats = {};
+    for (const [cat, vals] of Object.entries(a.s || {})) {
+      const ls = d.labels[cat] || [];
+      stats[cat] = {};
+      vals.forEach((v, i) => {
+        if (!(ls[i] in stats[cat])) stats[cat][ls[i]] = v;
+        stats[cat][`${ls[i]}:last`] = v;
+      });
+    }
+    const headshot = a.h === 1 ? `https://a.espncdn.com/i/headshots/${sport}/players/full/${a.i}.png` : a.h || undefined;
+    byId.set(a.i, { athlete: { id: a.i, displayName: a.n, position: { abbreviation: a.p }, headshot: headshot && { href: headshot }, teams: a.t.map((id) => ({ id })) }, stats });
+  }
+  return byId;
+}
+
+async function espnSeasonStats(sport, season) {
   const base = `https://site.web.api.espn.com/apis/common/v3/sports/${ESPN[sport]}/statistics/byathlete?season=${season}&seasontype=2&limit=1000&isqualified=false`;
   const first = await getJSON(base);
   const pages = [first];
@@ -285,7 +314,7 @@ async function pastRoster(sport, teamId, season) {
   const players = [];
   for (const [id, { athlete: a }] of all) {
     const teams = (a.teams || []).map((t) => String(t.id));
-    if (!teams.includes(String(teamId)) && String(a.teamId) !== String(teamId)) continue;
+    if (!teams.includes(String(teamId))) continue;
     const pos = a.position?.abbreviation || "";
     const group = TREE[sport].pos[pos] || (sport === "mlb" ? "Designated hitters" : null);
     if (!group) continue;
