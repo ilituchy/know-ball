@@ -67,3 +67,7 @@ The card shows a tile per league. Tapping one opens that player's full page, and
 ## Website
 
 `index.html` at the repo root is served by GitHub Pages at https://knowball.wiki. It loads the same card as Home Assistant (`ha/know-ball-card.js`) with a small stand-in for HA's `<ha-card>`, so the site and the dashboard always show the same three players.
+
+## Rosters
+
+`roster.html` shows any NBA, NFL or MLB team as a zoomable tree (team → unit → position group → player cards) back to 1995. The current season comes from ESPN's live roster, with active, injured and practice-squad status. Past seasons come from ESPN's league-wide season stats, which list every team a player suited up for. `data/teams.json` is a saved copy of ESPN's team lists, because that endpoint blocks browsers.

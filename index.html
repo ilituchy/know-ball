@@ -17,6 +17,9 @@
   .live::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #ff3b3b; animation: blink 1.4s infinite; }
   @keyframes blink { 50% { opacity: .2; } }
   .logo { font: 700 22px Oswald; letter-spacing: .04em; text-transform: uppercase; margin-right: auto; }
+  .nav { color: var(--muted); font: 600 13px Inter; text-decoration: none; padding: 7px 12px; border-radius: 99px; border: 1px solid #23262c; }
+  .nav:hover { color: #fff; border-color: #3a3f47; }
+  .cta { flex-wrap: wrap; }
   .switch { display: flex; background: #15171b; border-radius: 99px; padding: 4px; }
   .switch button { all: unset; cursor: pointer; padding: 7px 16px; border-radius: 99px; font: 600 13px Inter; color: var(--muted); transition: background .25s, color .25s; }
   .switch button[aria-selected="true"] { background: var(--team); color: #fff; }
@@ -73,6 +76,7 @@
 <div class="bar">
   <div class="live">Today</div>
   <div class="logo">Know Ball</div>
+  <a class="nav" href="roster.html">Rosters</a>
   <div class="switch" id="switch" role="tablist"></div>
 </div>
 <div class="stage" id="stage"></div>
@@ -116,6 +120,7 @@
         <div class="facts">${["Age", "Height", "From", "College", "Draft"].filter((k) => f[k]).map((k) => `<span><b>${k}</b>${kbEsc(f[k])}</span>`).join("")}</div>
         <div class="cta">
           ${vid ? `<a href="https://www.youtube.com/watch?v=${kbEsc(vid.id)}" target="_blank" rel="noopener">▶ Highlights</a>` : ""}
+          <a class="ghost" href="roster.html?league=${kbEsc(d.sport)}&team=${kbEsc((d.team.abbreviation || "").toLowerCase())}&player=${kbEsc(p.id)}">See the ${kbEsc(d.team.name.split(" ").pop())} roster</a>
           <a class="ghost" href="${kbEsc(d.background?.url || p.espn_url)}" target="_blank" rel="noopener">Full story</a>
         </div>
       </div>

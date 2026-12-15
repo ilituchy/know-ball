@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Know Ball · Rosters</title>
+<meta name="description" content="Every NBA, NFL and MLB roster as a zoomable tree of player cards, back to 1995.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🏀</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #08090b; --panel: #111317; --line: #23262c; --ink: #fff; --muted: #8a8f98; --team: #e4572e;
+    --out: #ff5c5c; --warn: #f5b942; --ps: #6aa8ff; --ok: #3ddc84; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; overflow: hidden; }
+  a { color: inherit; }
+
+  .bar { position: relative; z-index: 5; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid #1c1f24;
+    background: rgba(8,9,11,.92); backdrop-filter: blur(8px); flex-wrap: wrap; }
+  .logo { font: 700 20px Oswald; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; margin-right: 4px; }
+  .logo small { color: var(--muted); font: 600 11px Inter; letter-spacing: .16em; margin-left: 8px; }
+  .switch { display: flex; background: #15171b; border-radius: 99px; padding: 4px; }
+  .switch button { all: unset; cursor: pointer; padding: 6px 14px; border-radius: 99px; font: 600 13px Inter; color: var(--muted); }
+  .switch button[aria-selected="true"] { background: var(--team); color: #fff; }
+  .switch button:focus-visible { outline: 2px solid #fff; }
+  select, input { font: 600 13px Inter; color: #fff; background: #15171b; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+  select:focus-visible, input:focus-visible { outline: 2px solid var(--team); }
+  input { width: 170px; }
+  input::placeholder { color: #6d727a; }
+  .spacer { flex: 1; }
+  .legend { display: flex; gap: 12px; font-size: 12px; color: var(--muted); }
+  .legend span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; background: var(--c); vertical-align: 1px; }
+
+  .viewport { position: absolute; inset: 0; top: var(--bar-h, 62px); overflow: hidden; cursor: grab; touch-action: none;
+    background: radial-gradient(1000px 700px at 50% 0%, color-mix(in srgb, var(--team) 22%, transparent), transparent 70%),
+      radial-gradient(circle at 1px 1px, #1a1d22 1px, transparent 0) 0 0 / 28px 28px; }
+  .viewport.dragging { cursor: grabbing; }
+  .world { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+  .world.animate { transition: transform .55s cubic-bezier(.2,.8,.2,1); }
+  svg.edges { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+  svg.edges path { fill: none; stroke: #2e3239; stroke-width: 2; }
+  svg.edges path.hot { stroke: var(--team); stroke-width: 2.5; }
+
+  .node { position: absolute; transform: translateX(-50%); text-align: center; cursor: zoom-in; user-select: none; }
+  .node.root { width: 260px; }
+  .node.root img { width: 96px; height: 96px; filter: drop-shadow(0 10px 30px color-mix(in srgb, var(--team) 60%, transparent)); }
+  .node.root .t { font: 700 34px/1 Oswald; text-transform: uppercase; margin-top: 6px; }
+  .node.root .s { color: var(--muted); font-size: 13px; margin-top: 6px; letter-spacing: .08em; }
+  .node.unit .pill { display: inline-block; padding: 10px 22px; border-radius: 14px; background: var(--team); font: 700 calc(20px * var(--lbl, 1)) Oswald;
+    letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 10px 30px -10px var(--team); }
+  .node.group .pill { display: inline-block; padding: 7px 14px; border-radius: 10px; background: #15171b; border: 1px solid var(--line);
+    font: 700 calc(14px * var(--lbl, 1)) Inter; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+  .node .count { color: var(--muted); font-weight: 500; margin-left: 6px; }
+  .node.unit .pill .count { color: rgba(255,255,255,.75); }
+  .node:hover .pill { filter: brightness(1.15); }
+  .node .short { display: none; }
+  .world.far .node.group .long { display: none; }
+  .world.far .node.group .short { display: inline; }
+
+  .card { position: absolute; width: 184px; height: 112px; perspective: 900px; cursor: pointer; }
+  .card .in { position: absolute; inset: 0; transform-style: preserve-3d; transition: transform .55s cubic-bezier(.2,.8,.2,1); }
+  .card.flipped .in { transform: rotateY(180deg); }
+  .face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); overflow: hidden; }
+  .front { display: flex; align-items: center; gap: 10px; padding: 10px; }
+  .front::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--team); }
+  .avatar { width: 58px; height: 58px; flex: none; border-radius: 50%; background: #1c1f25 center 20% / cover no-repeat; position: relative;
+    display: grid; place-items: center; font: 700 18px Oswald; color: #9aa0a8; }
+  .avatar.mlb { background-size: 120%; background-position: center 18%; }
+  .front .txt { min-width: 0; }
+  .front .nm { font: 700 15px/1.1 Oswald; text-transform: uppercase; letter-spacing: .01em; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .front .ps { font-size: 11px; color: var(--muted); margin-top: 3px; }
+  .front .ln { font-size: 11px; color: #cfd2d7; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+  .badge { position: absolute; top: 7px; right: 7px; font: 700 9px Inter; letter-spacing: .08em; text-transform: uppercase; padding: 3px 6px; border-radius: 5px;
+    background: color-mix(in srgb, var(--c) 20%, transparent); color: var(--c); }
+  .card.out .avatar { filter: grayscale(1) brightness(.7); }
+  .card.out .front { opacity: .78; }
+  .card.pick .face { border-color: #ffd23f; box-shadow: 0 0 0 2px #ffd23f, 0 0 30px -4px #ffd23f; }
+  .card.pick .badge.kb { --c: #ffd23f; }
+  .card.match .face { border-color: #fff; box-shadow: 0 0 0 2px #fff; }
+  .card.dim { opacity: .25; }
+  .back { transform: rotateY(180deg); padding: 9px 10px; display: flex; flex-direction: column; }
+  .back .hd { font: 700 12px Oswald; text-transform: uppercase; display: flex; justify-content: space-between; gap: 6px; }
+  .back .hd span { color: var(--muted); font: 500 10px Inter; }
+  .back .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; margin: 6px 0; text-align: center; }
+  .back .grid b { display: block; font: 700 15px Oswald; font-variant-numeric: tabular-nums; }
+  .back .grid span { font-size: 9px; color: var(--muted); letter-spacing: .06em; }
+  .back .links { display: flex; gap: 4px; margin-top: auto; }
+  .back .links a { flex: 1; text-align: center; text-decoration: none; font: 600 10px Inter; padding: 5px 0; border-radius: 6px; background: #1d2026; }
+  .back .links a:hover { background: var(--team); }
+  .back .links a.yt::before { content: "▶ "; color: #ff4d4d; }
+  .back .links a.yt:hover::before { color: #fff; }
+  .back .none { font-size: 11px; color: var(--muted); margin: auto 0; }
+
+  /* Zoomed out: cards collapse to portraits so the shape of the roster reads. */
+  .world.far .front .txt, .world.far .badge:not(.kb) { visibility: hidden; }
+  .world.far .front { padding: 0; justify-content: center; }
+  .world.far .avatar { width: 96px; height: 96px; font-size: 30px; }
+  .world.far .card.out .face { background: #2a1416; }
+
+  .hud { position: absolute; right: 16px; bottom: 16px; z-index: 4; display: flex; flex-direction: column; gap: 6px; }
+  .hud button { all: unset; cursor: pointer; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; background: #15171bcc;
+    border: 1px solid var(--line); font: 600 18px Inter; backdrop-filter: blur(6px); }
+  .hud button:hover { background: var(--team); }
+  .hud button:focus-visible { outline: 2px solid #fff; }
+  .hint { position: absolute; left: 16px; bottom: 16px; z-index: 4; font-size: 12px; color: var(--muted); background: #0d0f12cc; padding: 8px 12px;
+    border-radius: 10px; border: 1px solid var(--line); }
+  .msg { position: absolute; inset: 0; top: var(--bar-h, 62px); display: grid; place-items: center; color: var(--muted); font-size: 15px; pointer-events: none; text-align: center; padding: 20px; }
+  .msg .spin { width: 28px; height: 28px; border: 3px solid #2a2d33; border-top-color: var(--team); border-radius: 50%; animation: spin .8s linear infinite; margin: 0 auto 12px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (max-width: 760px) {
+    .legend, .hint { display: none; }
+    input { width: 120px; }
+    .logo small { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="bar" id="bar">
+  <a class="logo" href="./">Know Ball<small>Rosters</small></a>
+  <div class="switch" id="league" role="tablist"></div>
+  <select id="team" aria-label="Team"></select>
+  <select id="season" aria-label="Season"></select>
+  <input id="find" type="search" placeholder="Find a player" aria-label="Find a player" autocomplete="off">
+  <div class="spacer"></div>
+  <div class="legend" id="legend"></div>
+</div>
+<div class="viewport" id="vp"><div class="world" id="world"></div></div>
+<div class="msg" id="msg"></div>
+<div class="hud">
+  <button id="zin" aria-label="Zoom in">+</button>
+  <button id="zout" aria-label="Zoom out">−</button>
+  <button id="fit" aria-label="Fit whole roster">⤢</button>
+</div>
+<div class="hint">Scroll or pinch to zoom · drag to move · tap a group to dive in · tap a card to flip</div>
+<script src="kb.js"></script>
+<script>
+const ESPN = {
+  nba: "basketball/nba", nfl: "football/nfl", mlb: "baseball/mlb",
+};
+const FIRST_SEASON = 1995;
+const CARD_W = 184, CARD_H = 112, GAP_X = 14, GAP_Y = 12;
+
+// Where each position sits in the tree: [unit, group]. Order here is the order on screen.
+const TREE = {
+  nfl: {
+    units: ["Offense", "Defense", "Special teams", "Reserves"],
+    groups: {
+      Offense: ["Quarterbacks", "Running backs", "Wide receivers", "Tight ends", "Offensive line"],
+      Defense: ["Defensive line", "Linebackers", "Secondary"],
+      "Special teams": ["Kickers", "Punters", "Long snappers"],
+      Reserves: ["Injured reserve", "Practice squad", "Suspended"],
+    },
+    pos: {
+      QB: "Quarterbacks", RB: "Running backs", FB: "Running backs", HB: "Running backs", WR: "Wide receivers", TE: "Tight ends",
+      OL: "Offensive line", OT: "Offensive line", T: "Offensive line", G: "Offensive line", OG: "Offensive line", C: "Offensive line",
+      DL: "Defensive line", DE: "Defensive line", DT: "Defensive line", NT: "Defensive line",
+      LB: "Linebackers", OLB: "Linebackers", ILB: "Linebackers", MLB: "Linebackers",
+      CB: "Secondary", S: "Secondary", FS: "Secondary", SS: "Secondary", DB: "Secondary",
+      PK: "Kickers", K: "Kickers", P: "Punters", LS: "Long snappers",
+    },
+  },
+  mlb: {
+    units: ["Pitchers", "Position players"],
+    groups: { Pitchers: ["Starters", "Bullpen"], "Position players": ["Catchers", "Infield", "Outfield", "Designated hitters"] },
+    pos: { SP: "Starters", RP: "Bullpen", P: "Bullpen", C: "Catchers", "1B": "Infield", "2B": "Infield", "3B": "Infield", SS: "Infield", IF: "Infield",
+      LF: "Outfield", CF: "Outfield", RF: "Outfield", OF: "Outfield", DH: "Designated hitters", PH: "Designated hitters", PR: "Designated hitters" },
+  },
+  nba: {
+    units: ["Guards", "Forwards", "Centers"],
+    groups: { Guards: ["Guards"], Forwards: ["Forwards"], Centers: ["Centers"] },
+    pos: { PG: "Guards", SG: "Guards", G: "Guards", SF: "Forwards", PF: "Forwards", F: "Forwards", C: "Centers" },
+  },
+};
+// Short names for when the tree is zoomed out and full labels would collide.
+const SHORT = { Quarterbacks: "QB", "Running backs": "RB", "Wide receivers": "WR", "Tight ends": "TE", "Offensive line": "OL",
+  "Defensive line": "DL", Linebackers: "LB", Secondary: "DB", Kickers: "K", Punters: "P", "Long snappers": "LS",
+  "Injured reserve": "IR", "Practice squad": "PS", Suspended: "SUSP", Starters: "SP", Bullpen: "RP", Catchers: "C",
+  Infield: "IF", Outfield: "OF", "Designated hitters": "DH" };
+
+// Four numbers that say the most about each kind of player: [category, label].
+const KEY = {
+  nba: () => [["offensive", "PTS"], ["general", "REB:last"], ["offensive", "AST"], ["general", "GP"]],
+  mlb: (g) => g === "Starters" ? [["pitching", "ERA"], ["pitching", "W"], ["pitching", "K"], ["pitching", "IP"]]
+    : g === "Bullpen" ? [["pitching", "ERA"], ["pitching", "SV"], ["pitching", "K"], ["pitching", "IP"]]
+    : [["batting", "AVG"], ["batting", "HR"], ["batting", "RBI"], ["batting", "OPS"]],
+  nfl: (g) => ({
+    Quarterbacks: [["passing", "YDS"], ["passing", "TD"], ["passing", "INT"], ["passing", "RTG"]],
+    "Running backs": [["rushing", "CAR"], ["rushing", "YDS"], ["rushing", "TD"], ["receiving", "REC"]],
+    "Wide receivers": [["receiving", "REC"], ["receiving", "YDS"], ["receiving", "TD"], ["receiving", "TGTS"]],
+    "Tight ends": [["receiving", "REC"], ["receiving", "YDS"], ["receiving", "TD"], ["receiving", "TGTS"]],
+    "Defensive line": [["defensive", "TOT"], ["defensive", "SACK"], ["defensive", "TFL"], ["general", "FF"]],
+    Linebackers: [["defensive", "TOT"], ["defensive", "SACK"], ["defensive", "TFL"], ["defensiveinterceptions", "INT"]],
+    Secondary: [["defensive", "TOT"], ["defensiveinterceptions", "INT"], ["defensive", "PD"], ["defensive", "TFL"]],
+    Kickers: [["kicking", "FGM"], ["kicking", "FGA"], ["kicking", "FG%"], ["kicking", "LNG"]],
+    Punters: [["punting", "PUNTS"], ["punting", "AVG"], ["punting", "IN20"], ["punting", "LNG"]],
+  }[g] || [["general", "GP"]]),
+};
+const REF = {
+  nba: "https://www.basketball-reference.com/search/search.fcgi?search=",
+  nfl: "https://www.pro-football-reference.com/search/search.fcgi?search=",
+  mlb: "https://www.baseball-reference.com/search/search.fcgi?search=",
+};
+
+const $ = (id) => document.getElementById(id);
+const esc = kbEsc;
+const state = { sport: "nfl", team: null, season: null, current: null, teams: {}, picks: [] };
+const cache = new Map();
+
+async function getJSON(url) {
+  if (cache.has(url)) return cache.get(url);
+  const p = fetch(url).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); });
+  cache.set(url, p);
+  p.catch(() => cache.delete(url));
+  return p;
+}
+
+async function teamsFor(sport) {
+  if (state.teams[sport]) return state.teams[sport];
+  // ESPN's team list blocks browsers, so a copy lives in the repo.
+  const all = await getJSON("data/teams.json");
+  return (state.teams[sport] = all[sport]);
+}
+
+// Every player with stats in a season, keyed by ESPN id. The league-wide list is the only
+// ESPN source that still knows who played where in past seasons.
+async function seasonStats(sport, season) {
+  const base = `https://site.web.api.espn.com/apis/common/v3/sports/${ESPN[sport]}/statistics/byathlete?season=${season}&seasontype=2&limit=1000&isqualified=false`;
+  const first = await getJSON(base);
+  const pages = [first];
+  for (let p = 2; p <= (first.pagination?.pages || 1); p++) pages.push(getJSON(`${base}&page=${p}`));
+  const all = await Promise.all(pages);
+  const labels = Object.fromEntries((first.categories || []).map((c) => [c.name, c.labels]));
+  const byId = new Map();
+  for (const page of all) for (const a of page.athletes || []) {
+    const stats = {};
+    for (const c of a.categories || []) {
+      const ls = labels[c.name] || [];
+      stats[c.name] = {};
+      // Some labels repeat (NBA REB is listed as a total, then per game); keep both.
+      (c.totals || []).forEach((v, i) => {
+        if (!(ls[i] in stats[c.name])) stats[c.name][ls[i]] = v;
+        stats[c.name][`${ls[i]}:last`] = v;
+      });
+    }
+    byId.set(String(a.athlete.id), { athlete: a.athlete, stats });
+  }
+  return byId;
+}
+
+async function liveRoster(sport, teamId) {
+  const d = await getJSON(`https://site.api.espn.com/apis/site/v2/sports/${ESPN[sport]}/teams/${teamId}/roster`);
+  const raw = d.athletes || [];
+  const flat = raw[0]?.items ? raw.flatMap((g) => g.items.map((x) => ({ ...x, _grp: g.position }))) : raw;
+  return {
+    season: d.season?.year,
+    players: flat.map((x) => {
+      const pos = x.position?.abbreviation || "";
+      const inj = x.injuries?.[0]?.status || "";
+      let group = TREE[sport].pos[pos] || null;
+      if (x._grp === "injuredReserveOrOut") group = "Injured reserve";
+      if (x._grp === "practiceSquad") group = "Practice squad";
+      if (x._grp === "suspended") group = "Suspended";
+      if (!group && sport === "mlb") group = x._grp === "Pitchers" ? "Bullpen" : "Infield";
+      return {
+        id: String(x.id), name: x.displayName || x.fullName, pos, jersey: x.jersey, group,
+        headshot: x.headshot?.href, status: x._grp === "practiceSquad" ? "Practice squad" : inj || (x.status?.name !== "Active" ? x.status?.name : ""),
+        age: x.age, college: x.college?.name, exp: x.experience?.years,
+      };
+    }).filter((p) => p.group),
+  };
+}
+
+async function pastRoster(sport, teamId, season) {
+  const all = await seasonStats(sport, season);
+  const players = [];
+  for (const [id, { athlete: a }] of all) {
+    const teams = (a.teams || []).map((t) => String(t.id));
+    if (!teams.includes(String(teamId)) && String(a.teamId) !== String(teamId)) continue;
+    const pos = a.position?.abbreviation || "";
+    const group = TREE[sport].pos[pos] || (sport === "mlb" ? "Designated hitters" : null);
+    if (!group) continue;
+    const traded = teams.length > 1;
+    // ESPN only knows today's age, which would be wrong for a past season.
+    players.push({ id, name: a.displayName, pos, group, headshot: a.headshot?.href, status: traded ? "Traded" : "" });
+  }
+  return { season, players };
+}
+
+const seasonName = (sport, y) => (sport === "nba" ? `${y - 1}-${String(y).slice(2)}` : String(y));
+const statusKind = (s) => {
+  const t = (s || "").toLowerCase();
+  if (!t) return null;
+  if (t.includes("practice")) return ["ps", "PS"];
+  if (t.includes("traded")) return ["ps", "Traded"];
+  if (/out|il|injured|reserve|suspend/.test(t)) return ["out", t.includes("il") ? s.replace(/-Day-IL/i, "-day IL") : "Out"];
+  return ["warn", s.length > 12 ? "Day-to-day" : s];
+};
+
+function statLine(sport, group, stats, n = 2) {
+  if (!stats) return [];
+  return KEY[sport](group).map(([cat, l]) => ({ l: l.replace(":last", ""), v: stats[cat]?.[l] })).filter((x) => x.v != null && x.v !== "-").slice(0, n);
+}
+
+/* ---------- Tree layout ---------- */
+let tree = null;
+function build(players, statsById) {
+  const T = TREE[state.sport];
+  const team = state.teams[state.sport].find((t) => t.id === state.team);
+  const units = T.units.map((u) => ({
+    kind: "unit", label: u,
+    children: T.groups[u].map((g) => ({
+      kind: "group", label: g,
+      players: players.filter((p) => p.group === g).map((p) => ({ ...p, stats: statsById?.get(p.id)?.stats }))
+        .sort((a, b) => (statsById ? (num(b, a) ) : 0) || a.name.localeCompare(b.name)),
+    })).filter((g) => g.players.length),
+  })).filter((u) => u.children.length);
+  // A unit with one group of the same name (NBA) skips the extra level.
+  for (const u of units) if (u.children.length === 1 && u.children[0].label === u.label) { u.players = u.children[0].players; u.children = []; }
+  return { kind: "root", team, units };
+
+  function num(b, a) {
+    const k = KEY[state.sport](a.group)[0];
+    const f = (p) => parseFloat(p.stats?.[k[0]]?.[k[1]]) || 0;
+    const gp = (p) => parseFloat(p.stats?.general?.GP ?? p.stats?.batting?.GP ?? p.stats?.pitching?.GP) || 0;
+    return (gp(b) - gp(a)) || (f(b) - f(a));
+  }
+}
+
+function layout(t) {
+  const cols = (n) => (n > 16 ? 3 : n > 7 ? 2 : 1);
+  const blockW = (n) => cols(n) * CARD_W + (cols(n) - 1) * GAP_X;
+  const Y = { root: 0, unit: 220, group: 330, cards: 420 };
+  let x = 0;
+  for (const u of t.units) {
+    u.x0 = x;
+    if (u.players) {
+      u.w = blockW(u.players.length);
+      placeCards(u, x, Y.group);
+    } else {
+      let gx = x;
+      for (const g of u.children) {
+        g.w = Math.max(blockW(g.players.length), 150);
+        g.cx = gx + g.w / 2; g.y = Y.group;
+        placeCards(g, gx + (g.w - blockW(g.players.length)) / 2, Y.cards);
+        gx += g.w + 36;
+      }
+      u.w = gx - 36 - x;
+    }
+    u.cx = x + u.w / 2; u.y = Y.unit;
+    x += u.w + 110;
+  }
+  t.w = Math.max(x - 110, 300);
+  t.cx = t.w / 2; t.y = Y.root;
+  t.h = Math.max(...t.units.flatMap((u) => (u.players ? [u] : u.children).map((g) => g.bottom)), 600);
+
+  function placeCards(node, left, top) {
+    const c = cols(node.players.length);
+    node.players.forEach((p, i) => {
+      p.x = left + (i % c) * (CARD_W + GAP_X);
+      p.y = top + Math.floor(i / c) * (CARD_H + GAP_Y);
+    });
+    node.top = top;
+    node.bottom = top + Math.ceil(node.players.length / c) * (CARD_H + GAP_Y);
+    node.left = left; node.right = left + blockW(node.players.length);
+  }
+}
+
+function cardHTML(p) {
+  const sport = state.sport;
+  const st = statusKind(p.status);
+  const pick = state.picks.includes(p.id);
+  const line = statLine(sport, p.group, p.stats).map((s) => `${esc(s.v)} ${esc(s.l)}`).join(" · ");
+  const initials = p.name.split(" ").map((w) => w[0]).slice(0, 2).join("");
+  const grid = statLine(sport, p.group, p.stats, 4);
+  const gp = p.stats?.general?.GP ?? p.stats?.batting?.GP ?? p.stats?.pitching?.GP;
+  const q = encodeURIComponent(p.name);
+  return `<div class="card${st?.[0] === "out" ? " out" : ""}${pick ? " pick" : ""}" data-id="${esc(p.id)}" style="left:${p.x}px;top:${p.y}px" tabindex="0">
+    <div class="in">
+      <div class="face front">
+        <div class="avatar${sport === "mlb" ? " mlb" : ""}" ${p.headshot ? `style="background-image:url('${esc(p.headshot)}')"` : ""}>${p.headshot ? "" : esc(initials)}</div>
+        <div class="txt">
+          <div class="nm">${esc(p.name)}</div>
+          <div class="ps">${p.jersey ? `#${esc(p.jersey)} · ` : ""}${esc(p.pos)}${p.age ? ` · ${esc(p.age)}` : ""}</div>
+          ${line ? `<div class="ln">${line}</div>` : ""}
+        </div>
+        ${pick ? `<div class="badge kb">Today's pick</div>` : st ? `<div class="badge" style="--c:var(--${st[0]})">${esc(st[1])}</div>` : ""}
+      </div>
+      <div class="face back">
+        <div class="hd">${esc(p.name)}<span>${esc(seasonName(sport, state.season))}${gp ? ` · ${esc(gp)} GP` : ""}</span></div>
+        ${grid.length ? `<div class="grid">${grid.map((s) => `<div><b>${esc(s.v)}</b><span>${esc(s.l)}</span></div>`).join("")}</div>`
+          : `<div class="none">${p.status ? esc(p.status) + ". " : ""}No stats this season.</div>`}
+        <div class="links">
+          <a class="yt" href="https://www.youtube.com/results?search_query=${q}+${sport}+highlights" target="_blank" rel="noopener">Clips</a>
+          <a href="https://www.espn.com/${sport}/player/_/id/${esc(p.id)}" target="_blank" rel="noopener">ESPN</a>
+          <a href="${REF[sport]}${q}" target="_blank" rel="noopener">Ref</a>
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function draw() {
+  const t = tree, team = t.team;
+  const edges = [];
+  const curve = (x1, y1, x2, y2, hot) => {
+    const m = (y1 + y2) / 2;
+    edges.push(`<path${hot ? ' class="hot"' : ""} d="M${x1},${y1} C${x1},${m} ${x2},${m} ${x2},${y2}"/>`);
+  };
+  let html = `<div class="node root" data-fit="root" style="left:${t.cx}px;top:${t.y}px">
+    ${team.logo ? `<img src="${esc(team.logo)}" alt="">` : ""}<div class="t">${esc(team.name)}</div>
+    <div class="s">${esc(seasonName(state.sport, state.season))} roster · ${t.units.reduce((n, u) => n + count(u), 0)} players</div></div>`;
+  t.units.forEach((u, ui) => {
+    curve(t.cx, 168, u.cx, u.y, true);
+    html += `<div class="node unit" data-fit="u${ui}" style="left:${u.cx}px;top:${u.y}px"><span class="pill">${esc(u.label)}<span class="count">${count(u)}</span></span></div>`;
+    if (u.players) {
+      for (const p of u.players) curve(u.cx, u.y + 48, p.x + CARD_W / 2, p.y, false);
+      html += u.players.map(cardHTML).join("");
+    }
+    (u.children || []).forEach((g, gi) => {
+      curve(u.cx, u.y + 48, g.cx, g.y, false);
+      html += `<div class="node group" data-fit="u${ui}g${gi}" style="left:${g.cx}px;top:${g.y}px"><span class="pill"><span class="long">${esc(g.label)}</span><span class="short">${esc(SHORT[g.label] || g.label)}</span><span class="count">${g.players.length}</span></span></div>`;
+      const c = g.right - g.left > CARD_W * 1.5;
+      if (!c) curve(g.cx, g.y + 34, g.cx, g.top, false);
+      else for (let i = 0; i < Math.min(g.players.length, g.right - g.left > CARD_W * 2.5 ? 3 : 2); i++) {
+        const p = g.players[i];
+        curve(g.cx, g.y + 34, p.x + CARD_W / 2, p.y, false);
+      }
+      html += g.players.map(cardHTML).join("");
+    });
+  });
+  $("world").innerHTML = `<svg class="edges" width="${t.w}" height="${t.h}">${edges.join("")}</svg>${html}`;
+  $("world").style.width = `${t.w}px`;
+  $("world").style.height = `${t.h}px`;
+
+  const all = t.units.flatMap((u) => u.players || u.children.flatMap((g) => g.players));
+  const n = (f) => all.filter(f).length;
+  const kinds = all.map((p) => statusKind(p.status)?.[0]);
+  const live = state.season === state.current;
+  $("legend").innerHTML = live
+    ? `<span style="--c:var(--ok)">${kinds.filter((k) => !k).length} active</span><span style="--c:var(--warn)">${kinds.filter((k) => k === "warn").length} questionable</span><span style="--c:var(--out)">${kinds.filter((k) => k === "out").length} out</span>${state.sport === "nfl" ? `<span style="--c:var(--ps)">${n((p) => p.group === "Practice squad")} practice squad</span>` : ""}`
+    : `<span style="--c:var(--ok)">${all.length} played</span><span style="--c:var(--ps)">${kinds.filter((k) => k === "ps").length} traded mid-season</span>`;
+
+  function count(u) { return u.players ? u.players.length : u.children.reduce((a, g) => a + g.players.length, 0); }
+}
+
+/* ---------- Pan and zoom ---------- */
+const view = { x: 0, y: 0, k: 1 };
+function apply(animate) {
+  const w = $("world");
+  w.classList.toggle("animate", !!animate);
+  w.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.k})`;
+  w.classList.toggle("far", view.k < 0.45);
+  w.style.setProperty("--lbl", Math.min(Math.max(0.6 / view.k, 1), 3.2).toFixed(2));
+}
+function zoomAt(px, py, factor, animate) {
+  const k = Math.min(Math.max(view.k * factor, 0.08), 2.5);
+  view.x = px - ((px - view.x) * k) / view.k;
+  view.y = py - ((py - view.y) * k) / view.k;
+  view.k = k;
+  apply(animate);
+}
+function fitBox(x0, y0, x1, y1, animate = true, maxK = 1.4) {
+  const vp = $("vp").getBoundingClientRect();
+  const pad = 40;
+  const k = Math.min((vp.width - pad * 2) / (x1 - x0), (vp.height - pad * 2) / (y1 - y0), maxK);
+  view.k = k;
+  view.x = (vp.width - (x1 - x0) * k) / 2 - x0 * k;
+  view.y = pad - y0 * k;
+  apply(animate);
+}
+function fitNode(key) {
+  const t = tree;
+  if (key === "root") return fitBox(-60, -20, t.w + 60, t.h + 20);
+  const m = key.match(/^u(\d+)(?:g(\d+))?$/);
+  const u = t.units[+m[1]];
+  if (m[2] == null) {
+    const gs = u.players ? [u] : u.children;
+    return fitBox(Math.min(...gs.map((g) => g.left)) - 20, u.y - 30, Math.max(...gs.map((g) => g.right)) + 20, Math.max(...gs.map((g) => g.bottom)));
+  }
+  const g = u.children[+m[2]];
+  fitBox(g.left - 20, g.y - 20, g.right + 20, Math.min(g.bottom, g.top + (CARD_H + GAP_Y) * 6));
+}
+function focusCard(id, flip) {
+  const el = document.querySelector(`.card[data-id="${CSS.escape(id)}"]`);
+  if (!el) return false;
+  const x = parseFloat(el.style.left), y = parseFloat(el.style.top);
+  fitBox(x - 140, y - 120, x + CARD_W + 140, y + CARD_H + 120, true, 1.6);
+  if (flip) setTimeout(() => el.classList.add("flipped"), 450);
+  return true;
+}
+
+(() => {
+  const vp = $("vp");
+  const pts = new Map();
+  let start = null, moved = false, pinch = null;
+  vp.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    const r = vp.getBoundingClientRect();
+    if (e.ctrlKey || Math.abs(e.deltaY) > Math.abs(e.deltaX) * 2 && !e.shiftKey && e.deltaMode !== 0 || Math.abs(e.deltaY) >= 40 && e.deltaX === 0) {
+      zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0022)));
+    } else {
+      view.x -= e.deltaX; view.y -= e.deltaY; apply();
+    }
+  }, { passive: false });
+  vp.addEventListener("pointerdown", (e) => {
+    vp.setPointerCapture(e.pointerId);
+    pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    moved = false;
+    if (pts.size === 1) start = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y };
+    if (pts.size === 2) {
+      const [a, b] = [...pts.values()];
+      pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), k: view.k };
+    }
+  });
+  vp.addEventListener("pointermove", (e) => {
+    if (!pts.has(e.pointerId)) return;
+    pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pts.size === 2 && pinch) {
+      const [a, b] = [...pts.values()];
+      const r = vp.getBoundingClientRect();
+      const d = Math.hypot(a.x - b.x, a.y - b.y);
+      zoomAt((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top, (pinch.k * d) / pinch.d / view.k);
+      moved = true;
+      return;
+    }
+    if (!start) return;
+    const dx = e.clientX - start.x, dy = e.clientY - start.y;
+    if (Math.abs(dx) + Math.abs(dy) > 5) { moved = true; vp.classList.add("dragging"); }
+    if (moved) { view.x = start.vx + dx; view.y = start.vy + dy; apply(); }
+  });
+  const end = (e) => {
+    pts.delete(e.pointerId);
+    if (pts.size < 2) pinch = null;
+    if (pts.size === 0) { start = null; vp.classList.remove("dragging"); }
+  };
+  vp.addEventListener("pointerup", end);
+  vp.addEventListener("pointercancel", end);
+  vp.addEventListener("click", (e) => {
+    if (moved) { moved = false; return; }
+    if (e.target.closest("a")) return;
+    const node = e.target.closest("[data-fit]");
+    if (node) return fitNode(node.dataset.fit);
+    const card = e.target.closest(".card");
+    if (card) {
+      if ($("world").classList.contains("far")) return focusCard(card.dataset.id, false);
+      card.classList.toggle("flipped");
+    }
+  });
+  vp.addEventListener("keydown", (e) => {
+    const card = e.target.closest?.(".card");
+    if (card && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); card.classList.toggle("flipped"); }
+  });
+  const mid = () => { const r = vp.getBoundingClientRect(); return [r.width / 2, r.height / 2]; };
+  $("zin").onclick = () => zoomAt(...mid(), 1.4, true);
+  $("zout").onclick = () => zoomAt(...mid(), 1 / 1.4, true);
+  $("fit").onclick = () => fitNode("root");
+})();
+
+/* ---------- Controls ---------- */
+function syncURL(extra = {}) {
+  const team = state.teams[state.sport]?.find((t) => t.id === state.team);
+  const q = new URLSearchParams({ league: state.sport, team: team?.abbr?.toLowerCase() || "", season: state.season, ...extra });
+  history.replaceState(null, "", `?${q}`);
+}
+
+function message(html) { $("msg").innerHTML = html; $("msg").style.display = html ? "grid" : "none"; }
+
+let loadId = 0;
+async function load({ focus } = {}) {
+  const id = ++loadId;
+  const team = state.teams[state.sport].find((t) => t.id === state.team);
+  document.documentElement.style.setProperty("--team", kbAccent({ team }));
+  $("world").innerHTML = "";
+  message(`<div><div class="spin"></div>Loading the ${esc(team.name)}…</div>`);
+  try {
+    const live = state.season === state.current;
+    const [roster, stats] = await Promise.all([
+      live ? liveRoster(state.sport, state.team) : pastRoster(state.sport, state.team, state.season),
+      seasonStats(state.sport, state.season).catch(() => null),
+    ]);
+    if (id !== loadId) return;
+    if (!roster.players.length) {
+      message(`No ${esc(seasonName(state.sport, state.season))} roster for the ${esc(team.name)}. They may not have existed yet.`);
+      return;
+    }
+    message("");
+    tree = build(roster.players, stats);
+    layout(tree);
+    draw();
+    // On a phone the whole tree is too small to read, so open on the first unit.
+    fitNode(innerWidth < 700 && tree.units.length > 1 ? "u0" : "root");
+    apply(false);
+    if (focus) setTimeout(() => focusCard(focus, true), 300);
+  } catch (err) {
+    if (id !== loadId) return;
+    console.warn(err);
+    message("Couldn't load this roster from ESPN. Try again in a minute.");
+  }
+  syncURL();
+}
+
+async function setSport(sport, opts = {}) {
+  state.sport = sport;
+  $("league").innerHTML = ["nba", "nfl", "mlb"].map((s) =>
+    `<button role="tab" aria-selected="${s === sport}" data-s="${s}">${s.toUpperCase()}</button>`).join("");
+  message(`<div><div class="spin"></div>Loading teams…</div>`);
+  const teams = await teamsFor(sport);
+  $("team").innerHTML = teams.map((t) => `<option value="${t.id}">${esc(t.name)}</option>`).join("");
+  const want = opts.team && teams.find((t) => t.abbr.toLowerCase() === String(opts.team).toLowerCase() || t.id === String(opts.team));
+  state.team = (want || teams.find((t) => t.id === state.team) || teams[0]).id;
+  $("team").value = state.team;
+  // The live roster says which season ESPN considers current.
+  const live = await getJSON(`https://site.api.espn.com/apis/site/v2/sports/${ESPN[sport]}/teams/${state.team}/roster`);
+  state.current = live.season?.year || new Date().getFullYear();
+  const seasons = [];
+  for (let y = state.current; y >= FIRST_SEASON; y--) seasons.push(y);
+  $("season").innerHTML = seasons.map((y) => `<option value="${y}">${seasonName(sport, y)}${y === state.current ? " · now" : ""}</option>`).join("");
+  state.season = opts.season && seasons.includes(+opts.season) ? +opts.season : state.current;
+  $("season").value = state.season;
+  await load({ focus: opts.player });
+}
+
+$("league").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b && b.dataset.s !== state.sport) setSport(b.dataset.s); });
+$("team").addEventListener("change", () => { state.team = $("team").value; load(); });
+$("season").addEventListener("change", () => { state.season = +$("season").value; load(); });
+$("find").addEventListener("input", () => {
+  const q = $("find").value.trim().toLowerCase();
+  const cards = [...document.querySelectorAll(".card")];
+  cards.forEach((c) => c.classList.remove("match", "dim"));
+  if (q.length < 2 || !tree) return;
+  const all = tree.units.flatMap((u) => u.players || u.children.flatMap((g) => g.players));
+  const hits = all.filter((p) => p.name.toLowerCase().includes(q)).map((p) => p.id);
+  cards.forEach((c) => c.classList.add(hits.includes(c.dataset.id) ? "match" : "dim"));
+  if (hits.length) focusCard(hits[0], false);
+});
+addEventListener("resize", () => document.documentElement.style.setProperty("--bar-h", `${$("bar").offsetHeight}px`));
+document.documentElement.style.setProperty("--bar-h", `${$("bar").offsetHeight}px`);
+
+(async () => {
+  const q = new URLSearchParams(location.search);
+  kbLoad().then((pages) => {
+    state.picks = pages.map((p) => String(p.player.id));
+    document.querySelectorAll(".card").forEach((c) => c.classList.toggle("pick", state.picks.includes(c.dataset.id)));
+  });
+  const sport = ["nba", "nfl", "mlb"].includes(q.get("league")) ? q.get("league") : "nfl";
+  await setSport(sport, { team: q.get("team"), season: q.get("season"), player: q.get("player") });
+  document.documentElement.style.setProperty("--bar-h", `${$("bar").offsetHeight}px`);
+})();
+</script>
+</body>
+</html>
