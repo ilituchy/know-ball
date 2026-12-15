@@ -29,6 +29,7 @@
   .kbp-photo img { width: min(100%, 620px); display: block; filter: drop-shadow(0 30px 40px rgba(0,0,0,.6)); animation: kbp-rise .8s cubic-bezier(.2,.8,.2,1); }
   .kbp-photo img.portrait { width: min(70%, 380px); margin-bottom: 40px; border-radius: 16px; aspect-ratio: 3/4; object-fit: cover; object-position: center 25%; }
   .kbp-photo .logo { width: min(50%, 300px); margin: 0 auto 80px; opacity: .9; }
+  .kbp.quiet .kbp-photo img, .kbp.quiet h1 span { animation: none; }
   @keyframes kbp-rise { from { opacity: 0; transform: translateY(40px) scale(.97); } }
   .kbp-info { position: relative; padding: 70px 32px 40px 8px; max-width: 640px; }
   .kbp-kicker { display: inline-flex; align-items: center; gap: 10px; font: 600 12px Inter; letter-spacing: .16em; text-transform: uppercase; color: #8a8f98; }
@@ -105,7 +106,20 @@
     .kbp-scroll { display: none; }
   }`;
 
-  let root, lastFocus, token = 0, pushed = false;
+  let root, lastFocus, token = 0, pushed = false, fromEl = null, hideTimer;
+  const EASE = "cubic-bezier(.2,.8,.2,1)";
+  const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // A clip-path that matches an element's box on screen, so the profile can grow out of (and back into) a roster card.
+  const clipTo = (el) => {
+    const r = el.getBoundingClientRect();
+    return `inset(${r.top}px ${innerWidth - r.right}px ${innerHeight - r.bottom}px ${r.left}px round 12px)`;
+  };
+  const onScreen = (el) => {
+    if (!el?.isConnected) return false;
+    const r = el.getBoundingClientRect();
+    return r.width > 0 && r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth;
+  };
+  function resetInline() { Object.assign(root.style, { clipPath: "", transition: "", opacity: "", transform: "" }); }
 
   function ensure() {
     if (root) return root;
@@ -125,9 +139,18 @@
   }
 
   function close(fromHistory) {
-    root.classList.remove("open");
     root.querySelectorAll("video").forEach((v) => v.pause());
-    setTimeout(() => { root.style.display = "none"; root.innerHTML = ""; }, 300);
+    let wait = 300;
+    if (onScreen(fromEl) && !reduced()) {
+      root.style.transition = `clip-path .42s ${EASE}`;
+      root.style.clipPath = clipTo(fromEl);
+      wait = 420;
+    } else {
+      resetInline();
+    }
+    root.classList.remove("open");
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(() => { root.style.display = "none"; root.innerHTML = ""; resetInline(); }, wait);
     document.documentElement.style.overflow = "";
     token++;
     // Opened from a shared link there is no earlier entry to go back to, so just drop the hash.
@@ -295,15 +318,38 @@
       <div class="kbp-foot">Bio from Wikipedia. Stats, clips and news from ESPN.</div>`;
   }
 
-  window.kbOpenPlayer = async function ({ sport, id, videos, color }) {
+  // Shown while the profile loads: the photo and name the card already had.
+  function previewHTML({ name, headshot }) {
+    const [first, ...rest] = String(name || "").split(" ");
+    const head = https(headshot);
+    return `<button class="kbp-x" aria-label="Close">×</button>
+      <section class="kbp-hero"><div class="kbp-glow"></div>
+        <div class="kbp-photo">${head ? `<img class="${head.includes("mlbstatic") ? "portrait" : ""}" src="${esc(head)}" alt="">` : ""}</div>
+        <div class="kbp-info"><h1><span class="first">${esc(first)}</span><span>${esc(rest.join(" "))}</span></h1><div class="kbp-spin" style="margin-top:28px"></div></div>
+      </section>`;
+  }
+
+  window.kbOpenPlayer = async function ({ sport, id, videos, color, from, preview }) {
     ensure();
+    clearTimeout(hideTimer);
     lastFocus = document.activeElement;
+    fromEl = from || null;
     root.style.setProperty("--kbp-team", color || "#e4572e");
-    root.innerHTML = `<button class="kbp-x" aria-label="Close">×</button><div class="kbp-loading"><div class="kbp-spin"></div></div>`;
+    root.classList.remove("quiet");
+    root.innerHTML = preview ? previewHTML(preview) : `<button class="kbp-x" aria-label="Close">×</button><div class="kbp-loading"><div class="kbp-spin"></div></div>`;
+    resetInline();
+    if (fromEl && !reduced()) {
+      // Start as the card's own box, then open to full screen.
+      Object.assign(root.style, { transition: "none", opacity: "1", transform: "none", clipPath: clipTo(fromEl) });
+    }
     root.style.display = "block";
     root.scrollTop = 0;
     document.documentElement.style.overflow = "hidden";
-    void root.offsetHeight; // start the fade-in without waiting on a frame
+    void root.offsetHeight; // commit the start state before animating
+    if (fromEl && !reduced()) {
+      root.style.transition = `clip-path .55s ${EASE}`;
+      root.style.clipPath = "inset(0px 0px 0px 0px round 0px)";
+    }
     root.classList.add("open");
     const mine = ++token;
     root.focus();
@@ -319,6 +365,7 @@
       if (!color && window.kbAccent) root.style.setProperty("--kbp-team", kbAccent({ team }));
       const [wiki, vids] = await Promise.all([wikipedia(a.displayName, sport).catch(() => null), clips(ov?.news).catch(() => [])]);
       if (mine !== token || !root.classList.contains("open")) return;
+      root.classList.toggle("quiet", !!preview);
       root.innerHTML = render({ sport, a, ov, stats, wiki, vids, yt: videos, team });
       root.querySelectorAll('.kbp-cta a[href^="#kbp-"]').forEach((l) => l.addEventListener("click", (e) => {
         e.preventDefault();
