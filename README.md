@@ -63,3 +63,7 @@ sports: [nba, nfl, mlb]
 
 The card shows a tile per league. Tapping one opens that player's full page, and
 "All leagues" goes back.
+
+## Website
+
+`index.html` at the repo root is served by GitHub Pages at https://knowball.wiki. It loads the same card as Home Assistant (`ha/know-ball-card.js`) with a small stand-in for HA's `<ha-card>`, so the site and the dashboard always show the same three players.
