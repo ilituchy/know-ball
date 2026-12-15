@@ -1,0 +1,340 @@
+// Full player profile in a scrollable overlay, styled like the main page.
+// kbOpenPlayer({ sport: "nba" | "nfl" | "mlb", id: ESPN athlete id, videos?: [{ id, title }] from a daily page })
+(() => {
+  const PATH = { nba: "basketball/nba", nfl: "football/nfl", mlb: "baseball/mlb" };
+  const WIKI_WORD = { nba: "basketball", nfl: "American football", mlb: "baseball" };
+  const REF = {
+    nba: "https://www.basketball-reference.com/search/search.fcgi?search=",
+    nfl: "https://www.pro-football-reference.com/search/search.fcgi?search=",
+    mlb: "https://www.baseball-reference.com/search/search.fcgi?search=",
+  };
+  const SKIP_SECTIONS = /^(references|external links|see also|notes|further reading|career statistics|statistics|awards and honors|honors|bibliography|filmography|discography)/i;
+  const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const https = (u) => (/^https:\/\//i.test(u || "") ? u : "");
+  const plain = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))));
+
+  const CSS = `
+  .kbp { position: fixed; inset: 0; z-index: 2147483000; isolation: isolate; background: #08090b; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; color: #fff;
+    font-family: Inter, system-ui, sans-serif; opacity: 0; transform: translateY(24px); transition: opacity .3s, transform .4s cubic-bezier(.2,.8,.2,1); }
+  .kbp.open { opacity: 1; transform: none; }
+  .kbp-x { all: unset; position: fixed; top: 14px; right: 16px; z-index: 3; cursor: pointer; width: 44px; height: 44px; border-radius: 50%;
+    display: grid; place-items: center; font: 400 26px Inter; color: #fff; background: #15171bcc; border: 1px solid #2a2d33; backdrop-filter: blur(6px); }
+  .kbp-x:hover { background: var(--kbp-team); }
+  .kbp-x:focus-visible { outline: 2px solid #fff; }
+  .kbp-hero { position: relative; min-height: min(92vh, 820px); display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; overflow: hidden; }
+  .kbp-glow { position: absolute; inset: 0; background: radial-gradient(800px 520px at 28% 72%, color-mix(in srgb, var(--kbp-team) 55%, transparent), transparent 70%); }
+  .kbp-big { position: absolute; left: -2vw; bottom: -4vw; font: 700 clamp(160px, 30vw, 420px)/.8 Oswald; color: rgba(255,255,255,.04); pointer-events: none; white-space: nowrap; }
+  .kbp-photo { position: relative; align-self: end; display: flex; justify-content: center; }
+  .kbp-photo img { width: min(100%, 620px); display: block; filter: drop-shadow(0 30px 40px rgba(0,0,0,.6)); animation: kbp-rise .8s cubic-bezier(.2,.8,.2,1); }
+  .kbp-photo img.portrait { width: min(70%, 380px); margin-bottom: 40px; border-radius: 16px; aspect-ratio: 3/4; object-fit: cover; object-position: center 25%; }
+  .kbp-photo .logo { width: min(50%, 300px); margin: 0 auto 80px; opacity: .9; }
+  @keyframes kbp-rise { from { opacity: 0; transform: translateY(40px) scale(.97); } }
+  .kbp-info { position: relative; padding: 70px 32px 40px 8px; max-width: 640px; }
+  .kbp-kicker { display: inline-flex; align-items: center; gap: 10px; font: 600 12px Inter; letter-spacing: .16em; text-transform: uppercase; color: #8a8f98; }
+  .kbp-kicker img { width: 28px; height: 28px; }
+  .kbp h1 { font: 700 clamp(46px, 7vw, 96px)/.9 Oswald; text-transform: uppercase; margin: 10px 0 8px; overflow: hidden; }
+  .kbp h1 span { display: block; animation: kbp-slide .7s cubic-bezier(.2,.8,.2,1) both; }
+  .kbp h1 .first { color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.85); }
+  .kbp h1 span + span { animation-delay: .08s; }
+  @keyframes kbp-slide { from { transform: translateY(100%); } }
+  .kbp-meta { color: #c9ccd2; font-size: 15px; }
+  .kbp-lede { color: #b7bbc2; font-size: 15px; line-height: 1.6; margin: 18px 0 22px; max-width: 56ch; }
+  .kbp-tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+  .kbp-tabs button { all: unset; cursor: pointer; font: 600 12px Inter; letter-spacing: .06em; padding: 6px 12px; border-radius: 99px; color: #8a8f98; border: 1px solid #23262c; }
+  .kbp-tabs button[aria-pressed="true"] { background: var(--kbp-team); border-color: var(--kbp-team); color: #fff; }
+  .kbp [hidden] { display: none !important; }
+  .kbp-stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: #23262c; border-radius: 12px; overflow: hidden; }
+  .kbp-stat { background: #111317; padding: 14px 10px; }
+  .kbp-stat b { display: block; font: 700 30px Oswald; font-variant-numeric: tabular-nums; }
+  .kbp-stat span { font-size: 11px; color: #8a8f98; letter-spacing: .1em; }
+  .kbp-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .kbp-pills span { background: #15171b; border: 1px solid #23262c; border-radius: 99px; padding: 6px 12px; font-size: 13px; color: #d3d6db; }
+  .kbp-pills span b { color: #8a8f98; font-weight: 500; margin-right: 6px; }
+  .kbp-pills.awards span { border-color: color-mix(in srgb, #ffd23f 40%, #23262c); color: #ffe08a; }
+  .kbp-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .kbp-cta a { color: #fff; text-decoration: none; font: 600 14px Inter; padding: 11px 16px; border-radius: 10px; background: var(--kbp-team); }
+  .kbp-cta a.ghost { background: transparent; border: 1px solid #2d3138; }
+  .kbp-cta a:focus-visible { outline: 2px solid #fff; }
+  .kbp-scroll { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); font-size: 11px; letter-spacing: .16em; color: #8a8f98; text-transform: uppercase;
+    animation: kbp-bob 2s ease-in-out infinite; }
+  @keyframes kbp-bob { 50% { transform: translate(-50%, 6px); } }
+  .kbp-sec { max-width: 1180px; margin: 0 auto; padding: 46px 24px 10px; }
+  .kbp-sec h2 { font: 700 30px Oswald; text-transform: uppercase; letter-spacing: .02em; margin: 0 0 18px; display: flex; align-items: baseline; gap: 12px; }
+  .kbp-sec h2::before { content: ""; width: 6px; height: 22px; background: var(--kbp-team); border-radius: 2px; align-self: center; }
+  .kbp-sec h2 a { margin-left: auto; font: 600 13px Inter; color: #8a8f98; text-decoration: none; letter-spacing: 0; text-transform: none; }
+  .kbp-sec h2 a:hover { color: #fff; }
+  .kbp-vids { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  .kbp-vid { position: relative; border-radius: 14px; overflow: hidden; background: #111317; border: 1px solid #23262c; cursor: pointer; text-align: left; padding: 0; color: #fff; font: inherit; }
+  .kbp-vid .frame { position: relative; aspect-ratio: 16/9; background: #000 center / cover no-repeat; }
+  .kbp-vid .frame::after { content: "▶"; position: absolute; inset: 0; margin: auto; width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center;
+    background: rgba(0,0,0,.55); border: 2px solid #fff; font-size: 18px; padding-left: 4px; transition: transform .2s, background .2s; }
+  .kbp-vid:hover .frame::after { transform: scale(1.1); background: var(--kbp-team); }
+  .kbp-vid.playing .frame::after { display: none; }
+  .kbp-vid video, .kbp-vid iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
+  .kbp-vid .cap { padding: 10px 12px 12px; font-size: 13px; line-height: 1.4; color: #d3d6db; }
+  .kbp-vid .cap small { display: block; color: #8a8f98; margin-top: 4px; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
+  .kbp-empty { color: #8a8f98; font-size: 14px; }
+  .kbp-story { columns: 2 340px; column-gap: 40px; }
+  .kbp-story section { break-inside: avoid; margin-bottom: 22px; }
+  .kbp-story h3 { font: 700 15px Inter; margin: 0 0 6px; color: #fff; }
+  .kbp-story p { margin: 0 0 8px; color: #b7bbc2; font-size: 15px; line-height: 1.65; }
+  .kbp-tablewrap { overflow-x: auto; border: 1px solid #23262c; border-radius: 12px; }
+  .kbp table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+  .kbp th, .kbp td { padding: 9px 10px; text-align: right; white-space: nowrap; }
+  .kbp th:first-child, .kbp td:first-child, .kbp th:nth-child(2), .kbp td:nth-child(2) { text-align: left; }
+  .kbp thead th { color: #8a8f98; font-weight: 600; font-size: 11px; letter-spacing: .06em; background: #111317; position: sticky; top: 0; }
+  .kbp tbody tr { border-top: 1px solid #1c1f24; }
+  .kbp tbody tr:hover { background: #111317; }
+  .kbp tfoot td { border-top: 2px solid #2d3138; font-weight: 700; }
+  .kbp .W { color: #3ddc84; } .kbp .L { color: #ff5c5c; }
+  .kbp-news { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+  .kbp-news a { display: block; text-decoration: none; color: #fff; background: #111317; border: 1px solid #23262c; border-radius: 12px; padding: 14px; font-size: 14px; line-height: 1.4; }
+  .kbp-news a:hover { border-color: var(--kbp-team); }
+  .kbp-news small { display: block; color: #8a8f98; margin-top: 6px; font-size: 12px; }
+  .kbp-foot { max-width: 1180px; margin: 0 auto; padding: 40px 24px 60px; color: #6d727a; font-size: 12px; }
+  .kbp-spin { width: 28px; height: 28px; border: 3px solid #2a2d33; border-top-color: var(--kbp-team); border-radius: 50%; animation: kbp-spin .8s linear infinite; }
+  @keyframes kbp-spin { to { transform: rotate(360deg); } }
+  .kbp-loading { min-height: 80vh; display: grid; place-items: center; }
+  @media (max-width: 860px) {
+    .kbp-hero { grid-template-columns: 1fr; min-height: 0; }
+    .kbp-photo { order: -1; padding-top: 60px; } .kbp-photo img { width: min(90%, 440px); }
+    .kbp-info { padding: 8px 16px 40px; }
+    .kbp-stats { grid-template-columns: repeat(3, 1fr); }
+    .kbp-sec { padding: 34px 16px 6px; }
+    .kbp-scroll { display: none; }
+  }`;
+
+  let root, lastFocus, token = 0, pushed = false;
+
+  function ensure() {
+    if (root) return root;
+    const style = document.createElement("style");
+    style.textContent = CSS;
+    document.head.appendChild(style);
+    root = document.createElement("div");
+    root.className = "kbp";
+    root.setAttribute("role", "dialog");
+    root.setAttribute("aria-modal", "true");
+    root.tabIndex = -1;
+    document.body.appendChild(root);
+    root.addEventListener("click", onClick);
+    addEventListener("keydown", (e) => { if (e.key === "Escape" && root.classList.contains("open")) close(); });
+    addEventListener("popstate", () => { if (root.classList.contains("open") && !location.hash.startsWith("#p=")) close(true); });
+    return root;
+  }
+
+  function close(fromHistory) {
+    root.classList.remove("open");
+    root.querySelectorAll("video").forEach((v) => v.pause());
+    setTimeout(() => { root.style.display = "none"; root.innerHTML = ""; }, 300);
+    document.documentElement.style.overflow = "";
+    token++;
+    // Opened from a shared link there is no earlier entry to go back to, so just drop the hash.
+    if (!fromHistory && location.hash.startsWith("#p=")) {
+      if (pushed) history.back(); else history.replaceState(null, "", location.pathname + location.search);
+    }
+    lastFocus?.focus?.();
+  }
+
+  function onClick(e) {
+    if (e.target.closest(".kbp-x")) return close();
+    const tab = e.target.closest("[data-split]");
+    if (tab) {
+      root.querySelectorAll("[data-split]").forEach((b) => b.setAttribute("aria-pressed", b === tab));
+      root.querySelectorAll(".kbp-stats").forEach((s) => (s.hidden = s.dataset.for !== tab.dataset.split));
+      return;
+    }
+    const cat = e.target.closest("[data-cat]");
+    if (cat) {
+      root.querySelectorAll("[data-cat]").forEach((b) => b.setAttribute("aria-pressed", b === cat));
+      root.querySelectorAll(".kbp-tablewrap").forEach((t) => (t.hidden = t.dataset.for !== cat.dataset.cat));
+      return;
+    }
+    const vid = e.target.closest(".kbp-vid");
+    if (vid && !vid.classList.contains("playing")) {
+      e.preventDefault();
+      root.querySelectorAll("video").forEach((v) => v.pause());
+      vid.classList.add("playing");
+      const frame = vid.querySelector(".frame");
+      if (vid.dataset.mp4) {
+        frame.insertAdjacentHTML("beforeend", `<video controls autoplay playsinline src="${esc(vid.dataset.mp4)}"></video>`);
+      } else if (vid.dataset.yt) {
+        frame.insertAdjacentHTML("beforeend", `<iframe src="https://www.youtube-nocookie.com/embed/${esc(vid.dataset.yt)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Highlight"></iframe>`);
+      }
+    }
+  }
+
+  async function wikipedia(name, sport) {
+    const q = encodeURIComponent(`${name} ${WIKI_WORD[sport]}`);
+    const s = await get(`https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${q}&srlimit=5&format=json&origin=*`);
+    const last = plain(name.split(" ").filter((w) => !/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop() || "");
+    const hit = (s.query?.search || []).find((r) => plain(r.title).includes(last));
+    if (!hit) return null;
+    const d = await get(`https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=wiki&redirects=1&format=json&origin=*&titles=${encodeURIComponent(hit.title)}`);
+    const page = Object.values(d.query?.pages || {})[0];
+    if (!page?.extract) return null;
+    const parts = page.extract.split(/\n(={2,})\s*(.+?)\s*\1\n/);
+    const sections = [{ heading: "", text: parts[0].trim() }];
+    for (let i = 1; i < parts.length; i += 3) sections.push({ heading: parts[i + 1], level: parts[i].length, text: (parts[i + 2] || "").trim() });
+    const kept = [];
+    let skipping = false;
+    for (const s of sections) {
+      if (s.level === 2) skipping = SKIP_SECTIONS.test(s.heading);
+      if (skipping || !s.text || s.text.length < 80) continue;
+      kept.push({ heading: s.heading, text: trim(s.text, 900) });
+      if (kept.length >= 7) break;
+    }
+    return { title: page.title, url: `https://en.wikipedia.org/wiki/${encodeURIComponent(page.title.replace(/ /g, "_"))}`, sections: kept };
+  }
+
+  function trim(text, max) {
+    if (text.length <= max) return text;
+    const cut = text.slice(0, max);
+    const end = cut.lastIndexOf(". ");
+    return end > max * 0.5 ? cut.slice(0, end + 1) : `${cut.slice(0, cut.lastIndexOf(" "))}…`;
+  }
+
+  async function clips(news) {
+    const media = (news || []).filter((n) => n.type === "Media" && n.links?.api?.self?.href).slice(0, 6);
+    const out = await Promise.all(media.map(async (n) => {
+      try {
+        const d = await get(n.links.api.self.href.replace(/^http:/, "https:"));
+        const v = d.videos?.[0] || d;
+        const src = https(v.links?.source?.HD?.href || v.links?.source?.href);
+        return src ? { mp4: src, title: v.headline || n.headline, thumb: https(v.thumbnail || n.images?.[0]?.url), date: v.originalPublishDate } : null;
+      } catch { return null; }
+    }));
+    return out.filter(Boolean);
+  }
+
+  const shortDate = (iso) => (iso ? new Date(iso).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "");
+
+  function render({ sport, a, ov, stats, wiki, vids, yt, team }) {
+    const name = a.displayName;
+    const [first, ...rest] = name.split(" ");
+    const head = https(a.headshot?.href);
+    const portrait = head.includes("mlbstatic");
+    const logo = https(team?.logos?.[0]?.href || a.team?.logos?.[0]?.href);
+    const facts = [
+      ["Age", a.age], ["Height", a.displayHeight], ["Weight", a.displayWeight], ["Born", a.displayBirthPlace],
+      ["College", a.college?.name], ["Draft", a.displayDraft], ["Experience", a.displayExperience],
+      ["Status", a.injuries?.[0]?.status || (a.active === false ? "Retired / inactive" : a.status?.name !== "Active" ? a.status?.name : "")],
+    ].filter(([, v]) => v);
+    const intro = wiki?.sections?.[0]?.heading === "" ? wiki.sections[0].text : "";
+    const lede = intro ? trim(intro.replace(/^[^.]*?\([^)]*\)[^.]*\.\s*/, "") || intro, 330) : "";
+
+    // Headline numbers: this season and career, from ESPN's overview.
+    const st = ov?.statistics;
+    const splits = (st?.splits || []).filter((s) => s.stats?.length);
+    const pick = (labels, vals) => labels.map((l, i) => ({ l, v: vals[i] })).filter((x) => x.v != null && x.v !== "").slice(0, 5);
+    const splitBlocks = splits.map((s, i) => `<div class="kbp-stats" data-for="s${i}" ${i ? "hidden" : ""}>${pick(st.labels, s.stats)
+      .map((x) => `<div class="kbp-stat"><b>${esc(x.v)}</b><span>${esc(x.l)}</span></div>`).join("")}</div>`).join("");
+    const splitTabs = splits.length > 1 ? `<div class="kbp-tabs">${splits.map((s, i) => `<button data-split="s${i}" aria-pressed="${!i}">${esc(s.displayName)}</button>`).join("")}</div>` : "";
+    const awards = (ov?.awards || []).slice(0, 8).map((w) => `<span>${esc(w.displayCount && w.displayCount !== "1x" ? `${w.displayCount} ` : "")}${esc(w.name)}</span>`).join("");
+
+    const q = encodeURIComponent(`${name} ${sport.toUpperCase()} highlights`);
+    const video = [
+      ...(yt || []).map((v) => ({ yt: v.id, title: v.title, thumb: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`, src: "YouTube" })),
+      ...vids.map((v) => ({ ...v, src: `ESPN · ${shortDate(v.date)}` })),
+    ];
+    const videoHTML = video.length
+      ? `<div class="kbp-vids">${video.map((v) => `<button class="kbp-vid" ${v.mp4 ? `data-mp4="${esc(v.mp4)}"` : `data-yt="${esc(v.yt)}"`}>
+          <div class="frame" style="background-image:url('${esc(v.thumb)}')"></div><div class="cap">${esc(v.title)}<small>${esc(v.src)}</small></div></button>`).join("")}</div>`
+      : `<p class="kbp-empty">No clips on ESPN right now. YouTube has the rest.</p>`;
+
+    // Career tables, one per ESPN category (averages, passing, batting…).
+    const cats = (stats?.categories || []).filter((c) => c.statistics?.length);
+    const teamAbbr = (slug) => stats?.teams?.[slug]?.abbreviation || "";
+    const tables = cats.map((c, ci) => `<div class="kbp-tablewrap" data-for="c${ci}" ${ci ? "hidden" : ""}><table>
+      <thead><tr><th>Season</th><th>Team</th>${c.labels.map((l) => `<th>${esc(l)}</th>`).join("")}</tr></thead>
+      <tbody>${c.statistics.slice().reverse().map((r) => `<tr><td>${esc(r.season?.displayName)}</td><td>${esc(teamAbbr(r.teamSlug) || "")}</td>${r.stats.map((v) => `<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody>
+      ${c.totals?.length ? `<tfoot><tr><td>Career</td><td></td>${c.totals.map((v) => `<td>${esc(v)}</td>`).join("")}</tr></tfoot>` : ""}
+    </table></div>`).join("");
+    const catTabs = cats.length > 1 ? `<div class="kbp-tabs">${cats.map((c, i) => `<button data-cat="c${i}" aria-pressed="${!i}">${esc(c.displayName)}</button>`).join("")}</div>` : "";
+
+    // Last five games from the overview's game log.
+    const gl = ov?.gameLog;
+    const glStats = gl?.statistics?.[0];
+    const games = (glStats?.events || []).slice(0, 6).map((ev) => {
+      const e = gl.events?.[ev.eventId] || {};
+      return `<tr><td>${esc(shortDate(e.gameDate))}</td><td>${esc(e.atVs || "")} ${esc(e.opponent?.abbreviation || "")}</td>
+        <td class="${esc(e.gameResult)}">${esc(e.gameResult || "")} ${esc(e.score || "")}</td>${ev.stats.map((v) => `<td>${esc(v)}</td>`).join("")}</tr>`;
+    }).join("");
+
+    const news = (ov?.news || []).filter((n) => n.type !== "Media" && https(n.links?.web?.href)).slice(0, 6);
+
+    return `
+      <button class="kbp-x" aria-label="Close">×</button>
+      <section class="kbp-hero">
+        <div class="kbp-glow"></div>
+        <div class="kbp-big">${esc(a.jersey || "")}</div>
+        <div class="kbp-photo">${head ? `<img class="${portrait ? "portrait" : ""}" src="${esc(head)}" alt="">` : logo ? `<img class="logo" src="${esc(logo)}" alt="">` : ""}</div>
+        <div class="kbp-info">
+          <div class="kbp-kicker">${logo ? `<img src="${esc(logo)}" alt="">` : ""}${esc(sport.toUpperCase())}${team?.displayName || a.team?.displayName ? ` · ${esc(team?.displayName || a.team?.displayName)}` : ""}</div>
+          <h1><span class="first">${esc(first)}</span><span>${esc(rest.join(" "))}</span></h1>
+          <div class="kbp-meta">${esc(a.position?.displayName || "")}${a.jersey ? ` · #${esc(a.jersey)}` : ""}</div>
+          ${lede ? `<p class="kbp-lede">${esc(lede)}</p>` : `<div style="height:20px"></div>`}
+          ${splitTabs}${splitBlocks}
+          <div class="kbp-pills">${facts.map(([k, v]) => `<span><b>${esc(k)}</b>${esc(v)}</span>`).join("")}</div>
+          ${awards ? `<div class="kbp-pills awards">${awards}</div>` : ""}
+          <div class="kbp-cta">
+            <a href="#kbp-video">▶ Highlights</a>
+            ${wiki ? `<a class="ghost" href="#kbp-story">Their story</a>` : ""}
+            <a class="ghost" href="${REF[sport]}${encodeURIComponent(name)}" target="_blank" rel="noopener">Sports-Reference</a>
+          </div>
+        </div>
+        <div class="kbp-scroll">Scroll</div>
+      </section>
+      <section class="kbp-sec" id="kbp-video"><h2>Highlights<a href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">More on YouTube ↗</a></h2>${videoHTML}</section>
+      ${wiki?.sections?.length ? `<section class="kbp-sec" id="kbp-story"><h2>The story<a href="${esc(wiki.url)}" target="_blank" rel="noopener">Wikipedia ↗</a></h2>
+        <div class="kbp-story">${wiki.sections.map((s) => `<section>${s.heading ? `<h3>${esc(s.heading)}</h3>` : ""}${s.text.split(/\n+/).map((p) => `<p>${esc(p)}</p>`).join("")}</section>`).join("")}</div></section>` : ""}
+      ${tables ? `<section class="kbp-sec"><h2>Career stats<a href="https://www.espn.com/${sport}/player/stats/_/id/${esc(a.id)}" target="_blank" rel="noopener">ESPN ↗</a></h2>${catTabs}${tables}</section>` : ""}
+      ${games ? `<section class="kbp-sec"><h2>Recent games</h2><div class="kbp-tablewrap"><table><thead><tr><th>Date</th><th>Opp</th><th>Result</th>${glStats.labels.map((l) => `<th>${esc(l)}</th>`).join("")}</tr></thead><tbody>${games}</tbody></table></div></section>` : ""}
+      ${news.length ? `<section class="kbp-sec"><h2>In the news</h2><div class="kbp-news">${news.map((n) => `<a href="${esc(https(n.links.web.href))}" target="_blank" rel="noopener">${esc(n.headline)}<small>${esc(shortDate(n.published || n.lastModified))}</small></a>`).join("")}</div></section>` : ""}
+      <div class="kbp-foot">Bio from Wikipedia. Stats, clips and news from ESPN.</div>`;
+  }
+
+  window.kbOpenPlayer = async function ({ sport, id, videos, color }) {
+    ensure();
+    lastFocus = document.activeElement;
+    root.style.setProperty("--kbp-team", color || "#e4572e");
+    root.innerHTML = `<button class="kbp-x" aria-label="Close">×</button><div class="kbp-loading"><div class="kbp-spin"></div></div>`;
+    root.style.display = "block";
+    root.scrollTop = 0;
+    document.documentElement.style.overflow = "hidden";
+    void root.offsetHeight; // start the fade-in without waiting on a frame
+    root.classList.add("open");
+    const mine = ++token;
+    root.focus();
+    const hash = `#p=${sport}-${id}`;
+    pushed = location.hash !== hash;
+    if (pushed) history.pushState(null, "", hash);
+
+    const base = `https://site.web.api.espn.com/apis/common/v3/sports/${PATH[sport]}/athletes/${id}`;
+    try {
+      const [bio, ov, stats] = await Promise.all([get(base), get(`${base}/overview`).catch(() => null), get(`${base}/stats`).catch(() => null)]);
+      const a = bio.athlete;
+      const team = a.team;
+      if (!color && window.kbAccent) root.style.setProperty("--kbp-team", kbAccent({ team }));
+      const [wiki, vids] = await Promise.all([wikipedia(a.displayName, sport).catch(() => null), clips(ov?.news).catch(() => [])]);
+      if (mine !== token || !root.classList.contains("open")) return;
+      root.innerHTML = render({ sport, a, ov, stats, wiki, vids, yt: videos, team });
+      root.querySelectorAll('.kbp-cta a[href^="#kbp-"]').forEach((l) => l.addEventListener("click", (e) => {
+        e.preventDefault();
+        root.querySelector(l.getAttribute("href"))?.scrollIntoView({ behavior: "smooth" });
+      }));
+    } catch (err) {
+      console.warn("know-ball player", err);
+      root.innerHTML = `<button class="kbp-x" aria-label="Close">×</button><div class="kbp-loading"><p class="kbp-empty">Couldn't load this player from ESPN. Try again in a minute.</p></div>`;
+    }
+  };
+
+  // Links like #p=nba-1966 open straight to a player.
+  function fromHash() {
+    const m = location.hash.match(/^#p=(nba|nfl|mlb)-(\d+)$/);
+    if (m && !(root && root.classList.contains("open"))) window.kbOpenPlayer({ sport: m[1], id: m[2] });
+  }
+  addEventListener("hashchange", fromHash);
+  if (document.readyState === "loading") addEventListener("DOMContentLoaded", fromHash); else fromHash();
+})();

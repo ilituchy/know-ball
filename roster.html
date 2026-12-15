@@ -87,6 +87,7 @@
   .back .links { display: flex; gap: 4px; margin-top: auto; }
   .back .links a { flex: 1; text-align: center; text-decoration: none; font: 600 10px Inter; padding: 5px 0; border-radius: 6px; background: #1d2026; }
   .back .links a:hover { background: var(--team); }
+  .back .links a.pro { flex: 1.6; background: var(--team); }
   .back .links a.yt::before { content: "▶ "; color: #ff4d4d; }
   .back .links a.yt:hover::before { color: #fff; }
   .back .none { font-size: 11px; color: var(--muted); margin: auto 0; }
@@ -133,6 +134,7 @@
 </div>
 <div class="hint">Scroll or pinch to zoom · drag to move · tap a group to dive in · tap a card to flip</div>
 <script src="kb.js"></script>
+<script src="player.js"></script>
 <script>
 const ESPN = {
   nba: "basketball/nba", nfl: "football/nfl", mlb: "baseball/mlb",
@@ -390,9 +392,8 @@ function cardHTML(p) {
         ${grid.length ? `<div class="grid">${grid.map((s) => `<div><b>${esc(s.v)}</b><span>${esc(s.l)}</span></div>`).join("")}</div>`
           : `<div class="none">${p.status ? esc(p.status) + ". " : ""}No stats this season.</div>`}
         <div class="links">
+          <a class="pro" href="#p=${sport}-${esc(p.id)}" data-profile="${esc(p.id)}">Full profile</a>
           <a class="yt" href="https://www.youtube.com/results?search_query=${q}+${sport}+highlights" target="_blank" rel="noopener">Clips</a>
-          <a href="https://www.espn.com/${sport}/player/_/id/${esc(p.id)}" target="_blank" rel="noopener">ESPN</a>
-          <a href="${REF[sport]}${q}" target="_blank" rel="noopener">Ref</a>
         </div>
       </div>
     </div>
@@ -537,6 +538,12 @@ function focusCard(id, flip) {
   vp.addEventListener("pointercancel", end);
   vp.addEventListener("click", (e) => {
     if (moved) { moved = false; return; }
+    const prof = e.target.closest("[data-profile]");
+    if (prof) {
+      e.preventDefault();
+      const team = state.teams[state.sport].find((t) => t.id === state.team);
+      return kbOpenPlayer({ sport: state.sport, id: prof.dataset.profile, color: kbAccent({ team }) });
+    }
     if (e.target.closest("a")) return;
     const node = e.target.closest("[data-fit]");
     if (node) return fitNode(node.dataset.fit);
@@ -560,7 +567,7 @@ function focusCard(id, flip) {
 function syncURL(extra = {}) {
   const team = state.teams[state.sport]?.find((t) => t.id === state.team);
   const q = new URLSearchParams({ league: state.sport, team: team?.abbr?.toLowerCase() || "", season: state.season, ...extra });
-  history.replaceState(null, "", `?${q}`);
+  history.replaceState(null, "", `?${q}${location.hash}`);
 }
 
 function message(html) { $("msg").innerHTML = html; $("msg").style.display = html ? "grid" : "none"; }

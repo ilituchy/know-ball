@@ -20,6 +20,7 @@
   .nav { color: var(--muted); font: 600 13px Inter; text-decoration: none; padding: 7px 12px; border-radius: 99px; border: 1px solid #23262c; }
   .nav:hover { color: #fff; border-color: #3a3f47; }
   .cta { flex-wrap: wrap; }
+  .photo img, h1 { cursor: pointer; }
   .switch { display: flex; background: #15171b; border-radius: 99px; padding: 4px; }
   .switch button { all: unset; cursor: pointer; padding: 7px 16px; border-radius: 99px; font: 600 13px Inter; color: var(--muted); transition: background .25s, color .25s; }
   .switch button[aria-selected="true"] { background: var(--team); color: #fff; }
@@ -82,6 +83,7 @@
 <div class="stage" id="stage"></div>
 <div class="ticker"><div class="track" id="ticker"></div></div>
 <script src="kb.js"></script>
+<script src="player.js"></script>
 <script>
   let pages = [], cur = 0;
 
@@ -119,7 +121,8 @@
         ${stats.length ? `<div class="stats">${stats.map((s) => `<div class="stat"><b data-v="${kbEsc(s.value)}">${kbEsc(s.value)}</b><span>${kbEsc(s.label)}</span><i style="width:${Math.max(8, ((parseFloat(s.value) || 0) / max) * 100)}%"></i></div>`).join("")}</div>` : ""}
         <div class="facts">${["Age", "Height", "From", "College", "Draft"].filter((k) => f[k]).map((k) => `<span><b>${k}</b>${kbEsc(f[k])}</span>`).join("")}</div>
         <div class="cta">
-          ${vid ? `<a href="https://www.youtube.com/watch?v=${kbEsc(vid.id)}" target="_blank" rel="noopener">▶ Highlights</a>` : ""}
+          <a href="#p=${kbEsc(d.sport)}-${kbEsc(p.id)}" data-profile>Full profile</a>
+          ${vid ? `<a class="ghost" href="https://www.youtube.com/watch?v=${kbEsc(vid.id)}" target="_blank" rel="noopener">▶ Highlights</a>` : ""}
           <a class="ghost" href="roster.html?league=${kbEsc(d.sport)}&team=${kbEsc((d.team.abbreviation || "").toLowerCase())}&player=${kbEsc(p.id)}">See the ${kbEsc(d.team.name.split(" ").pop())} roster</a>
           <a class="ghost" href="${kbEsc(d.background?.url || p.espn_url)}" target="_blank" rel="noopener">Full story</a>
         </div>
@@ -132,10 +135,17 @@
     document.getElementById("ticker").innerHTML = line + line;
   }
 
+  document.getElementById("stage").addEventListener("click", (e) => {
+    if (!e.target.closest("[data-profile], .photo img, h1")) return;
+    e.preventDefault();
+    const d = pages[cur];
+    kbOpenPlayer({ sport: d.sport, id: d.player.id, videos: d.highlights?.videos, color: kbAccent(d) });
+  });
   document.getElementById("switch").addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (b) { cur = +b.dataset.i; render(); }
   });
   document.addEventListener("keydown", (e) => {
+    if (document.querySelector(".kbp.open")) return;
     if (e.key === "ArrowRight") { cur = (cur + 1) % pages.length; render(); }
     if (e.key === "ArrowLeft") { cur = (cur + pages.length - 1) % pages.length; render(); }
   });
