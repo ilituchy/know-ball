@@ -4,71 +4,144 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Know Ball</title>
-<meta name="description" content="One under-the-radar player a day from the NBA, NFL and MLB: who they are, how they got here, and how they're playing.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏀</text></svg>">
+<meta name="description" content="One under-the-radar player a day from the NBA, NFL and MLB: who they are, how they got here, and how they are playing.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🏀</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    color-scheme: light dark;
-    --primary-background-color: #f4f4f2;
-    --card-background-color: #ffffff;
-    --secondary-background-color: #ebebe8;
-    --primary-text-color: #16181b;
-    --secondary-text-color: #61656b;
-    --divider-color: #dcdcd8;
-    --primary-color: #c2410c;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --primary-background-color: #111214;
-      --card-background-color: #1b1d20;
-      --secondary-background-color: #24272b;
-      --primary-text-color: #eceef0;
-      --secondary-text-color: #9a9fa6;
-      --divider-color: #33363b;
-      --primary-color: #fb923c;
-    }
-  }
+  :root { --bg: #08090b; --ink: #fff; --muted: #8a8f98; }
   * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--primary-background-color);
-    color: var(--primary-text-color);
-    font-family: Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; overflow-x: hidden; }
+  .bar { display: flex; align-items: center; gap: 14px; padding: 14px 20px; border-bottom: 1px solid #1c1f24; }
+  .live { display: flex; align-items: center; gap: 7px; font: 700 12px Inter; letter-spacing: .14em; color: #ff3b3b; }
+  .live::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #ff3b3b; animation: blink 1.4s infinite; }
+  @keyframes blink { 50% { opacity: .2; } }
+  .logo { font: 700 22px Oswald; letter-spacing: .04em; text-transform: uppercase; margin-right: auto; }
+  .switch { display: flex; background: #15171b; border-radius: 99px; padding: 4px; }
+  .switch button { all: unset; cursor: pointer; padding: 7px 16px; border-radius: 99px; font: 600 13px Inter; color: var(--muted); transition: background .25s, color .25s; }
+  .switch button[aria-selected="true"] { background: var(--team); color: #fff; }
+  .switch button:focus-visible { outline: 2px solid #fff; }
+
+  .stage { position: relative; min-height: calc(100vh - 110px); display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; overflow: hidden; }
+  .glow { position: absolute; inset: 0; background: radial-gradient(800px 500px at 28% 70%, color-mix(in srgb, var(--team) 55%, transparent), transparent 70%); transition: background .6s; }
+  .big { position: absolute; left: -2vw; bottom: -4vw; font: 700 clamp(160px, 30vw, 420px)/0.8 Oswald; color: rgba(255,255,255,.04); letter-spacing: -0.04em; pointer-events: none; white-space: nowrap; }
+  .photo { position: relative; align-self: end; display: flex; justify-content: center; }
+  .photo img { width: min(100%, 620px); display: block; animation: rise .8s cubic-bezier(.2,.8,.2,1); filter: drop-shadow(0 30px 40px rgba(0,0,0,.6)); }
+  .photo img.portrait { width: min(70%, 380px); margin-bottom: 40px; border-radius: 16px; aspect-ratio: 3/4; object-fit: cover; object-position: center 25%; }
+  @keyframes rise { from { opacity: 0; transform: translateY(40px) scale(.97); } to { opacity: 1; transform: none; } }
+  .info { position: relative; padding: 40px 32px 40px 8px; max-width: 620px; }
+  .kicker { display: inline-flex; align-items: center; gap: 10px; font: 600 12px Inter; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .kicker img { width: 28px; height: 28px; }
+  h1 { font: 700 clamp(48px, 7vw, 96px)/.9 Oswald; text-transform: uppercase; margin: 10px 0 8px; letter-spacing: -0.01em; }
+  h1 .first { display: block; color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.85); }
+  .h1 { overflow: hidden; }
+  .h1 span { display: block; animation: slide .7s cubic-bezier(.2,.8,.2,1) both; }
+  .h1 span + span { animation-delay: .08s; }
+  @keyframes slide { from { transform: translateY(100%); } to { transform: none; } }
+  .meta { color: #c9ccd2; font-size: 15px; }
+  .lede { color: #b7bbc2; font-size: 15px; line-height: 1.6; margin: 18px 0 22px; max-width: 54ch; }
+  .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: #23262c; border-radius: 12px; overflow: hidden; }
+  .stat { background: #111317; padding: 14px 10px; }
+  .stat b { display: block; font: 700 30px Oswald; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 11px; color: var(--muted); letter-spacing: .1em; }
+  .stat i { display: block; height: 3px; margin-top: 8px; background: var(--team); border-radius: 2px; transform-origin: left; animation: grow 1s .3s cubic-bezier(.2,.8,.2,1) both; }
+  @keyframes grow { from { transform: scaleX(0); } }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .facts span { background: #15171b; border: 1px solid #23262c; border-radius: 99px; padding: 6px 12px; font-size: 13px; color: #d3d6db; }
+  .facts span b { color: var(--muted); font-weight: 500; margin-right: 6px; }
+  .cta { display: flex; gap: 10px; margin-top: 22px; }
+  .cta a { color: #fff; text-decoration: none; font: 600 14px Inter; padding: 11px 16px; border-radius: 10px; background: var(--team); }
+  .cta a.ghost { background: transparent; border: 1px solid #2d3138; }
+  .ticker { border-top: 1px solid #1c1f24; background: #0d0f12; overflow: hidden; white-space: nowrap; }
+  .ticker .track { display: inline-flex; gap: 40px; padding: 12px 0; animation: scroll 40s linear infinite; }
+  .ticker:hover .track { animation-play-state: paused; }
+  .ticker .g { font: 500 13px Inter; color: #c9ccd2; }
+  .ticker .g b { font-family: Oswald; font-size: 14px; letter-spacing: .04em; margin-right: 8px; }
+  .ticker .W { color: #3ddc84; } .ticker .L { color: #ff5c5c; }
+  @keyframes scroll { to { transform: translateX(-50%); } }
+  .keys { position: absolute; right: 20px; bottom: 14px; font-size: 11px; color: var(--muted); letter-spacing: .08em; }
+  @media (max-width: 860px) {
+    .stage { grid-template-columns: 1fr; }
+    .photo { order: -1; } .photo img { width: min(90%, 440px); }
+    .info { padding: 8px 16px 36px; }
+    .stats { grid-template-columns: repeat(3, 1fr); }
+    .keys { display: none; }
   }
-  header { max-width: 1500px; margin: 0 auto; padding: 28px 16px 18px; }
-  header h1 { margin: 0; font-size: clamp(30px, 6vw, 44px); letter-spacing: -0.02em; }
-  header p { margin: 6px 0 0; color: var(--secondary-text-color); font-size: 16px; }
-  main { padding: 0 16px 40px; }
-  footer { max-width: 1500px; margin: 0 auto; padding: 0 16px 32px; font-size: 13px; color: var(--secondary-text-color); }
-  footer a { color: inherit; }
 </style>
 </head>
 <body>
-<header>
-  <h1>Know Ball</h1>
-  <p id="today">One player a day from each league you should know.</p>
-</header>
-<main><know-ball-card></know-ball-card></main>
-<footer>New players every day. Bios from Wikipedia, stats from ESPN. <a href="https://github.com/ilituchy/know-ball">Source</a></footer>
+<div class="bar">
+  <div class="live">Today</div>
+  <div class="logo">Know Ball</div>
+  <div class="switch" id="switch" role="tablist"></div>
+</div>
+<div class="stage" id="stage"></div>
+<div class="ticker"><div class="track" id="ticker"></div></div>
+<script src="kb.js"></script>
 <script>
-  // The card was written for Home Assistant, which supplies <ha-card>; this stands in for it.
-  customElements.define("ha-card", class extends HTMLElement {
-    constructor() {
-      super();
-      this.attachShadow({ mode: "open" }).innerHTML =
-        "<style>:host{display:block;background:var(--card-background-color);border-radius:14px;" +
-        "box-shadow:0 1px 3px rgba(0,0,0,.08);color:var(--primary-text-color)}</style><slot></slot>";
-    }
+  let pages = [], cur = 0;
+
+  function countUp(el) {
+    const target = parseFloat(el.dataset.v);
+    if (!isFinite(target)) return;
+    const dec = (el.dataset.v.split(".")[1] || "").length, t0 = performance.now();
+    const step = (t) => {
+      const k = Math.min((t - t0) / 900, 1), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = (target * e).toFixed(dec);
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  function render() {
+    const d = pages[cur], p = d.player, f = d.facts || {};
+    document.body.style.setProperty("--team", kbAccent(d));
+    document.getElementById("switch").innerHTML = pages.map((x, i) =>
+      `<button role="tab" aria-selected="${i === cur}" data-i="${i}">${x.league}</button>`).join("");
+    const [first, ...rest] = p.name.split(" ");
+    const portrait = (p.headshot || "").includes("mlbstatic");
+    const stats = kbSeason(d);
+    const max = Math.max(...stats.map((s) => parseFloat(s.value) || 0), 1);
+    const vid = d.highlights?.videos?.[0];
+    document.getElementById("stage").innerHTML = `
+      <div class="glow"></div>
+      <div class="big">${kbEsc((p.jersey || d.team.abbreviation || "").replace("#", ""))}</div>
+      <div class="photo">${p.headshot ? `<img class="${portrait ? "portrait" : ""}" src="${kbEsc(p.headshot)}" alt="">` : ""}</div>
+      <div class="info">
+        <div class="kicker"><img src="${kbEsc(d.team.logo)}" alt="">${kbEsc(d.league)} · ${kbEsc(d.team.name)}</div>
+        <h1 class="h1"><span class="first">${kbEsc(first)}</span><span>${kbEsc(rest.join(" "))}</span></h1>
+        <div class="meta">${kbEsc(p.position)}${p.jersey ? ` · ${kbEsc(p.jersey)}` : ""}</div>
+        <p class="lede">${kbEsc(kbBlurb(d, 300))}</p>
+        ${stats.length ? `<div class="stats">${stats.map((s) => `<div class="stat"><b data-v="${kbEsc(s.value)}">${kbEsc(s.value)}</b><span>${kbEsc(s.label)}</span><i style="width:${Math.max(8, ((parseFloat(s.value) || 0) / max) * 100)}%"></i></div>`).join("")}</div>` : ""}
+        <div class="facts">${["Age", "Height", "From", "College", "Draft"].filter((k) => f[k]).map((k) => `<span><b>${k}</b>${kbEsc(f[k])}</span>`).join("")}</div>
+        <div class="cta">
+          ${vid ? `<a href="https://www.youtube.com/watch?v=${kbEsc(vid.id)}" target="_blank" rel="noopener">▶ Highlights</a>` : ""}
+          <a class="ghost" href="${kbEsc(d.background?.url || p.espn_url)}" target="_blank" rel="noopener">Full story</a>
+        </div>
+      </div>
+      <div class="keys">← → to switch leagues</div>`;
+    document.querySelectorAll(".stat b").forEach(countUp);
+    const games = (d.recent_games || []).map((g) =>
+      `<span class="g"><b>${kbEsc(d.team.abbreviation)} ${kbEsc(g.at_vs)} ${kbEsc(g.opponent)}</b><span class="${kbEsc(g.result)}">${kbEsc(g.result)} ${kbEsc(g.score)}</span> · ${Object.entries(g.stats || {}).map(([k, v]) => `${kbEsc(v)} ${kbEsc(k)}`).join(" · ")}</span>`);
+    const line = games.length ? games.join("") : `<span class="g">No recent games</span>`;
+    document.getElementById("ticker").innerHTML = line + line;
+  }
+
+  document.getElementById("switch").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (b) { cur = +b.dataset.i; render(); }
   });
-  document.getElementById("today").textContent =
-    new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" }) +
-    " · one player from each league you should know.";
-</script>
-<script src="ha/know-ball-card.js"></script>
-<script>
-  const card = document.querySelector("know-ball-card");
-  card.setConfig({});
-  card.hass = {};
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { cur = (cur + 1) % pages.length; render(); }
+    if (e.key === "ArrowLeft") { cur = (cur + pages.length - 1) % pages.length; render(); }
+  });
+  let x0 = null;
+  document.addEventListener("touchstart", (e) => (x0 = e.touches[0].clientX), { passive: true });
+  document.addEventListener("touchend", (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 60) { cur = (cur + (dx < 0 ? 1 : pages.length - 1)) % pages.length; render(); }
+  });
+  kbLoad().then((p) => { pages = p; render(); });
 </script>
 </body>
 </html>
