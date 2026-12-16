@@ -104,22 +104,59 @@
     return [...aw, ...ti].join("") || `<em>No major honors on record</em>`;
   }
 
-  // Career lines from ESPN's stats, category by category, for categories both players have.
-  function career(a, b) {
-    const cats = (d) => Object.fromEntries((d.stats?.categories || []).filter((c) => c.totals?.length).map((c) => [c.name, c]));
+  // ---------- Stats view: career by default, or any season on either side ----------
+  const view = { mode: "stats", season: { a: "career", b: "career" }, cat: null };
+  const cats = (d) => Object.fromEntries((d.stats?.categories || []).filter((c) => c.totals?.length && c.name !== "miscellaneous").map((c) => [c.name, c]));
+  const lowerFor = (cat, label) => Object.entries(LOWER).some(([k, re]) => cat.includes(k) && re.test(label));
+
+  function seasonsOf(d) {
+    const ys = new Set();
+    for (const c of Object.values(cats(d))) for (const r of c.statistics || []) if (r.season?.year) ys.add(r.season.year);
+    return [...ys].sort((x, y) => y - x);
+  }
+  const seasonLabel = (sport, y) => (sport === "nba" ? `${y - 1}-${String(y).slice(2)}` : String(y));
+
+  // One season's line in a category. A player traded mid-season has a row per team: take the bigger one.
+  function line(c, season) {
+    if (season === "career") return c.totals;
+    const rows = (c.statistics || []).filter((r) => String(r.season?.year) === String(season));
+    if (!rows.length) return null;
+    return rows.sort((x, y) => (num(y.stats[0]) || 0) - (num(x.stats[0]) || 0))[0].stats;
+  }
+
+  function picker(slot, d) {
+    const cur = view.season[slot];
+    return `<label class="sel"><span>${esc(d.a.lastName || d.a.displayName)}</span><select data-season="${slot}">
+      <option value="career"${cur === "career" ? " selected" : ""}>Career</option>
+      ${seasonsOf(d).map((y) => `<option value="${y}"${String(cur) === String(y) ? " selected" : ""}>${esc(seasonLabel(d.sport, y))} season</option>`).join("")}
+    </select></label>`;
+  }
+
+  function statsView(a, b) {
+    if (a.sport !== b.sport) return `<p class="note">${esc(a.a.displayName)} and ${esc(b.a.displayName)} play different sports, so their numbers don't line up. Switch to Bio &amp; honors.</p>`;
     const ca = cats(a), cb = cats(b);
-    const names = Object.keys(ca).filter((n) => cb[n] && n !== "miscellaneous");
-    if (!names.length) return "";
-    const tab = (n, i) => `<button data-cat="${esc(n)}" aria-pressed="${!i}">${esc(ca[n].displayName || n)}</button>`;
-    const block = (n, i) => {
-      const x = ca[n], y = cb[n];
-      const rows = x.labels.map((l, j) => {
-        const k = y.labels.indexOf(l);
-        return k < 0 ? "" : row(l, x.totals[j], y.totals[k], LOWER[n]?.test(l));
-      }).join("");
-      return `<div class="rows" data-for="${esc(n)}" ${i ? "hidden" : ""}>${rows}</div>`;
-    };
-    return `<section class="sec"><h3>Career numbers</h3>${names.length > 1 ? `<div class="tabs">${names.map(tab).join("")}</div>` : ""}${names.map(block).join("")}</section>`;
+    const names = Object.keys(ca).filter((n) => cb[n]);
+    const controls = `<div class="pickers">${picker("a", a)}<span class="vs2">vs</span>${picker("b", b)}</div>`;
+    if (!names.length) return `${controls}<p class="note">These two have no stat category in common (a pitcher and a hitter, say). Switch to Bio &amp; honors.</p>`;
+    if (!names.includes(view.cat)) view.cat = names[0];
+    const n = view.cat, x = ca[n], y = cb[n];
+    const lx = line(x, view.season.a), ly = line(y, view.season.b);
+    const tag = (slot, d) => (view.season[slot] === "career" ? "Career" : seasonLabel(d.sport, view.season[slot]));
+    const rows = x.labels.map((l, j) => {
+      const k = y.labels.indexOf(l);
+      return k < 0 ? "" : row(l, lx ? lx[j] : null, ly ? ly[k] : null, lowerFor(n, l));
+    }).join("");
+    const missing = [!lx && `${a.a.displayName} has no ${x.displayName.toLowerCase()} line for ${tag("a", a)}`, !ly && `${b.a.displayName} has no ${y.displayName.toLowerCase()} line for ${tag("b", b)}`].filter(Boolean);
+    return `${controls}
+      ${names.length > 1 ? `<div class="tabs">${names.map((m) => `<button data-cat="${esc(m)}" aria-pressed="${m === n}">${esc(ca[m].displayName || m)}</button>`).join("")}</div>` : ""}
+      <div class="rows"><div class="r head"><div class="v a">${esc(tag("a", a))}</div><div class="l">${esc(x.displayName || n)}</div><div class="v b">${esc(tag("b", b))}</div></div>${rows}</div>
+      ${missing.length ? `<p class="note">${esc(missing.join(". "))}.</p>` : ""}`;
+  }
+
+  function bioView(a, b) {
+    const ba = bio(a), bb = bio(b);
+    return `<section class="sec"><h3>Bio</h3><div class="rows bio">${Object.keys(ba).filter((k) => ba[k] || bb[k]).map((k) => row(k, ba[k], bb[k], false).replace(/<div class="bars">.*?<\/div>/s, "")).join("")}</div></section>
+      <section class="sec"><h3>Honors</h3><div class="pills"><div>${honors(a)}</div><div>${honors(b)}</div></div></section>`;
   }
 
   function body() {
@@ -129,13 +166,11 @@
       el.innerHTML = a?.a || b?.a ? `<p class="note">Pick a second player to see them side by side.</p>` : "";
       return;
     }
-    const ba = bio(a), bb = bio(b);
-    el.innerHTML = `
-      <section class="sec"><h3>Bio</h3><div class="rows">${Object.keys(ba).filter((k) => ba[k] || bb[k]).map((k) => row(k, ba[k], bb[k], false).replace(/<div class="bars">.*?<\/div>/s, "")).join("")}</div></section>
-      <section class="sec"><h3>Honors</h3><div class="pills"><div>${honors(a)}</div><div>${honors(b)}</div></div></section>
-      ${a.sport === b.sport ? career(a, b) : `<p class="note">${esc(a.a.displayName)} and ${esc(b.a.displayName)} play different sports, so their career numbers don't line up. Bio and honors above.</p>`}`;
-    // Bio rows compare words, not numbers: no winner dots there.
-    el.querySelectorAll(".sec:first-child .v.win").forEach((v) => v.classList.remove("win"));
+    el.innerHTML = `<div class="seg" role="tablist">
+        <button data-view="stats" aria-pressed="${view.mode === "stats"}">Stats</button><button data-view="bio" aria-pressed="${view.mode === "bio"}">Bio &amp; honors</button></div>
+      ${view.mode === "stats" ? `<section class="sec">${statsView(a, b)}</section>` : bioView(a, b)}`;
+    // Bio rows compare words, not numbers: no winner marks there.
+    el.querySelectorAll(".rows.bio .v.win").forEach((v) => v.classList.remove("win"));
   }
 
   function draw(slot) {
@@ -149,6 +184,7 @@
   async function choose(slot, ref, push = true) {
     if (!ref) { slots[slot] = null; draw(slot); body(); return; }
     slots[slot] = "loading";
+    view.season[slot] = "career";
     draw(slot);
     if (push) {
       const u = new URL(location.href);
@@ -163,6 +199,10 @@
     body();
   }
 
+  document.addEventListener("change", (e) => {
+    const sel = e.target.closest("select[data-season]");
+    if (sel) { view.season[sel.dataset.season] = sel.value; body(); }
+  });
   document.addEventListener("click", (e) => {
     const open = e.target.closest("[data-open]");
     if (open) {
@@ -170,11 +210,9 @@
       kbOpenPlayer({ sport: d.sport, id: d.id, color: color(d), from: open.closest(".side"), preview: { name: d.a.displayName, headshot: d.a.headshot?.href } });
     }
     const tab = e.target.closest("[data-cat]");
-    if (tab) {
-      const sec = tab.closest(".sec");
-      sec.querySelectorAll("[data-cat]").forEach((b) => b.setAttribute("aria-pressed", b === tab));
-      sec.querySelectorAll(".rows[data-for]").forEach((r) => (r.hidden = r.dataset.for !== tab.dataset.cat));
-    }
+    if (tab) { view.cat = tab.dataset.cat; body(); }
+    const v = e.target.closest("[data-view]");
+    if (v) { view.mode = v.dataset.view; body(); }
   });
 
   const q = new URLSearchParams(location.search);
