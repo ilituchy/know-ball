@@ -41,8 +41,6 @@
   .kbp h1 span + span { animation-delay: .08s; }
   @keyframes kbp-slide { from { transform: translateY(100%); } }
   .kbp-band .kbc { background: rgba(0,0,0,.22); border-color: rgba(255,255,255,.14); }
-  .kbp-band .kbc small { color: rgba(255,255,255,.6); }
-  .kbp-band .kbc img { background: rgba(255,255,255,.1); }
   .kbp-band .kbp-pills { margin-top: 12px; }
   .kbp-band .kbp-pills span { background: rgba(0,0,0,.22); border-color: rgba(255,255,255,.14); color: #fff; }
   .kbp-band .kbp-pills span b { color: rgba(255,255,255,.6); }
@@ -396,21 +394,19 @@
   // Shared on every page, so it can't wait for the first profile to open.
   const kbcStyle = document.createElement("style");
   kbcStyle.textContent = `
-  .kbc { display: inline-flex; align-items: center; gap: 12px; margin: 4px 0 8px; padding: 8px 16px 8px 8px; border-radius: 14px;
+  .kbc { display: inline-flex; align-items: center; gap: 10px; margin: 4px 0 8px; padding: 6px 14px 6px 8px; border-radius: 10px;
     background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); max-width: 100%; }
-  .kbc img { width: 44px; height: 44px; object-fit: contain; flex: none; background: rgba(255,255,255,.06); border-radius: 10px; padding: 4px; }
-  .kbc small { display: block; font: 600 10px Inter; letter-spacing: .18em; text-transform: uppercase; color: #8a8f98; }
-  .kbc b { display: block; font: 700 26px/1.05 Oswald; text-transform: uppercase; letter-spacing: .03em; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kbc img { width: 28px; height: 28px; object-fit: contain; flex: none; }
+  .kbc b { display: block; font: 700 22px/1 Oswald; text-transform: uppercase; letter-spacing: .03em; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .kbc.sm { padding: 0; background: none; border: 0; gap: 6px; margin: 0; }
   .kbc.sm img { width: 18px; height: 18px; padding: 0; background: none; }
-  .kbc.sm small { display: none; }
   .kbc.sm b { font-size: inherit; }
 `;
   document.head.appendChild(kbcStyle);
 
   // College as a title: ESPN's NCAA logo (same id as its college record) and the name in big type.
   window.kbCollegeLogo = (id) => (id ? `https://a.espncdn.com/i/teamlogos/ncaa/500/${encodeURIComponent(id)}.png` : "");
-  window.kbCollegeHTML = (c, cls = "") => `<div class="kbc ${cls}">${c.id ? `<img src="${esc(window.kbCollegeLogo(c.id))}" alt="" loading="lazy" onerror="this.remove()">` : ""}<div><small>College</small><b>${esc(c.name)}</b></div></div>`;
+  window.kbCollegeHTML = (c, cls = "") => `<div class="kbc ${cls}">${c.id ? `<img src="${esc(window.kbCollegeLogo(c.id))}" alt="" loading="lazy" onerror="this.remove()">` : ""}<b>${esc(c.name)}</b></div>`;
   let collegeIds;
   window.kbCollegeIds = () => (collegeIds ||= fetch(new URL("data/colleges/_names.json", document.querySelector('script[src$="player.js"]').src))
     .then((r) => r.json()).then((m) => { const out = {}; for (const [id, n] of Object.entries(m)) if (n && !out[n]) out[n] = id; return out; }).catch(() => ({})));
