@@ -84,7 +84,7 @@ The daily workflow refreshes the current season and all three files. A card turn
 ## Compare and games
 
 - `compare.html?a=nba-3975&b=nba-1966` puts two players side by side: bio, college, honors and career numbers, with the better number marked. Every profile has a Compare button that opens it with that player filled in.
-- `game-college.html`, `game-who.html` and `game-leader.html` are three fill-in-the-blank games (`games.js`), built from the season, college and leader files. Everyone gets the same five rounds each day, and New set deals a random five.
+- `game.html` is a fill-in-the-blank game (`games.js`) built from the season, college and leader files. Each of its five daily cards asks for a player, a college or a season's stat leader. Everyone gets the same five each day, and New set deals a random five. The old `game-*.html` pages redirect to it.
 
 ## Logo
 

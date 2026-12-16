@@ -1,10 +1,10 @@
-// Fill-in-the-blank games. Each page calls kbGame({ mode }) with one of:
+// Fill-in-the-blank game: kbGame() deals five cards, each one of three kinds:
 //   college  "Campus Call": a player and team, you fill in where they went to college.
 //   who      "Who's That": team, season, position, college and a stat line; the photo starts blurred.
 //   leader   "Stat Title": "____ was the 2018 AL HR leader."
-// Everyone gets the same five rounds each day; "New set" deals a fresh random five.
+// Everyone gets the same five cards each day; "New set" deals a fresh random five.
 (() => {
-  const NAMES = { college: "Campus Call", who: "Who's That", leader: "Stat Title" };
+  const NAMES = { college: "Name the college", who: "Name the player", leader: "Name the stat leader" };
   const LEAGUE = { nba: "NBA", nfl: "NFL", mlb: "MLB" };
   const ROUNDS = 5, TRIES = 3;
   const FIRST = { college: 2006, who: 2008, leader: 2000 };
@@ -71,7 +71,8 @@
   const posName = (sport, p) => (sport === "mlb" && p === "SS" ? "shortstop" : POS[p] || p || "player");
 
   // ---------- Dealing rounds ----------
-  async function deal(mode, leagues, seed) {
+  const TYPES = ["college", "who", "leader"];
+  async function deal(leagues, seed) {
     const r = rng(seed);
     const [teams, names, ...rest] = await Promise.all([getJSON("data/teams.json"), getJSON("data/colleges/_names.json"),
       ...leagues.flatMap((s) => [getJSON(`data/colleges/${s}.json`), getJSON(`data/leaders/${s}.json`)])]);
@@ -82,8 +83,11 @@
     for (const [id, n] of Object.entries(names || {})) if (n && !collegeIds[n]) collegeIds[n] = id;
     const now = new Date().getFullYear();
     const rounds = [], used = new Set();
+    // Every kind shows up at least once in five, in a different order each day.
+    const order = [...TYPES, ...TYPES].map((t) => [r(), t]).sort((x, y) => x[0] - y[0]).map((x) => x[1]);
     for (let tries = 0; rounds.length < ROUNDS && tries < 60; tries++) {
       const sport = leagues[rounds.length % leagues.length];
+      const mode = order[rounds.length];
       const season = FIRST[mode] + Math.floor(r() * (now - FIRST[mode]));
       const data = await getJSON(`data/seasons/${sport}/${season}.json`);
       if (!data) continue;
@@ -104,7 +108,7 @@
       const team = (teams[sport] || []).find((t) => t.id === a.t[a.t.length - 1]) || {};
       const college = colleges[sport][a.i] || "";
       rounds.push({
-        sport, season, title, team, college, collegeId: collegeIds[college],
+        type: mode, sport, season, title, team, college, collegeId: collegeIds[college],
         id: a.i, name: a.n, pos: a.p, photo: headshot(sport, a), line: statLine(sport, data, a),
         answer: mode === "college" ? college : a.n,
         options: mode === "college" ? collegeList : [...new Set(data.athletes.map((x) => x.n))].sort(),
@@ -154,17 +158,17 @@
     return `<div class="ph${q.sport === "mlb" ? " mlb" : ""}"><img src="${esc(q.photo)}" alt="" style="filter: blur(${blur}px)${blur ? " brightness(.8)" : ""}"></div>`;
   }
 
-  window.kbGame = function ({ mode }) {
+  window.kbGame = function () {
     const root = document.getElementById("game");
-    const store = `kb-game-${mode}`;
+    const store = "kb-game";
     const state = { leagues: JSON.parse(localStorage.getItem("kb-game-leagues") || '["nba","nfl","mlb"]'), seed: "", rounds: [], i: 0, misses: 0, results: [], guesses: [] };
 
     async function start(practice) {
-      state.seed = practice ? `${Math.random()}` : `${today}-${mode}-${state.leagues.join("")}`;
+      state.seed = practice ? `${Math.random()}` : `${today}-mix-${state.leagues.join("")}`;
       state.practice = practice;
       root.innerHTML = `<div class="spin"></div>`;
       const saved = !practice && JSON.parse(localStorage.getItem(store) || "null");
-      state.rounds = await deal(mode, state.leagues, state.seed);
+      state.rounds = await deal(state.leagues, state.seed);
       Object.assign(state, saved?.seed === state.seed ? { i: saved.i, results: saved.results, misses: 0, guesses: [] } : { i: 0, results: [], misses: 0, guesses: [] });
       draw();
     }
@@ -180,15 +184,15 @@
       const done = state.results[state.i] != null;
       root.style.setProperty("--team", q.team.color ? `#${q.team.color}` : "#ff5a1f");
       root.innerHTML = `
-        <div class="progress">${state.rounds.map((_, k) => `<span class="${k === state.i ? "on " : ""}${["", "s0", "s1", "s2", "s3"][(state.results[k] ?? -1) + 1]}"></span>`).join("")}<em>${state.i + 1} / ${state.rounds.length} · ${LEAGUE[q.sport]}</em></div>
+        <div class="progress">${state.rounds.map((_, k) => `<span class="${k === state.i ? "on " : ""}${["", "s0", "s1", "s2", "s3"][(state.results[k] ?? -1) + 1]}"></span>`).join("")}<em>${state.i + 1} / ${state.rounds.length} · ${LEAGUE[q.sport]} · ${NAMES[q.type]}</em></div>
         <div class="card">
-          ${photo(mode, q, state.misses, done)}
+          ${photo(q.type, q, state.misses, done)}
           <div class="body">
-            ${prompt(mode, q, state.misses, done)}
-            <div class="clues">${clues(mode, q, state.misses, done)}</div>
+            ${prompt(q.type, q, state.misses, done)}
+            <div class="clues">${clues(q.type, q, state.misses, done)}</div>
             ${done ? `<p class="verdict ${state.results[state.i] ? "good" : "bad"}">${state.results[state.i] ? ["", "Got it on the last try.", "Got it on the second try.", "Got it first try."][state.results[state.i]] : `The answer was ${esc(q.answer)}.`}</p>
               <div class="row"><button class="go" data-next>${state.i + 1 < state.rounds.length ? "Next →" : "See score"}</button><button class="ghost" data-open>Open ${esc(q.name.split(" ").slice(-1)[0])}'s profile</button></div>`
-            : `<form class="guess" autocomplete="off"><div class="field"><input name="g" placeholder="${mode === "college" ? "Type a college" : "Type a player"}" aria-label="Your answer" autofocus><div class="sug" hidden></div></div>
+            : `<form class="guess" autocomplete="off"><div class="field"><input name="g" placeholder="${q.type === "college" ? "Type a college" : "Type a player"}" aria-label="Your answer" autofocus><div class="sug" hidden></div></div>
                 <button class="go">Guess</button></form>
                 <div class="tries">${state.guesses.map((g) => `<span>✕ ${esc(g)}</span>`).join("")}<em>${TRIES - state.misses} ${TRIES - state.misses === 1 ? "try" : "tries"} left</em> <button type="button" class="link" data-give>Give up</button></div>`}
           </div>
@@ -239,7 +243,7 @@
     function finish() {
       const score = state.results.reduce((a, b) => a + (b || 0), 0), max = state.rounds.length * TRIES;
       const squares = state.results.map((x) => ["⬛", "🟥", "🟨", "🟩"][x || 0]).join("");
-      const text = `Know Ball · ${NAMES[mode]} ${state.practice ? "(practice)" : today}\n${squares} ${score}/${max}\nknowball.wiki`;
+      const text = `Know Ball ${state.practice ? "(practice)" : today}\n${squares} ${score}/${max}\nknowball.wiki`;
       root.style.setProperty("--team", "#ff5a1f");
       root.innerHTML = `<div class="card end"><div class="body">
         <p class="big">${score}<small>/${max}</small></p><p class="sq">${squares}</p>
