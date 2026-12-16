@@ -1,3 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#ff5a1f"/>
-  <path d="M21.82 23.43 A10.18 10.18 0 1 1 38.54 31.25 Q32.00 34.14 32.00 40.04" fill="none" stroke="#0b0c0f" stroke-width="5.36" stroke-linecap="round"/>
-  <circle cx="32" cy="48.61" r="3.54" fill="#0b0c0f"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><clipPath id="m"><circle cx="32" cy="32" r="27.50"/></clipPath>
+  <g fill="none" stroke="#ff5a1f" stroke-width="5.00">
+    <circle cx="32" cy="32" r="27.50"/>
+    <g clip-path="url(#m)"><path d="M32.00 -1.00 L32.00 65.00 M-1.00 32.00 L65.00 32.00"/>
+      <path d="M12.20 4.50 Q27.60 32.00 12.20 59.50 M51.80 4.50 Q36.40 32.00 51.80 59.50"/></g>
+  </g></svg>
