@@ -3,9 +3,6 @@
 html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; }
 .bar { display: flex; align-items: center; gap: 14px; padding: 14px 20px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
 .logo { display: block; line-height: 0; } .logo img { height: 30px; }
-.nav { color: var(--muted); font: 600 13px Inter; text-decoration: none; padding: 7px 14px; border-radius: 99px; border: 1px solid #23262c; }
-.nav:hover, .nav[aria-current] { color: #fff; border-color: #ff5a1f; }
-.navs { display: flex; gap: 8px; margin-left: auto; flex-wrap: wrap; }
 main { max-width: 760px; margin: 0 auto; padding: 26px 18px 60px; }
 .head { text-align: center; }
 .head .kick { font: 700 11px Inter; letter-spacing: .2em; text-transform: uppercase; color: #ff5a1f; }
@@ -66,7 +63,7 @@ main { max-width: 760px; margin: 0 auto; padding: 26px 18px 60px; }
 @keyframes s { to { transform: rotate(360deg); } }
 @media (max-width: 640px) {
   .card { grid-template-columns: 1fr; } .ph { max-height: 220px; border-radius: 22px 22px 0 0; } .ph img { width: 60%; margin: 0 auto; } .ph.mlb img { width: 46%; margin: 14px auto 0; }
-  .body { padding: 18px; } .bar .navs { margin-left: 0; width: 100%; }
+  .body { padding: 18px; }
 }
 
 .hud { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }

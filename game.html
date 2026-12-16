@@ -5,28 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Know Ball · Play</title>
 <meta name="description" content="Two minutes to name as many players, colleges and stat leaders as you can.">
-<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
-<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" href="assets/logo-mark.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png?v=2" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
 <meta name="theme-color" content="#08090b">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Know Ball">
 <meta property="og:title" content="Know Ball · Play">
 <meta property="og:description" content="Two minutes to name as many players, colleges and stat leaders as you can.">
 <meta property="og:url" content="https://knowball.wiki/game.html">
-<meta property="og:image" content="https://knowball.wiki/assets/og.png">
+<meta property="og:image" content="https://knowball.wiki/assets/og.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://knowball.wiki/assets/og.png">
+<meta name="twitter:image" content="https://knowball.wiki/assets/og.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="games.css?v=4">
 </head>
 <body>
 <div class="bar">
-  <a class="logo" href="./"><img src="assets/logo-full-small.svg" alt="Know Ball"></a>
-  <div class="navs"><a class="nav" href="compare.html">Compare</a><a class="nav" href="roster.html">Rosters</a></div>
+  <a class="logo" href="./"><img src="assets/logo-full-small.svg?v=2" alt="Know Ball"></a>
+  <nav class="tabs" aria-label="Sections"><a href="./">Today</a><a href="roster.html">Rosters</a><a href="compare.html">Compare</a><a href="game.html" aria-current="page">Play</a></nav>
+  <input id="q" class="kb-q" type="search" placeholder="Search any player" aria-label="Search any NBA, NFL or MLB player">
 </div>
 <main>
   <div class="head">
@@ -39,7 +40,8 @@
 </main>
 <script src="kb.js"></script>
 <script src="player.js"></script>
+<script src="search.js"></script>
 <script src="games.js?v=4"></script>
-<script>kbGame();</script>
+<script>kbGame(); kbSearch(document.getElementById("q"));</script>
 </body>
 </html>

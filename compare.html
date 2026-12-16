@@ -5,20 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Know Ball · Compare</title>
 <meta name="description" content="Put any two NBA, NFL or MLB players side by side: bio, college, honors and career numbers.">
-<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
-<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" href="assets/logo-mark.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png?v=2" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
 <meta name="theme-color" content="#08090b">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Know Ball">
 <meta property="og:title" content="Know Ball · Compare">
 <meta property="og:description" content="Put any two NBA, NFL or MLB players side by side.">
 <meta property="og:url" content="https://knowball.wiki/compare.html">
-<meta property="og:image" content="https://knowball.wiki/assets/og.png">
+<meta property="og:image" content="https://knowball.wiki/assets/og.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://knowball.wiki/assets/og.png">
+<meta name="twitter:image" content="https://knowball.wiki/assets/og.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -27,9 +27,6 @@
   html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; }
   .bar { display: flex; align-items: center; gap: 14px; padding: 14px 20px; border-bottom: 1px solid var(--line); }
   .logo { display: block; line-height: 0; } .logo img { height: 30px; }
-  .bar h1 { font: 700 13px Inter; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin: 0 auto 0 0; }
-  .nav { color: var(--muted); font: 600 13px Inter; text-decoration: none; padding: 7px 14px; border-radius: 99px; border: 1px solid #23262c; }
-  .nav:hover { color: #fff; border-color: #3a3f47; }
   .search { width: 100%; background: #15171b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238a8f98' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 4 4'/%3E%3C/svg%3E") 12px center no-repeat;
     border: 1px solid #23262c; border-radius: 99px; padding: 10px 14px 10px 36px; color: #fff; font: 500 14px Inter; outline: none; }
   .search:focus { border-color: #ff5a1f; }
@@ -127,15 +124,14 @@
     .heads { grid-template-columns: 1fr 1fr; } .vs { display: none; }
     .side { min-height: 300px; padding: 12px; } .who { flex-direction: column !important; align-items: stretch; } .who .ph { width: 100%; max-width: none; }
     .who h2 { font-size: 26px; } .r { grid-template-columns: 1fr 110px 1fr; padding: 10px 12px; } .r .v { font-size: 16px; } .mid { padding: 0 8px; }
-    .bar h1 { display: none; }
-  }
+    }
 </style>
 </head>
 <body>
 <div class="bar">
-  <a class="logo" href="./"><img src="assets/logo-full-small.svg" alt="Know Ball"></a>
-  <h1>Compare</h1>
-  <a class="nav" href="roster.html">Rosters</a>
+  <a class="logo" href="./"><img src="assets/logo-full-small.svg?v=2" alt="Know Ball"></a>
+  <nav class="tabs" aria-label="Sections"><a href="./">Today</a><a href="roster.html">Rosters</a><a href="compare.html" aria-current="page">Compare</a><a href="game.html">Play</a></nav>
+  <input id="q" class="kb-q" type="search" placeholder="Search any player" aria-label="Search any NBA, NFL or MLB player">
 </div>
 <main>
   <div class="heads">
@@ -149,5 +145,6 @@
 <script src="player.js"></script>
 <script src="search.js"></script>
 <script src="compare.js"></script>
+<script>kbSearch(document.getElementById("q"));</script>
 </body>
 </html>
