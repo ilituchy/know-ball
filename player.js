@@ -22,19 +22,19 @@
     display: grid; place-items: center; font: 400 26px Inter; color: #fff; background: #15171bcc; border: 1px solid #2a2d33; backdrop-filter: blur(6px); }
   .kbp-x:hover { background: var(--kbp-team); }
   .kbp-x:focus-visible { outline: 2px solid #fff; }
-  .kbp-hero { position: relative; min-height: min(92vh, 820px); display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; overflow: hidden; }
+  .kbp-hero { position: relative; min-height: 0; display: grid; grid-template-columns: minmax(220px, .62fr) 1.38fr; align-items: end; gap: 12px; overflow: hidden; max-width: 1240px; margin: 0 auto; }
   .kbp-glow { position: absolute; inset: 0; background: radial-gradient(800px 520px at 28% 72%, color-mix(in srgb, var(--kbp-team) 55%, transparent), transparent 70%); }
   .kbp-big { position: absolute; left: -2vw; bottom: -4vw; font: 700 clamp(160px, 30vw, 420px)/.8 Oswald; color: rgba(255,255,255,.04); pointer-events: none; white-space: nowrap; }
   .kbp-photo { position: relative; align-self: end; display: flex; justify-content: center; }
-  .kbp-photo img { width: min(100%, 620px); display: block; filter: drop-shadow(0 30px 40px rgba(0,0,0,.6)); animation: kbp-rise .8s cubic-bezier(.2,.8,.2,1); }
-  .kbp-photo img.portrait { width: min(70%, 380px); margin-bottom: 40px; border-radius: 16px; aspect-ratio: 3/4; object-fit: cover; object-position: center 25%; }
-  .kbp-photo .logo { width: min(50%, 300px); margin: 0 auto 80px; opacity: .9; }
+  .kbp-photo img { width: min(100%, 380px); display: block; filter: drop-shadow(0 30px 40px rgba(0,0,0,.6)); animation: kbp-rise .8s cubic-bezier(.2,.8,.2,1); }
+  .kbp-photo img.portrait { width: min(78%, 250px); margin-bottom: 32px; border-radius: 16px; aspect-ratio: 3/4; object-fit: cover; object-position: center 25%; }
+  .kbp-photo .logo { width: min(60%, 200px); margin: 0 auto 40px; opacity: .9; }
   .kbp.quiet .kbp-photo img, .kbp.quiet h1 span { animation: none; }
   @keyframes kbp-rise { from { opacity: 0; transform: translateY(40px) scale(.97); } }
-  .kbp-info { position: relative; padding: 70px 32px 40px 8px; max-width: 640px; }
+  .kbp-info { position: relative; padding: 56px 32px 32px 8px; max-width: 720px; }
   .kbp-kicker { display: inline-flex; align-items: center; gap: 10px; font: 600 12px Inter; letter-spacing: .16em; text-transform: uppercase; color: #8a8f98; }
   .kbp-kicker img { width: 28px; height: 28px; }
-  .kbp h1 { font: 700 clamp(46px, 7vw, 96px)/.9 Oswald; text-transform: uppercase; margin: 10px 0 8px; overflow: hidden; }
+  .kbp h1 { font: 700 clamp(42px, 5.6vw, 80px)/.9 Oswald; text-transform: uppercase; margin: 10px 0 8px; overflow: hidden; }
   .kbp h1 span { display: block; animation: kbp-slide .7s cubic-bezier(.2,.8,.2,1) both; }
   .kbp h1 .first { color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.85); }
   .kbp h1 span + span { animation-delay: .08s; }
@@ -60,7 +60,7 @@
   .kbp-cta a { color: #fff; text-decoration: none; font: 600 14px Inter; padding: 11px 16px; border-radius: 10px; background: var(--kbp-team); }
   .kbp-cta a.ghost { background: transparent; border: 1px solid #2d3138; }
   .kbp-cta a:focus-visible { outline: 2px solid #fff; }
-  .kbp-scroll { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); font-size: 11px; letter-spacing: .16em; color: #8a8f98; text-transform: uppercase;
+  .kbp-scroll { display: none; position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); font-size: 11px; letter-spacing: .16em; color: #8a8f98; text-transform: uppercase;
     animation: kbp-bob 2s ease-in-out infinite; }
   @keyframes kbp-bob { 50% { transform: translate(-50%, 6px); } }
   .kbp-sec { max-width: 1180px; margin: 0 auto; padding: 46px 24px 10px; }
@@ -102,7 +102,7 @@
   .kbp-loading { min-height: 80vh; display: grid; place-items: center; }
   @media (max-width: 860px) {
     .kbp-hero { grid-template-columns: 1fr; min-height: 0; }
-    .kbp-photo { order: -1; padding-top: 60px; } .kbp-photo img { width: min(90%, 440px); }
+    .kbp-photo { order: -1; padding-top: 52px; } .kbp-photo img { width: min(52%, 230px); } .kbp-photo img.portrait { width: min(40%, 170px); margin-bottom: 8px; }
     .kbp-info { padding: 8px 16px 40px; }
     .kbp-stats { grid-template-columns: repeat(3, 1fr); }
     .kbp-sec { padding: 34px 16px 6px; }
