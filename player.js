@@ -22,19 +22,21 @@
     display: grid; place-items: center; font: 400 26px Inter; color: #fff; background: #15171bcc; border: 1px solid #2a2d33; backdrop-filter: blur(6px); }
   .kbp-x:hover { background: var(--kbp-team); }
   .kbp-x:focus-visible { outline: 2px solid #fff; }
-  .kbp-hero { position: relative; min-height: 0; display: grid; grid-template-columns: minmax(220px, .62fr) 1.38fr; align-items: end; gap: 12px; overflow: hidden; max-width: 1240px; margin: 0 auto; }
+  .kbp-hero { position: relative; min-height: min(92vh, 820px); display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.15fr) minmax(0, 360px); align-items: center; gap: 8px; overflow: clip; }
+  .kbp-hero.two { grid-template-columns: 1.05fr 1fr; }
   .kbp-glow { position: absolute; inset: 0; background: radial-gradient(800px 520px at 28% 72%, color-mix(in srgb, var(--kbp-team) 55%, transparent), transparent 70%); }
   .kbp-big { position: absolute; left: -2vw; bottom: -4vw; font: 700 clamp(160px, 30vw, 420px)/.8 Oswald; color: rgba(255,255,255,.04); pointer-events: none; white-space: nowrap; }
-  .kbp-photo { position: relative; align-self: end; display: flex; justify-content: center; }
-  .kbp-photo img { width: min(100%, 380px); display: block; filter: drop-shadow(0 30px 40px rgba(0,0,0,.6)); animation: kbp-rise .8s cubic-bezier(.2,.8,.2,1); }
-  .kbp-photo img.portrait { width: min(78%, 250px); margin-bottom: 32px; border-radius: 16px; aspect-ratio: 3/4; object-fit: cover; object-position: center 25%; }
-  .kbp-photo .logo { width: min(60%, 200px); margin: 0 auto 40px; opacity: .9; }
+  .kbp-photo { position: relative; align-self: stretch; display: flex; justify-content: center; align-items: flex-end; }
+  .kbp-photo > img { position: sticky; bottom: 0; }
+  .kbp-photo img { width: min(100%, 560px); display: block; filter: drop-shadow(0 30px 40px rgba(0,0,0,.6)); animation: kbp-rise .8s cubic-bezier(.2,.8,.2,1); }
+  .kbp-photo img.portrait { width: min(70%, 340px); margin-bottom: 40px; border-radius: 16px; aspect-ratio: 3/4; object-fit: cover; object-position: center 25%; }
+  .kbp-photo .logo { width: min(50%, 280px); margin: 0 auto 80px; opacity: .9; }
   .kbp.quiet .kbp-photo img, .kbp.quiet h1 span { animation: none; }
   @keyframes kbp-rise { from { opacity: 0; transform: translateY(40px) scale(.97); } }
-  .kbp-info { position: relative; padding: 56px 32px 32px 8px; max-width: 720px; }
+  .kbp-info { position: relative; padding: 70px 24px 40px 8px; max-width: 680px; }
   .kbp-kicker { display: inline-flex; align-items: center; gap: 10px; font: 600 12px Inter; letter-spacing: .16em; text-transform: uppercase; color: #8a8f98; }
   .kbp-kicker img { width: 28px; height: 28px; }
-  .kbp h1 { font: 700 clamp(42px, 5.6vw, 80px)/.9 Oswald; text-transform: uppercase; margin: 10px 0 8px; overflow: hidden; }
+  .kbp h1 { font: 700 clamp(46px, 6.4vw, 96px)/.9 Oswald; text-transform: uppercase; margin: 10px 0 8px; overflow: hidden; }
   .kbp h1 span { display: block; animation: kbp-slide .7s cubic-bezier(.2,.8,.2,1) both; }
   .kbp h1 .first { color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.85); }
   .kbp h1 span + span { animation-delay: .08s; }
@@ -63,6 +65,20 @@
   .kbp-scroll { display: none; position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); font-size: 11px; letter-spacing: .16em; color: #8a8f98; text-transform: uppercase;
     animation: kbp-bob 2s ease-in-out infinite; }
   @keyframes kbp-bob { 50% { transform: translate(-50%, 6px); } }
+  .kbp-side { position: relative; align-self: start; display: grid; gap: 14px; padding: 70px 28px 40px 0; }
+  .kbp-card { background: rgba(14,15,18,.78); border: 1px solid #23262c; border-radius: 16px; padding: 14px 16px; backdrop-filter: blur(8px); }
+  .kbp-card h4 { margin: 0 0 10px; display: flex; justify-content: space-between; font: 700 10px Inter; letter-spacing: .18em; text-transform: uppercase; color: #8a8f98; }
+  .kbp-card h4 a { color: #8a8f98; text-decoration: none; letter-spacing: .1em; } .kbp-card h4 a:hover { color: #fff; }
+  .kbp-g { display: grid; grid-template-columns: 52px 1fr auto; gap: 2px 10px; align-items: baseline; padding: 8px 0; border-top: 1px solid #1d2025; font-size: 13px; }
+  .kbp-g:first-of-type { border-top: 0; padding-top: 0; }
+  .kbp-g .d { color: #8a8f98; font-size: 12px; } .kbp-g .o { color: #fff; font-weight: 600; }
+  .kbp-g .res { font: 600 12px Inter; color: #8a8f98; } .kbp-g .res b { color: #3ecf8e; } .kbp-g .res b.L { color: #e5484d; }
+  .kbp-g .ln { grid-column: 2 / -1; color: #c9ccd1; font-variant-numeric: tabular-nums; font-size: 12px; }
+  .kbp-g .ln span { margin-right: 10px; } .kbp-g .ln i { font-style: normal; color: #6d727a; margin-left: 3px; font-size: 10px; letter-spacing: .06em; }
+  .kbp-card .nw { display: block; text-decoration: none; color: #e6e8eb; font-size: 13px; line-height: 1.4; padding: 8px 0; border-top: 1px solid #1d2025; }
+  .kbp-card .nw:first-of-type { border-top: 0; padding-top: 0; } .kbp-card .nw:hover { color: #fff; }
+  .kbp-card .nw small { display: block; color: #6d727a; font-size: 11px; margin-top: 3px; }
+  @media (max-width: 1180px) { .kbp-hero { grid-template-columns: 1.05fr 1fr; } .kbp-side { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; padding: 0 28px 36px; } }
   .kbp-sec { max-width: 1180px; margin: 0 auto; padding: 46px 24px 10px; }
   .kbp-sec h2 { font: 700 30px Oswald; text-transform: uppercase; letter-spacing: .02em; margin: 0 0 18px; display: flex; align-items: baseline; gap: 12px; }
   .kbp-sec h2::before { content: ""; width: 6px; height: 22px; background: var(--kbp-team); border-radius: 2px; align-self: center; }
@@ -102,7 +118,8 @@
   .kbp-loading { min-height: 80vh; display: grid; place-items: center; }
   @media (max-width: 860px) {
     .kbp-hero { grid-template-columns: 1fr; min-height: 0; }
-    .kbp-photo { order: -1; padding-top: 52px; } .kbp-photo img { width: min(52%, 230px); } .kbp-photo img.portrait { width: min(40%, 170px); margin-bottom: 8px; }
+    .kbp-photo { order: -1; padding-top: 52px; } .kbp-photo img { width: min(72%, 340px); } .kbp-photo img.portrait { width: min(50%, 220px); margin-bottom: 8px; }
+    .kbp-side { grid-template-columns: 1fr; padding: 0 16px 30px; }
     .kbp-info { padding: 8px 16px 40px; }
     .kbp-stats { grid-template-columns: repeat(3, 1fr); }
     .kbp-sec { padding: 34px 16px 6px; }
@@ -296,9 +313,26 @@
 
     const news = (ov?.news || []).filter((n) => n.type !== "Media" && https(n.links?.web?.href)).slice(0, 6);
 
+    // Right-hand panel: the last few games at a glance and the latest headlines.
+    const KEY = ["PTS", "REB", "AST", "C/ATT", "YDS", "TD", "INT", "CAR", "REC", "TOT", "SACK", "AB", "H", "HR", "RBI", "IP", "ER", "K", "BB"];
+    const keyIdx = glStats ? (() => {
+      const hit = KEY.map((k) => glStats.labels.indexOf(k)).filter((i) => i >= 0);
+      return (hit.length ? hit : glStats.labels.map((_, i) => i)).slice(0, 4);
+    })() : [];
+    const lastGames = (glStats?.events || []).slice(0, 5).map((ev) => {
+      const e = gl.events?.[ev.eventId] || {};
+      return `<div class="kbp-g"><span class="d">${esc(shortDate(e.gameDate))}</span><span class="o">${esc(e.atVs || "")} ${esc(e.opponent?.abbreviation || "")}</span>
+        <span class="res"><b class="${esc(e.gameResult || "")}">${esc(e.gameResult || "")}</b> ${esc(e.score || "")}</span>
+        <div class="ln">${keyIdx.map((i) => `<span>${esc(ev.stats[i])}<i>${esc(glStats.labels[i])}</i></span>`).join("")}</div></div>`;
+    }).join("");
+    const side = [
+      lastGames && `<div class="kbp-card"><h4>Last ${Math.min(5, glStats.events.length)} games<a href="#kbp-games">All ↓</a></h4>${lastGames}</div>`,
+      news.length && `<div class="kbp-card"><h4>Latest</h4>${news.slice(0, 3).map((n) => `<a class="nw" href="${esc(https(n.links.web.href))}" target="_blank" rel="noopener">${esc(n.headline)}<small>${esc(shortDate(n.published || n.lastModified))}</small></a>`).join("")}</div>`,
+    ].filter(Boolean).join("");
+
     return `
       <button class="kbp-x" aria-label="Close">×</button>
-      <section class="kbp-hero">
+      <section class="kbp-hero${side ? "" : " two"}">
         <div class="kbp-glow"></div>
         <div class="kbp-big">${esc(a.jersey || "")}</div>
         <div class="kbp-photo">${head ? `<img class="${portrait ? "portrait" : ""}" src="${esc(head)}" alt="">` : logo ? `<img class="logo" src="${esc(logo)}" alt="">` : ""}</div>
@@ -320,13 +354,13 @@
             <a class="ghost" href="${REF[sport]}${encodeURIComponent(name)}" target="_blank" rel="noopener">Sports-Reference</a>
           </div>
         </div>
-        <div class="kbp-scroll">Scroll</div>
+        ${side ? `<aside class="kbp-side">${side}</aside>` : ""}
       </section>
       <section class="kbp-sec" id="kbp-video"><h2>Highlights<a href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">More on YouTube ↗</a></h2>${videoHTML}</section>
       ${wiki?.sections?.length ? `<section class="kbp-sec" id="kbp-story"><h2>The story<a href="${esc(wiki.url)}" target="_blank" rel="noopener">Wikipedia ↗</a></h2>
         <div class="kbp-story">${wiki.sections.map((s) => `<section>${s.heading ? `<h3>${esc(s.heading)}</h3>` : ""}${s.text.split(/\n+/).map((p) => `<p>${esc(p)}</p>`).join("")}</section>`).join("")}</div></section>` : ""}
       ${tables ? `<section class="kbp-sec"><h2>Career stats<a href="https://www.espn.com/${sport}/player/stats/_/id/${esc(a.id)}" target="_blank" rel="noopener">ESPN ↗</a></h2>${catTabs}${tables}</section>` : ""}
-      ${games ? `<section class="kbp-sec"><h2>Recent games</h2><div class="kbp-tablewrap"><table><thead><tr><th>Date</th><th>Opp</th><th>Result</th>${glStats.labels.map((l) => `<th>${esc(l)}</th>`).join("")}</tr></thead><tbody>${games}</tbody></table></div></section>` : ""}
+      ${games ? `<section class="kbp-sec" id="kbp-games"><h2>Recent games</h2><div class="kbp-tablewrap"><table><thead><tr><th>Date</th><th>Opp</th><th>Result</th>${glStats.labels.map((l) => `<th>${esc(l)}</th>`).join("")}</tr></thead><tbody>${games}</tbody></table></div></section>` : ""}
       ${news.length ? `<section class="kbp-sec"><h2>In the news</h2><div class="kbp-news">${news.map((n) => `<a href="${esc(https(n.links.web.href))}" target="_blank" rel="noopener">${esc(n.headline)}<small>${esc(shortDate(n.published || n.lastModified))}</small></a>`).join("")}</div></section>` : ""}
       <div class="kbp-foot">Bio from Wikipedia. Stats, clips and news from ESPN.</div>`;
   }
