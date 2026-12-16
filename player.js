@@ -15,10 +15,10 @@
   const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))));
 
   const CSS = `
-  .kbp { position: fixed; inset: 0; z-index: 2147483000; isolation: isolate; background: #08090b; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; color: #fff;
+  .kbp { position: fixed; inset: 0; top: var(--kbp-top, 0px); z-index: 2147483000; isolation: isolate; background: #08090b; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; color: #fff;
     font-family: Inter, system-ui, sans-serif; opacity: 0; transform: translateY(24px); transition: opacity .3s, transform .4s cubic-bezier(.2,.8,.2,1); }
   .kbp.open { opacity: 1; transform: none; }
-  .kbp-x { all: unset; position: fixed; top: 14px; right: 16px; z-index: 3; cursor: pointer; width: 44px; height: 44px; border-radius: 50%;
+  .kbp-x { all: unset; position: fixed; top: calc(var(--kbp-top, 0px) + 14px); right: 16px; z-index: 3; cursor: pointer; width: 44px; height: 44px; border-radius: 50%;
     display: grid; place-items: center; font: 400 26px Inter; color: #fff; background: #15171bcc; border: 1px solid #2a2d33; backdrop-filter: blur(6px); }
   .kbp-x:hover { background: var(--kbp-team); }
   .kbp-x:focus-visible { outline: 2px solid #fff; }
@@ -132,9 +132,13 @@
   const EASE = "cubic-bezier(.2,.8,.2,1)";
   const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
   // A clip-path that matches an element's box on screen, so the profile can grow out of (and back into) a roster card.
+  // The site's top bar stays visible; the profile opens below it.
+  const barBottom = () => Math.max(0, document.querySelector(".bar")?.getBoundingClientRect().bottom || 0);
+  const fitBelowBar = () => root?.style.setProperty("--kbp-top", `${barBottom()}px`);
+  addEventListener("resize", fitBelowBar);
   const clipTo = (el) => {
     const r = el.getBoundingClientRect();
-    return `inset(${r.top}px ${innerWidth - r.right}px ${innerHeight - r.bottom}px ${r.left}px round 12px)`;
+    return `inset(${r.top - barBottom()}px ${innerWidth - r.right}px ${innerHeight - r.bottom}px ${r.left}px round 12px)`;
   };
   const onScreen = (el) => {
     if (!el?.isConnected) return false;
@@ -394,6 +398,7 @@
   // Shared on every page, so it can't wait for the first profile to open.
   const kbcStyle = document.createElement("style");
   kbcStyle.textContent = `
+  .bar { position: sticky; top: 0; z-index: 2147483001; background: var(--bg, #08090b); }
   .kbc { display: inline-flex; align-items: center; gap: 10px; margin: 4px 0 8px; padding: 6px 14px 6px 8px; border-radius: 10px;
     background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); max-width: 100%; }
   .kbc img { width: 28px; height: 28px; object-fit: contain; flex: none; }
@@ -417,6 +422,7 @@
     lastFocus = document.activeElement;
     fromEl = from || null;
     root.style.setProperty("--kbp-team", color || "#e4572e");
+    fitBelowBar();
     root.classList.remove("quiet");
     root.innerHTML = preview ? previewHTML(preview) : `<button class="kbp-x" aria-label="Close">×</button><div class="kbp-loading"><div class="kbp-spin"></div></div>`;
     resetInline();
