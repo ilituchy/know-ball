@@ -59,10 +59,24 @@
   svg.edges path.hot { stroke: var(--team); stroke-width: 2.5; }
 
   .node { position: absolute; transform: translateX(-50%); text-align: center; cursor: zoom-in; user-select: none; }
-  .node.root { width: 260px; }
   .node.root img { width: 96px; height: 96px; filter: drop-shadow(0 10px 30px color-mix(in srgb, var(--team) 60%, transparent)); }
   .node.root .t { font: 700 34px/1 Oswald; text-transform: uppercase; margin-top: 6px; }
   .node.root .s { color: var(--muted); font-size: 13px; margin-top: 6px; letter-spacing: .08em; }
+  .node.root { width: 420px; }
+  .node.root .rec { font: 600 15px Inter; color: var(--muted); margin-top: 6px; letter-spacing: .04em; }
+  .node.root .rec b { font: 700 26px Oswald; color: var(--ink); letter-spacing: .02em; }
+  .finish { display: inline-block; margin-top: 8px; padding: 6px 14px; border-radius: 999px; font: 700 14px Oswald; letter-spacing: .08em; text-transform: uppercase;
+    background: #1b1d22; border: 1px solid #2c2f36; color: #cfd2d7; }
+  .finish.champ { background: linear-gradient(135deg, #f2c94c, #b8862b); color: #1a1405; border: 0; font-size: 18px; padding: 8px 18px;
+    box-shadow: 0 0 0 1px #f2c94c, 0 10px 40px -8px #f2c94c; }
+  .finish.pennant { background: linear-gradient(135deg, #e9edf2, #8b95a3); color: #14171b; border: 0; }
+  .finish.none { color: var(--muted); }
+  .node.staff { transform: none; text-align: left; width: 250px; padding: 12px 14px; border-radius: 12px; background: var(--panel); border: 1px solid #2a2d33; cursor: default; }
+  .node.staff .h { font: 700 11px Inter; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+  .node.staff .row { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; color: var(--muted); padding: 4px 0; border-top: 1px solid #22252b; }
+  .node.staff .row b { color: var(--ink); font-weight: 600; text-align: right; }
+  .node.staff .row.hc b { font: 700 16px Oswald; text-transform: uppercase; letter-spacing: .02em; }
+  .world.far .node.staff, .world.far .node.root .finish:not(.champ):not(.pennant) { visibility: hidden; }
   .node.unit .pill { display: inline-block; padding: 10px 22px; border-radius: 14px; background: var(--team); font: 700 calc(20px * var(--lbl, 1)) Oswald;
     letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 10px 30px -10px var(--team); }
   .node.group .pill { display: inline-block; padding: 7px 14px; border-radius: 10px; background: #15171b; border: 1px solid var(--line);
@@ -89,6 +103,10 @@
   .avatar.mlb { background-size: 120%; background-position: center 18%; }
   .front .txt { min-width: 0; }
   .front .nm { font: 700 15px/1.1 Oswald; text-transform: uppercase; letter-spacing: .01em; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .tnav { color: var(--muted); font: 600 13px Inter; text-decoration: none; padding: 7px 12px; border-radius: 99px; border: 1px solid #23262c; white-space: nowrap; }
+  .tnav:hover { color: #fff; border-color: #3a3f47; }
+  @media (max-width: 760px) { .tnav { display: none; } }
+  .front .col .kbc { display: flex; max-width: 100%; } .front .col .kbc b { font: inherit; color: inherit; }
   .front .col { font: 600 13px/1.15 Oswald; text-transform: uppercase; letter-spacing: .03em; color: color-mix(in srgb, var(--team) 55%, #fff); margin-top: 3px;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .front .ps { font-size: 11px; color: var(--muted); margin-top: 3px; }
@@ -153,6 +171,7 @@
   <input id="find" type="search" placeholder="Find a player" aria-label="Find a player" autocomplete="off">
   <div class="spacer"></div>
   <div class="legend" id="legend"></div>
+  <a class="tnav" href="compare.html">Compare</a><a class="tnav" href="game-college.html">Play</a>
 </div>
 <div class="viewport" id="vp"><div class="world" id="world"></div></div>
 <div class="msg" id="msg"></div>
@@ -325,7 +344,7 @@ async function liveRoster(sport, teamId) {
       return {
         id: String(x.id), name: x.displayName || x.fullName, pos, jersey: x.jersey, group,
         headshot: x.headshot?.href, status: x._grp === "practiceSquad" ? "Practice squad" : inj || (x.status?.name !== "Active" ? x.status?.name : ""),
-        age: x.age, college: x.college?.name, exp: x.experience?.years,
+        age: x.age, college: x.college?.name, collegeId: x.college?.id, exp: x.experience?.years,
       };
     }).filter((p) => p.group),
   };
@@ -390,7 +409,7 @@ function build(players, statsById) {
 function layout(t) {
   const cols = (n) => (n > 16 ? 3 : n > 7 ? 2 : 1);
   const blockW = (n) => cols(n) * CARD_W + (cols(n) - 1) * GAP_X;
-  const Y = { root: 0, unit: 220, group: 330, cards: 420 };
+  const Y = { root: 0, unit: 300, group: 410, cards: 500 };
   let x = 0;
   for (const u of t.units) {
     u.x0 = x;
@@ -410,7 +429,7 @@ function layout(t) {
     u.cx = x + u.w / 2; u.y = Y.unit;
     x += u.w + 110;
   }
-  t.w = Math.max(x - 110, 300);
+  t.w = Math.max(x - 110, 820);
   t.cx = t.w / 2; t.y = Y.root;
   t.h = Math.max(...t.units.flatMap((u) => (u.players ? [u] : u.children).map((g) => g.bottom)), 600);
 
@@ -441,7 +460,7 @@ function cardHTML(p) {
         <div class="avatar${sport === "mlb" ? " mlb" : ""}" ${p.headshot ? `style="background-image:url('${esc(p.headshot)}')"` : ""}>${p.headshot ? "" : esc(initials)}</div>
         <div class="txt">
           <div class="nm">${esc(p.name)}</div>
-          ${college ? `<div class="col">${esc(college)}</div>` : ""}
+          ${college ? `<div class="col">${kbCollegeHTML({ id: p.collegeId || collegeIds[college], name: college }, "sm")}</div>` : ""}
           <div class="ps">${p.jersey ? `#${esc(p.jersey)} · ` : ""}${esc(p.pos)}${p.age ? ` · ${esc(p.age)}` : ""}</div>
           ${line ? `<div class="ln">${line}</div>` : ""}
           ${aw ? `<div class="aw">${esc(aw.label)}</div>` : ""}
@@ -450,6 +469,26 @@ function cardHTML(p) {
       </div>
     </div>
   </div>`;
+}
+
+/* ---------- Record, finish and staff (data/standings, built by knowball/standings.py) ---------- */
+const standings = {};
+function teamSeason() { return standings[state.sport]?.[state.season]?.[state.team] || null; }
+function teamSeasonHTML() {
+  const ts = teamSeason();
+  if (!ts) return "";
+  const done = state.season < state.current;
+  const f = ts.champ ? `<div class="finish champ">🏆 ${esc(ts.f.replace(/^Won /, ""))} champions</div>`
+    : ts.runnerup ? `<div class="finish pennant">★ ${esc(ts.won)} · ${esc(ts.f)}</div>`
+    : ts.f ? `<div class="finish">${esc(ts.f)}</div>`
+    : done ? `<div class="finish none">Missed playoffs</div>` : "";
+  return `<div class="rec"><b>${esc(ts.r)}</b>${done ? "" : " so far"}</div>${f}`;
+}
+function staffHTML(t) {
+  const rows = teamSeason()?.staff;
+  if (!rows?.length) return "";
+  return `<div class="node staff" style="left:${t.cx + 330}px;top:${t.y + 40}px"><div class="h">Coaching staff</div>
+    ${rows.map(([role, name]) => `<div class="row${/coach|manager$/i.test(role) && !/general/i.test(role) ? " hc" : ""}"><span>${esc(role)}</span><b>${esc(name)}</b></div>`).join("")}</div>`;
 }
 
 /* ---------- Awards ----------
@@ -485,9 +524,11 @@ async function awardsFor(sport, id) {
 // A card shows only what the player earned in the season on screen: awards from ESPN, and
 // stat titles from data/leaders (built by knowball/leaders.py). The profile lists everything.
 const leaders = {}, colleges = {};
+let collegeIds = {};
 async function loadSportData(sport) {
   const get = async (path) => { try { const r = await fetch(path); return r.ok ? r.json() : {}; } catch { return {}; } };
-  if (!leaders[sport]) [leaders[sport], colleges[sport]] = await Promise.all([get(`data/leaders/${sport}.json`), get(`data/colleges/${sport}.json`)]);
+  if (!leaders[sport]) [leaders[sport], colleges[sport], standings[sport], collegeIds] = await Promise.all(
+    [get(`data/leaders/${sport}.json`), get(`data/colleges/${sport}.json`), get(`data/standings/${sport}.json?d=${new Date().toISOString().slice(0, 10)}`), kbCollegeIds()]);
 }
 
 function honors(id) {
@@ -555,9 +596,10 @@ function draw() {
   };
   let html = `<div class="node root" data-fit="root" style="left:${t.cx}px;top:${t.y}px">
     ${team.logo ? `<img src="${esc(team.logo)}" alt="">` : ""}<div class="t">${esc(team.name)}</div>
-    <div class="s">${esc(seasonName(state.sport, state.season))} roster · ${t.units.reduce((n, u) => n + count(u), 0)} players</div></div>`;
+    ${teamSeasonHTML()}
+    <div class="s">${esc(seasonName(state.sport, state.season))} roster · ${t.units.reduce((n, u) => n + count(u), 0)} players</div></div>${staffHTML(t)}`;
   t.units.forEach((u, ui) => {
-    curve(t.cx, 168, u.cx, u.y, true);
+    curve(t.cx, 246, u.cx, u.y, true);
     html += `<div class="node unit" data-fit="u${ui}" style="left:${u.cx}px;top:${u.y}px"><span class="pill">${esc(u.label)}<span class="count">${count(u)}</span></span></div>`;
     if (u.players) {
       for (const p of u.players) curve(u.cx, u.y + 48, p.x + CARD_W / 2, p.y, false);
@@ -606,14 +648,26 @@ function zoomAt(px, py, factor, animate) {
   view.k = k;
   apply(animate);
 }
-function fitBox(x0, y0, x1, y1, animate = true, maxK = 1.4) {
+function fitBox(x0, y0, x1, y1, animate = true, maxK = 1.4, minK = 0) {
   const vp = $("vp").getBoundingClientRect();
   const pad = 40;
-  const k = Math.min((vp.width - pad * 2) / (x1 - x0), (vp.height - pad * 2) / (y1 - y0), maxK);
+  const k = Math.max(minK, Math.min((vp.width - pad * 2) / (x1 - x0), (vp.height - pad * 2) / (y1 - y0), maxK));
   view.k = k;
   view.x = (vp.width - (x1 - x0) * k) / 2 - x0 * k;
   view.y = pad - y0 * k;
   apply(animate);
+}
+// Open close enough to read names: the whole tree if it fits at that zoom, otherwise the top of it,
+// centered, with the rest a drag or pinch away.
+function startView() {
+  const vp = $("vp").getBoundingClientRect();
+  const READABLE = 0.62;
+  const whole = Math.min((vp.width - 80) / (tree.w + 120), (vp.height - 80) / (tree.h + 40));
+  if (whole >= READABLE) return fitNode("root");
+  view.k = Math.min(READABLE, 1);
+  view.x = vp.width / 2 - (tree.w / 2) * view.k;
+  view.y = 40 + 20 * view.k;
+  apply(false);
 }
 function fitNode(key) {
   const t = tree;
@@ -747,7 +801,7 @@ async function load({ focus } = {}) {
     layout(tree);
     draw();
     // On a phone the whole tree is too small to read, so open on the first unit.
-    fitNode(innerWidth < 700 && tree.units.length > 1 ? "u0" : "root");
+    startView();
     apply(false);
     if (focus) setTimeout(() => focusCard(focus, true), 300);
     loadAwards(id);

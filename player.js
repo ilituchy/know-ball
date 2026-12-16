@@ -52,8 +52,6 @@
   .kbp-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
   .kbp-pills span { background: #15171b; border: 1px solid #23262c; border-radius: 99px; padding: 6px 12px; font-size: 13px; color: #d3d6db; }
   .kbp-pills span b { color: #8a8f98; font-weight: 500; margin-right: 6px; }
-  .kbp-college { font: 700 clamp(20px, 2.4vw, 28px)/1.1 Oswald; text-transform: uppercase; letter-spacing: .04em; color: color-mix(in srgb, var(--kbp-team) 50%, #fff); margin: 2px 0 6px; }
-  .kbp-college::before { content: "College · "; font: 600 11px Inter; letter-spacing: .16em; color: #8a8f98; vertical-align: middle; }
   .kbp-pills.titles span { border-color: color-mix(in srgb, #ff7a3d 45%, #23262c); color: #ffc3a3; }
   .kbp-pills.titles span::before { content: "▲ "; color: #ff7a3d; }
   .kbp-pills.titles span b { color: #b98a73; font-weight: 500; margin: 0 0 0 4px; }
@@ -307,7 +305,7 @@
         <div class="kbp-info">
           <div class="kbp-kicker">${logo ? `<img src="${esc(logo)}" alt="">` : ""}${esc(sport.toUpperCase())}${team?.displayName || a.team?.displayName ? ` · ${esc(team?.displayName || a.team?.displayName)}` : ""}</div>
           <h1><span class="first">${esc(first)}</span><span>${esc(rest.join(" "))}</span></h1>
-          ${a.college?.name ? `<div class="kbp-college">${esc(a.college.name)}</div>` : ""}
+          ${a.college?.name ? window.kbCollegeHTML(a.college) : ""}
           <div class="kbp-meta">${esc(a.position?.displayName || "")}${a.jersey ? ` · #${esc(a.jersey)}` : ""}</div>
           ${lede ? `<p class="kbp-lede">${esc(lede)}</p>` : `<div style="height:20px"></div>`}
           ${splitTabs}${splitBlocks}
@@ -317,6 +315,7 @@
           <div class="kbp-cta">
             <a href="#kbp-video">▶ Highlights</a>
             ${wiki ? `<a class="ghost" href="#kbp-story">Their story</a>` : ""}
+            <a class="ghost" href="compare.html?a=${sport}-${esc(a.id)}">⇄ Compare</a>
             ${team?.abbreviation && !location.pathname.endsWith("roster.html") ? `<a class="ghost" href="roster.html?league=${sport}&team=${esc(team.abbreviation.toLowerCase())}&player=${esc(a.id)}">See the ${esc(team.name || team.displayName)} roster</a>` : ""}
             <a class="ghost" href="${REF[sport]}${encodeURIComponent(name)}" target="_blank" rel="noopener">Sports-Reference</a>
           </div>
@@ -342,6 +341,28 @@
         <div class="kbp-info"><h1><span class="first">${esc(first)}</span><span>${esc(rest.join(" "))}</span></h1><div class="kbp-spin" style="margin-top:28px"></div></div>
       </section>`;
   }
+
+  // Shared on every page, so it can't wait for the first profile to open.
+  const kbcStyle = document.createElement("style");
+  kbcStyle.textContent = `
+  .kbc { display: inline-flex; align-items: center; gap: 12px; margin: 4px 0 8px; padding: 8px 16px 8px 8px; border-radius: 14px;
+    background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); max-width: 100%; }
+  .kbc img { width: 44px; height: 44px; object-fit: contain; flex: none; background: rgba(255,255,255,.06); border-radius: 10px; padding: 4px; }
+  .kbc small { display: block; font: 600 10px Inter; letter-spacing: .18em; text-transform: uppercase; color: #8a8f98; }
+  .kbc b { display: block; font: 700 26px/1.05 Oswald; text-transform: uppercase; letter-spacing: .03em; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kbc.sm { padding: 0; background: none; border: 0; gap: 6px; margin: 0; }
+  .kbc.sm img { width: 18px; height: 18px; padding: 0; background: none; }
+  .kbc.sm small { display: none; }
+  .kbc.sm b { font-size: inherit; }
+`;
+  document.head.appendChild(kbcStyle);
+
+  // College as a title: ESPN's NCAA logo (same id as its college record) and the name in big type.
+  window.kbCollegeLogo = (id) => (id ? `https://a.espncdn.com/i/teamlogos/ncaa/500/${encodeURIComponent(id)}.png` : "");
+  window.kbCollegeHTML = (c, cls = "") => `<div class="kbc ${cls}">${c.id ? `<img src="${esc(window.kbCollegeLogo(c.id))}" alt="" loading="lazy" onerror="this.remove()">` : ""}<div><small>College</small><b>${esc(c.name)}</b></div></div>`;
+  let collegeIds;
+  window.kbCollegeIds = () => (collegeIds ||= fetch(new URL("data/colleges/_names.json", document.querySelector('script[src$="player.js"]').src))
+    .then((r) => r.json()).then((m) => { const out = {}; for (const [id, n] of Object.entries(m)) if (n && !out[n]) out[n] = id; return out; }).catch(() => ({})));
 
   window.kbOpenPlayer = async function ({ sport, id, videos, color, from, preview }) {
     ensure();

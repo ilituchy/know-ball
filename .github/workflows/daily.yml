@@ -37,6 +37,7 @@ jobs:
         run: |
           python -m knowball.colleges --sport ${{ matrix.sport }}
           python -m knowball.leaders
+          python -m knowball.standings --sport ${{ matrix.sport }} --current
         continue-on-error: true
       - name: Commit today's player
         run: |

@@ -77,8 +77,14 @@ The page reads a few files built from ESPN, so it never pulls ESPN's 14 MB seaso
 - `data/seasons/<sport>/<season>.json`: every player's teams and stat totals for a season (`python -m knowball.seasons`). MLB merges ESPN's separate batting and pitching lists.
 - `data/leaders/<sport>.json`: each season's stat leaders, such as "AL ERA leader" (`python -m knowball.leaders`). NBA per-game titles need 70% of games; MLB rate titles need 2.7 at-bats or 1 inning per team game.
 - `data/colleges/<sport>.json`: each player's college (`python -m knowball.colleges`, which only looks up new players).
+- `data/standings/<sport>.json`: each team-season's record, playoff finish and head coach and GM (`python -m knowball.standings`). Records come from ESPN's standings. The finish is the round of the team's last playoff game, from ESPN's daily scoreboards, or from the Wikipedia season article for NFL seasons before 2000. Coaches come from the Wikipedia season article's infobox.
 
 The daily workflow refreshes the current season and all three files. A card turns gold, silver or orange only for what the player won in the season on screen: gold for MVP-level awards, silver for other major awards, orange for stat titles. The profile lists all of them.
+
+## Compare and games
+
+- `compare.html?a=nba-3975&b=nba-1966` puts two players side by side: bio, college, honors and career numbers, with the better number marked. Every profile has a Compare button that opens it with that player filled in.
+- `game-college.html`, `game-who.html` and `game-leader.html` are three fill-in-the-blank games (`games.js`), built from the season, college and leader files. Everyone gets the same five rounds each day, and New set deals a random five.
 
 ## Logo
 

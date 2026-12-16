@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Know Ball · Campus Call</title>
+<meta name="description" content="Fill in where they played college ball. Five rounds a day.">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#08090b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Know Ball">
+<meta property="og:title" content="Know Ball · Campus Call">
+<meta property="og:description" content="Fill in where they played college ball. Five rounds a day.">
+<meta property="og:url" content="https://knowball.wiki/game-college.html">
+<meta property="og:image" content="https://knowball.wiki/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://knowball.wiki/assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="games.css">
+</head>
+<body>
+<div class="bar">
+  <a class="logo" href="./"><img src="assets/logo-full-small.svg" alt="Know Ball"></a>
+  <div class="navs"><a class="nav" href="game-college.html" aria-current="page">Campus Call</a><a class="nav" href="game-who.html">Who's That</a><a class="nav" href="game-leader.html">Stat Title</a><a class="nav" href="roster.html">Rosters</a></div>
+</div>
+<main>
+  <div class="head">
+    <div class="kick">Fill in the blank · Five a day</div>
+    <h1>Campus Call</h1>
+    <p>Fill in where they played college ball. Three tries each, and a new clue after every miss.</p>
+    <div id="leagues"><button data-l="nba">NBA</button><button data-l="nfl">NFL</button><button data-l="mlb">MLB</button></div>
+  </div>
+  <div id="game"></div>
+</main>
+<script src="kb.js"></script>
+<script src="player.js"></script>
+<script src="games.js"></script>
+<script>kbGame({ mode: "college" });</script>
+</body>
+</html>

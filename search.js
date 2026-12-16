@@ -18,7 +18,7 @@
   .kbs-item .lg { margin-left: auto; font: 700 10px Inter, sans-serif; letter-spacing: .1em; color: #c9ccd2; border: 1px solid #2d3138; border-radius: 99px; padding: 3px 8px; }
   .kbs-note { padding: 12px; font: 13px Inter, sans-serif; color: #8a8f98; }`;
 
-  window.kbSearch = function (input) {
+  window.kbSearch = function (input, opts = {}) {
     if (!document.getElementById("kbs-css")) {
       const st = document.createElement("style");
       st.id = "kbs-css"; st.textContent = CSS;
@@ -73,6 +73,7 @@
       if (!r) return;
       show(false);
       input.blur();
+      if (opts.onPick) { input.value = ""; return opts.onPick(r); }
       kbOpenPlayer({ sport: r.sport, id: r.id, preview: { name: r.name, headshot: r.img } });
     }
 

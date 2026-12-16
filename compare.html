@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Know Ball · Compare</title>
+<meta name="description" content="Put any two NBA, NFL or MLB players side by side: bio, college, honors and career numbers.">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#08090b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Know Ball">
+<meta property="og:title" content="Know Ball · Compare">
+<meta property="og:description" content="Put any two NBA, NFL or MLB players side by side.">
+<meta property="og:url" content="https://knowball.wiki/compare.html">
+<meta property="og:image" content="https://knowball.wiki/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://knowball.wiki/assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #08090b; --ink: #fff; --muted: #8a8f98; --line: #1c1f24; --panel: #0e1013; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; }
+  .bar { display: flex; align-items: center; gap: 14px; padding: 14px 20px; border-bottom: 1px solid var(--line); }
+  .logo { display: block; line-height: 0; } .logo img { height: 30px; }
+  .bar h1 { font: 700 13px Inter; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin: 0 auto 0 0; }
+  .nav { color: var(--muted); font: 600 13px Inter; text-decoration: none; padding: 7px 14px; border-radius: 99px; border: 1px solid #23262c; }
+  .nav:hover { color: #fff; border-color: #3a3f47; }
+  .search { width: 100%; background: #15171b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238a8f98' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 4 4'/%3E%3C/svg%3E") 12px center no-repeat;
+    border: 1px solid #23262c; border-radius: 99px; padding: 10px 14px 10px 36px; color: #fff; font: 500 14px Inter; outline: none; }
+  .search:focus { border-color: #ff5a1f; }
+
+  main { max-width: 1180px; margin: 0 auto; padding: 22px 20px 60px; }
+  .heads { display: grid; grid-template-columns: 1fr 64px 1fr; gap: 14px; align-items: stretch; }
+  .vs { align-self: center; text-align: center; font: 700 30px Oswald; color: #3a3f47; }
+  .side { --team: #e4572e; position: relative; border-radius: 20px; overflow: hidden; isolation: isolate; background: var(--panel); border: 1px solid #1f2227; padding: 18px; min-height: 380px; display: flex; flex-direction: column; }
+  .side .glow { position: absolute; inset: 0; z-index: -1; background: radial-gradient(120% 70% at 50% 100%, color-mix(in srgb, var(--team) 55%, transparent), transparent 70%); opacity: .7; }
+  .side.b { text-align: right; }
+  .who { display: flex; gap: 16px; align-items: flex-end; margin-top: 16px; flex: 1; }
+  .side.b .who { flex-direction: row-reverse; }
+  .who .ph { width: 42%; max-width: 220px; aspect-ratio: 1; flex: none; background: center bottom / contain no-repeat; filter: drop-shadow(0 18px 24px rgba(0,0,0,.6)); }
+  .who .ph.portrait { background-size: cover; background-position: center 25%; border-radius: 14px; aspect-ratio: 3/4; }
+  .who h2 { font: 700 clamp(30px, 3.6vw, 50px)/.92 Oswald; text-transform: uppercase; margin: 0 0 8px; }
+  .who h2 span { display: block; } .who h2 .first { color: transparent; -webkit-text-stroke: 1.3px rgba(255,255,255,.85); }
+  .team { display: flex; align-items: center; gap: 8px; font: 600 11px Inter; letter-spacing: .14em; text-transform: uppercase; color: #c9ccd2; margin-bottom: 10px; }
+  .side.b .team { justify-content: flex-end; }
+  .team img { width: 26px; height: 26px; }
+  .team .lg { background: var(--team); color: #fff; padding: 3px 8px; border-radius: 99px; }
+  .who .kbc { text-align: left; }
+  .empty { flex: 1; display: grid; place-items: center; color: var(--muted); font-size: 14px; text-align: center; }
+  .open { margin-top: 12px; background: none; border: 1px solid #2d3138; color: #fff; font: 600 13px Inter; padding: 8px 12px; border-radius: 10px; cursor: pointer; }
+
+  .sec { margin-top: 26px; }
+  .sec h3 { font: 700 12px Inter; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; text-align: center; }
+  .rows { background: var(--panel); border: 1px solid #1f2227; border-radius: 16px; overflow: hidden; }
+  .r { display: grid; grid-template-columns: 1fr 150px 1fr; align-items: center; padding: 9px 16px; border-top: 1px solid #191b20; font-variant-numeric: tabular-nums; }
+  .r:first-child { border-top: 0; }
+  .r .l { text-align: center; font: 600 11px Inter; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .r .v { position: relative; font: 600 17px Oswald; letter-spacing: .02em; }
+  .r .v.a { text-align: right; padding-right: 12px; } .r .v.b { padding-left: 12px; }
+  .r .v i { position: absolute; top: 50%; height: 6px; margin-top: -3px; border-radius: 3px; background: #2a2d33; }
+  .r .v.a i { right: calc(100% - 0px); } .r .v.b i { left: 100%; }
+  .r .v:not(.win) { color: #9aa0a8; }
+  .r .v.win { color: var(--c); filter: brightness(1.35) saturate(1.2); }
+  .r .v.win::before { content: "▲"; font-size: 10px; margin: 0 6px; vertical-align: 3px; }
+  .r .v.a.win::before { content: ""; } .r .v.a.win::after { content: "▲"; font-size: 10px; margin: 0 6px; vertical-align: 3px; }
+  .bars { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 4px; grid-column: 1 / -1; }
+  .bars span { height: 4px; border-radius: 2px; background: #22252b; position: relative; overflow: hidden; }
+  .bars span b { position: absolute; top: 0; bottom: 0; background: var(--c); border-radius: 2px; transition: width .8s cubic-bezier(.2,.8,.2,1); }
+  .bars span:first-child b { right: 0; } .bars span:last-child b { left: 0; }
+  .pills { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .pills > div { display: flex; flex-wrap: wrap; gap: 6px; align-content: flex-start; background: var(--panel); border: 1px solid #1f2227; border-radius: 16px; padding: 14px; min-height: 60px; }
+  .pills > div:last-child { justify-content: flex-end; }
+  .pills span { font: 600 12px Inter; padding: 6px 10px; border-radius: 99px; background: #15171b; border: 1px solid #2a2d33; color: #d9dce1; }
+  .pills span.t { border-color: color-mix(in srgb, #ff7a3d 45%, #23262c); color: #ffc3a3; }
+  .pills em { color: var(--muted); font-style: normal; font-size: 13px; }
+  .note { text-align: center; color: var(--muted); font-size: 14px; margin: 24px 0 0; }
+  .tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .tabs button { background: #15171b; border: 1px solid #2a2d33; color: var(--muted); font: 600 12px Inter; padding: 7px 12px; border-radius: 99px; cursor: pointer; }
+  .tabs button[aria-pressed="true"] { color: #fff; border-color: #ff5a1f; }
+  .spin { width: 26px; height: 26px; border: 3px solid #2a2d33; border-top-color: #ff5a1f; border-radius: 50%; animation: s 1s linear infinite; margin: auto; }
+  @keyframes s { to { transform: rotate(360deg); } }
+  @media (max-width: 760px) {
+    .heads { grid-template-columns: 1fr 1fr; } .vs { display: none; }
+    .side { min-height: 300px; padding: 12px; } .who { flex-direction: column !important; align-items: stretch; } .who .ph { width: 100%; max-width: none; }
+    .who h2 { font-size: 26px; } .r { grid-template-columns: 1fr 96px 1fr; padding: 8px 10px; } .r .v { font-size: 15px; }
+    .bar h1 { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="logo" href="./"><img src="assets/logo-full-small.svg" alt="Know Ball"></a>
+  <h1>Compare</h1>
+  <a class="nav" href="roster.html">Rosters</a>
+</div>
+<main>
+  <div class="heads">
+    <section class="side a" data-slot="a"></section>
+    <div class="vs">VS</div>
+    <section class="side b" data-slot="b"></section>
+  </div>
+  <div id="body"></div>
+</main>
+<script src="kb.js"></script>
+<script src="player.js"></script>
+<script src="search.js"></script>
+<script src="compare.js"></script>
+</body>
+</html>

@@ -38,6 +38,7 @@
   .date { color: var(--muted); font-size: 13px; margin-right: auto; }
   .nav { color: var(--muted); font: 600 13px Inter; text-decoration: none; padding: 7px 14px; border-radius: 99px; border: 1px solid #23262c; margin-left: auto; }
   .date + .nav { margin-left: 0; }
+  .nav + .nav { margin-left: 0; }
   .search { width: 260px; background: #15171b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238a8f98' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 4 4'/%3E%3C/svg%3E") 12px center no-repeat;
     border: 1px solid #23262c; border-radius: 99px; padding: 9px 14px 9px 36px; color: #fff; font: 500 14px Inter; outline: none; }
   .search:focus { border-color: #ff5a1f; }
@@ -64,6 +65,8 @@
   .panel h2 span { display: block; }
   .panel h2 .first { color: transparent; -webkit-text-stroke: 1.4px rgba(255,255,255,.85); }
   .meta { color: #c9ccd2; font-size: 14px; }
+  .col { min-height: 0; margin-top: 10px; }
+  .col .kbc { margin: 0; }
   .lede { color: #aeb3ba; font-size: 14px; line-height: 1.55; margin: 12px 0 0; max-width: 46ch; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .photo { position: relative; flex: 1; min-height: 220px; display: flex; align-items: flex-end; justify-content: center; }
   .photo img { width: min(100%, 460px); max-height: 100%; object-fit: contain; object-position: bottom; display: block; filter: drop-shadow(0 24px 30px rgba(0,0,0,.6));
@@ -98,6 +101,8 @@
   <div class="date" id="date"></div>
   <input id="q" class="search" type="search" placeholder="Search any player" aria-label="Search any NBA, NFL or MLB player">
   <a class="nav" href="roster.html">Rosters</a>
+  <a class="nav" href="compare.html">Compare</a>
+  <a class="nav" href="game-college.html">Play</a>
 </div>
 <div class="row" id="row">
   <div class="panel skeleton"></div><div class="panel skeleton"></div><div class="panel skeleton"></div>
@@ -134,6 +139,7 @@
         <div class="kicker">${d.team.logo ? `<img src="${kbEsc(d.team.logo)}" alt="">` : ""}${kbEsc(d.team.name)}<span class="lg">${kbEsc(d.league)}</span></div>
         <h2><span class="first">${kbEsc(first)}</span><span>${kbEsc(rest.join(" "))}</span></h2>
         <div class="meta">${kbEsc(p.position)}${p.jersey ? ` · ${kbEsc(p.jersey)}` : ""}</div>
+        <div class="col" data-sport="${kbEsc(d.sport)}" data-id="${kbEsc(p.id)}"></div>
         <p class="lede">${kbEsc(kbBlurb(d, 220))}</p>
       </div>
       <div class="photo">${p.headshot ? `<img class="${portrait ? "portrait" : ""}" src="${kbEsc(p.headshot)}" alt="">` : ""}</div>
@@ -146,6 +152,14 @@
     const row = document.getElementById("row");
     row.innerHTML = pages.length ? pages.map(panel).join("") : `<p class="empty">Today's players aren't in yet. Check back soon.</p>`;
     row.querySelectorAll(".stat b").forEach(countUp);
+    row.querySelectorAll(".col[data-id]").forEach(async (el) => {
+      const path = { nba: "basketball/nba", nfl: "football/nfl", mlb: "baseball/mlb" }[el.dataset.sport];
+      try {
+        const r = await fetch(`https://site.web.api.espn.com/apis/common/v3/sports/${path}/athletes/${el.dataset.id}`);
+        const c = (await r.json()).athlete?.college;
+        if (c?.name) el.innerHTML = kbCollegeHTML(c);
+      } catch {}
+    });
   }
 
   document.getElementById("row").addEventListener("click", (e) => {
