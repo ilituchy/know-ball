@@ -218,11 +218,16 @@
     const q = encodeURIComponent(`${name} ${WIKI_WORD[sport]}`);
     const s = await get(`https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${q}&srlimit=5&format=json&origin=*`);
     const last = plain(name.split(" ").filter((w) => !/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop() || "");
-    const hit = (s.query?.search || []).find((r) => plain(r.title).includes(last));
+    const titles = (s.query?.search || []).map((r) => r.title).filter((t) => plain(t).includes(last));
+    if (!titles.length) return null;
+    // Skip "may refer to" pages (Josh Johnson, Joshua Johnson…) and take the first real article, in search order.
+    const props = await get(`https://en.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=disambiguation&format=json&origin=*&titles=${encodeURIComponent(titles.join("|"))}`);
+    const disamb = new Set(Object.values(props.query?.pages || {}).filter((p) => p.pageprops && "disambiguation" in p.pageprops).map((p) => p.title));
+    const hit = titles.find((t) => !disamb.has(t));
     if (!hit) return null;
-    const d = await get(`https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=wiki&redirects=1&format=json&origin=*&titles=${encodeURIComponent(hit.title)}`);
+    const d = await get(`https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=wiki&redirects=1&format=json&origin=*&titles=${encodeURIComponent(hit)}`);
     const page = Object.values(d.query?.pages || {})[0];
-    if (!page?.extract) return null;
+    if (!page?.extract || /\bmay (also )?refer to\b/i.test(page.extract.slice(0, 300))) return null;
     const parts = page.extract.split(/\n(={2,})\s*(.+?)\s*\1\n/);
     const sections = [{ heading: "", text: parts[0].trim() }];
     for (let i = 1; i < parts.length; i += 3) sections.push({ heading: parts[i + 1], level: parts[i].length, text: (parts[i + 2] || "").trim() });
