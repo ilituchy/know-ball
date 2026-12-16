@@ -1,7 +1,7 @@
 // Fill-in-the-blank game: kbGame() deals five cards, each one of three kinds:
-//   college  "Campus Call": a player and team, you fill in where they went to college.
-//   who      "Who's That": team, season, position, college and a stat line; the photo starts blurred.
-//   leader   "Stat Title": "____ was the 2018 AL HR leader."
+//   college  a player and team, you fill in where they went to college.
+//   who      team, season, position, college and a stat line; the photo starts blurred.
+//   leader   "____ was the 2018 AL HR leader."
 // Everyone gets the same five cards each day; "New set" deals a fresh random five.
 (() => {
   const NAMES = { college: "Name the college", who: "Name the player", leader: "Name the stat leader" };
