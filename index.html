@@ -30,9 +30,6 @@
   html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; }
   body { min-height: 100vh; display: flex; flex-direction: column; }
   .bar { display: flex; align-items: center; gap: 14px; padding: 14px 20px; border-bottom: 1px solid var(--line); }
-  .live { display: flex; align-items: center; gap: 7px; font: 700 12px Inter; letter-spacing: .14em; color: #ff3b3b; text-transform: uppercase; }
-  .live::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #ff3b3b; animation: blink 1.4s infinite; }
-  @keyframes blink { 50% { opacity: .2; } }
   .logo { display: block; line-height: 0; }
   .logo img { height: 30px; }
   .date { color: var(--muted); font-size: 13px; margin-right: auto; }
@@ -96,7 +93,6 @@
 </head>
 <body>
 <div class="bar">
-  <div class="live">Today</div>
   <a class="logo" href="./"><img src="assets/logo-full-small.svg" alt="Know Ball"></a>
   <div class="date" id="date"></div>
   <input id="q" class="search" type="search" placeholder="Search any player" aria-label="Search any NBA, NFL or MLB player">
@@ -110,6 +106,7 @@
 <script src="kb.js"></script>
 <script src="player.js"></script>
 <script src="search.js"></script>
+<script src="ticker.js"></script>
 <script>
   let pages = [];
   document.getElementById("date").textContent = new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric", timeZone: "America/New_York" });
