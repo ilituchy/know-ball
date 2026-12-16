@@ -71,11 +71,12 @@
     box-shadow: 0 0 0 1px #f2c94c, 0 10px 40px -8px #f2c94c; }
   .finish.pennant { background: linear-gradient(135deg, #e9edf2, #8b95a3); color: #14171b; border: 0; }
   .finish.none { color: var(--muted); }
-  .node.staff { transform: none; text-align: left; width: 250px; padding: 12px 14px; border-radius: 12px; background: var(--panel); border: 1px solid #2a2d33; cursor: default; }
-  .node.staff .h { font: 700 11px Inter; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-  .node.staff .row { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; color: var(--muted); padding: 4px 0; border-top: 1px solid #22252b; }
-  .node.staff .row b { color: var(--ink); font-weight: 600; text-align: right; }
-  .node.staff .row.hc b { font: 700 16px Oswald; text-transform: uppercase; letter-spacing: .02em; }
+  .node.staff { transform: none; text-align: left; padding: 0; background: none; border: 0; cursor: default; font: 700 11px Inter; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  a.scard { text-decoration: none; color: inherit; }
+  .scard .front::before { background: #6d727a; }
+  .scard.hc .front::before { background: var(--team); }
+  .scard .rl { font: 600 12px/1.15 Oswald; text-transform: uppercase; letter-spacing: .03em; color: color-mix(in srgb, var(--team) 55%, #fff); margin-top: 3px; }
+  .scard .avatar { background-position: center 18%; }
   .world.far .node.staff, .world.far .node.root .finish:not(.champ):not(.pennant) { visibility: hidden; }
   .node.unit .pill { display: inline-block; padding: 10px 22px; border-radius: 14px; background: var(--team); font: 700 calc(20px * var(--lbl, 1)) Oswald;
     letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 10px 30px -10px var(--team); }
@@ -484,11 +485,57 @@ function teamSeasonHTML() {
     : done ? `<div class="finish none">Missed playoffs</div>` : "";
   return `<div class="rec"><b>${esc(ts.r)}</b>${done ? "" : " so far"}</div>${f}`;
 }
+// Staff get cards like players: photo from Wikipedia, name, role. Clicking opens their Wikipedia page.
 function staffHTML(t) {
   const rows = teamSeason()?.staff;
   if (!rows?.length) return "";
-  return `<div class="node staff" style="left:${t.cx + 330}px;top:${t.y + 40}px"><div class="h">Coaching staff</div>
-    ${rows.map(([role, name]) => `<div class="row${/coach|manager$/i.test(role) && !/general/i.test(role) ? " hc" : ""}"><span>${esc(role)}</span><b>${esc(name)}</b></div>`).join("")}</div>`;
+  const yr = seasonName(state.sport, state.season);
+  return `<div class="node staff" style="left:${t.cx + 330}px;top:${t.y + 6}px">Coaching staff</div>` + rows.map(([role, name], i) => {
+    const head = /coach|manager$/i.test(role) && !/general/i.test(role);
+    const initials = name.split(" ").map((w) => w[0]).slice(0, 2).join("");
+    return `<a class="card scard${head ? " hc" : ""}" href="https://en.wikipedia.org/wiki/${encodeURIComponent(name.replace(/ /g, "_"))}" target="_blank" rel="noopener"
+        style="left:${t.cx + 330 + i * (CARD_W + 14)}px;top:${t.y + 32}px" aria-label="${esc(name)}, ${esc(role)}">
+      <div class="in"><div class="face front">
+        <div class="avatar" data-staff="${esc(name)}">${esc(initials)}</div>
+        <div class="txt"><div class="nm">${esc(name)}</div><div class="rl">${esc(role)}</div><div class="ps">${esc(yr)}</div></div>
+      </div></div></a>`;
+  }).join("");
+}
+// Wikipedia lead images for staff, fetched once per name.
+const staffPics = {};
+const SPORT_WORD = { nba: "basketball", nfl: "American football", mlb: "baseball" };
+async function lookupPics(titles) {
+  const out = {};
+  try {
+    const r = await fetch(`https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&origin=*&redirects=1&prop=pageimages|pageprops&piprop=thumbnail&pithumbsize=240&titles=${encodeURIComponent(titles.join("|"))}`).then((x) => x.json());
+    const back = {};
+    for (const m of [...(r.query?.normalized || []), ...(r.query?.redirects || [])]) back[m.to] = back[m.from] || m.from;
+    for (const pg of r.query?.pages || []) {
+      if (pg.missing || (pg.pageprops && "disambiguation" in pg.pageprops)) continue;
+      out[back[pg.title] || pg.title] = { src: pg.thumbnail?.source || null, title: pg.title };
+    }
+  } catch {}
+  return out;
+}
+async function fillStaffPhotos() {
+  const els = [...document.querySelectorAll("[data-staff]")];
+  const want = [...new Set(els.map((e) => e.dataset.staff))].filter((n) => !(n in staffPics));
+  if (want.length) {
+    // Plain name first; names shared with someone else get a second try with the sport, e.g. "Andrew Berry (American football)".
+    const hit = await lookupPics(want);
+    const miss = want.filter((n) => !hit[n]);
+    const word = SPORT_WORD[state.sport];
+    if (miss.length) {
+      const alt = await lookupPics(miss.flatMap((n) => [`${n} (${word})`, `${n} (${word} executive)`, `${n} (${word} coach)`]));
+      for (const n of miss) hit[n] = alt[`${n} (${word})`] || alt[`${n} (${word} executive)`] || alt[`${n} (${word} coach)`];
+    }
+    want.forEach((n) => { staffPics[n] = hit[n] || null; });
+  }
+  els.forEach((e) => {
+    const pic = staffPics[e.dataset.staff];
+    if (pic?.src) { e.style.backgroundImage = `url('${pic.src}')`; e.textContent = ""; }
+    if (pic?.title) e.closest("a").href = `https://en.wikipedia.org/wiki/${encodeURIComponent(pic.title.replace(/ /g, "_"))}`;
+  });
 }
 
 /* ---------- Awards ----------
@@ -619,6 +666,7 @@ function draw() {
   });
   $("world").innerHTML = `<svg class="edges" width="${t.w}" height="${t.h}">${edges.join("")}</svg>${html}`;
   $("world").style.width = `${t.w}px`;
+  fillStaffPhotos();
   $("world").style.height = `${t.h}px`;
 
   const all = t.units.flatMap((u) => u.players || u.children.flatMap((g) => g.players));
