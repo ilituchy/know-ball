@@ -137,7 +137,7 @@
     const ca = cats(a), cb = cats(b);
     const names = Object.keys(ca).filter((n) => cb[n]);
     const controls = `<div class="pickers">${picker("a", a)}<span class="vs2">vs</span>${picker("b", b)}</div>`;
-    if (!names.length) return `${controls}<p class="note">These two have no stat category in common (a pitcher and a hitter, say). Switch to Bio &amp; honors.</p>`;
+    if (!names.length) return `${controls}${shared(a, b)}`;
     if (!names.includes(view.cat)) view.cat = names[0];
     const n = view.cat, x = ca[n], y = cb[n];
     const lx = line(x, view.season.a), ly = line(y, view.season.b);
@@ -151,6 +151,32 @@
       ${names.length > 1 ? `<div class="tabs">${names.map((m) => `<button data-cat="${esc(m)}" aria-pressed="${m === n}">${esc(ca[m].displayName || m)}</button>`).join("")}</div>` : ""}
       <div class="rows"><div class="r head"><div class="v a">${esc(tag("a", a))}</div><div class="l">${esc(x.displayName || n)}</div><div class="v b">${esc(tag("b", b))}</div></div>${rows}</div>
       ${missing.length ? `<p class="note">${esc(missing.join(". "))}.</p>` : ""}`;
+  }
+
+  // A pitcher and a hitter have no table in common, but WAR, games and seasons still line up.
+  function common(d, season) {
+    const all = Object.values(cats(d));
+    const pickRows = (c) => (c.statistics || []).filter((r) => season === "career" || String(r.season?.year) === String(season));
+    const first = all[0];
+    const gp = first ? pickRows(first).reduce((t, r) => t + (num(r.stats[first.labels.indexOf("GP")]) || 0), 0) : null;
+    const warCat = all.find((c) => c.labels.includes("WAR"));
+    let war = null;
+    if (warCat) {
+      const i = warCat.labels.indexOf("WAR");
+      const vals = pickRows(warCat).map((r) => num(r.stats[i])).filter((v) => v != null);
+      if (vals.length) war = vals.reduce((t, v) => t + v, 0).toFixed(1);
+    }
+    const seasons = first ? new Set(pickRows(first).map((r) => r.season?.year)).size : null;
+    return { war, gp: gp || null, seasons };
+  }
+
+  function shared(a, b) {
+    const x = common(a, view.season.a), y = common(b, view.season.b);
+    const tag = (slot, d) => (view.season[slot] === "career" ? "Career" : seasonLabel(d.sport, view.season[slot]));
+    const rows = [x.war != null || y.war != null ? row("WAR", x.war, y.war) : "", row("Games", x.gp, y.gp),
+      view.season.a === "career" && view.season.b === "career" ? row("Seasons", x.seasons, y.seasons) : ""].join("");
+    return `<div class="rows"><div class="r head"><div class="v a">${esc(tag("a", a))}</div><div class="l">What they share</div><div class="v b">${esc(tag("b", b))}</div></div>${rows}</div>
+      <p class="note">${a.sport === "mlb" ? "One pitches and one hits, so the rest of their numbers don't line up. WAR puts them on the same scale." : "They play different positions, so the rest of their numbers don't line up."}</p>`;
   }
 
   function bioView(a, b) {
