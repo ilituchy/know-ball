@@ -68,7 +68,7 @@
 
   // One row: each side's number, the label between, and a split bar under the label showing who has more.
   // Sides keep fixed colors (orange left, cyan right) so two blue teams never blur together.
-  function row(label, va, vb, lower = false) {
+  function row(label, va, vb, lower = false, full = "") {
     const blank = (v) => v == null || v === "" || v === "--" || v === "-";
     if (blank(va) && blank(vb)) return "";
     const na = num(va), nb = num(vb);
@@ -80,7 +80,7 @@
     const bar = na != null && nb != null ? `<div class="split${win ? "" : " even"}"><b style="width:${share.toFixed(1)}%"></b><i></i></div>` : "";
     return `<div class="r${win ? ` w-${win}` : ""}">
       <div class="v a">${esc(blank(va) ? "–" : va)}</div>
-      <div class="mid"><div class="l">${esc(label)}${lower ? '<span class="lo" title="Lower is better">↓</span>' : ""}</div>${bar}</div>
+      <div class="mid"><div class="l"${full ? ` tabindex="0" data-tip="${esc(full)}"` : ""}>${esc(label)}${lower ? '<span class="lo" title="Lower is better">↓</span>' : ""}</div>${bar}</div>
       <div class="v b">${esc(blank(vb) ? "–" : vb)}</div>
     </div>`;
   }
@@ -134,31 +134,33 @@
 
   function picker(slot, d) {
     const cur = view.season[slot];
-    return `<label class="sel"><span>${esc(d.a.lastName || d.a.displayName)}</span><select data-season="${slot}">
+    return `<label class="sel ${slot}"><span>${esc(d.a.lastName || d.a.displayName)}</span><select data-season="${slot}">
       <option value="career"${cur === "career" ? " selected" : ""}>Career</option>
       ${seasonsOf(d).map((y) => `<option value="${y}"${String(cur) === String(y) ? " selected" : ""}>${esc(seasonLabel(d.sport, y))} season</option>`).join("")}
     </select></label>`;
   }
 
   function statsView(a, b) {
-    if (a.sport !== b.sport) return `<p class="note">${esc(a.a.displayName)} and ${esc(b.a.displayName)} play different sports, so their numbers don't line up. Switch to Bio &amp; honors.</p>`;
+    if (a.sport !== b.sport) return { main: `<p class="note">${esc(a.a.displayName)} and ${esc(b.a.displayName)} play different sports, so their numbers don't line up. Switch to Bio &amp; honors.</p>`, ctl: "" };
     const ca = cats(a), cb = cats(b);
     const names = Object.keys(ca).filter((n) => cb[n]);
-    const controls = `<div class="pickers">${picker("a", a)}<span class="vs2">vs</span>${picker("b", b)}</div>`;
-    if (!names.length) return `${controls}${shared(a, b)}`;
+    const controls = `<div class="grp"><h4>Season</h4>${picker("a", a)}${picker("b", b)}</div>`;
+    if (!names.length) return { main: shared(a, b), ctl: controls };
     if (!names.includes(view.cat)) view.cat = names[0];
     const n = view.cat, x = ca[n], y = cb[n];
     const lx = line(x, view.season.a), ly = line(y, view.season.b);
     const tag = (slot, d) => (view.season[slot] === "career" ? "Career" : seasonLabel(d.sport, view.season[slot]));
     const rows = x.labels.map((l, j) => {
       const k = y.labels.indexOf(l);
-      return k < 0 ? "" : row(l, lx ? lx[j] : null, ly ? ly[k] : null, lowerFor(n, l));
+      // ESPN sends the full name and a one-line description for every abbreviation.
+      const full = [x.displayNames?.[j], x.descriptions?.[j]].filter(Boolean).join(" · ");
+      return k < 0 ? "" : row(l, lx ? lx[j] : null, ly ? ly[k] : null, lowerFor(n, l), full);
     }).join("");
     const missing = [!lx && `${a.a.displayName} has no ${x.displayName.toLowerCase()} line for ${tag("a", a)}`, !ly && `${b.a.displayName} has no ${y.displayName.toLowerCase()} line for ${tag("b", b)}`].filter(Boolean);
-    return `${controls}
-      ${names.length > 1 ? `<div class="tabs">${names.map((m) => `<button data-cat="${esc(m)}" aria-pressed="${m === n}">${esc(ca[m].displayName || m)}</button>`).join("")}</div>` : ""}
+    const catList = names.length > 1 ? `<div class="grp"><h4>Stats</h4><div class="cats">${names.map((m) => `<button data-cat="${esc(m)}" aria-pressed="${m === n}">${esc(ca[m].displayName || m)}</button>`).join("")}</div></div>` : "";
+    return { ctl: controls + catList, main: `
       <div class="rows"><div class="r head"><div class="v a">${esc(tag("a", a))}</div><div class="l">${esc(x.displayName || n)}</div><div class="v b">${esc(tag("b", b))}</div></div>${rows}</div>
-      ${missing.length ? `<p class="note">${esc(missing.join(". "))}.</p>` : ""}`;
+      ${missing.length ? `<p class="note">${esc(missing.join(". "))}.</p>` : ""}` };
   }
 
   // A pitcher and a hitter have no table in common, but WAR, games and seasons still line up.
@@ -200,9 +202,13 @@
       el.innerHTML = a?.a || b?.a ? `<p class="note">Pick a second player to see them side by side.</p>` : "";
       return;
     }
-    el.innerHTML = `<div class="seg" role="tablist">
+    // The table goes first; everything that changes it sits in a panel on the right.
+    const sv = view.mode === "stats" ? statsView(a, b) : { main: bioView(a, b), ctl: "" };
+    el.innerHTML = `<div class="cmp">
+      <div class="main">${sv.main}</div>
+      <aside class="ctl"><div class="seg" role="tablist">
         <button data-view="stats" aria-pressed="${view.mode === "stats"}">Stats</button><button data-view="bio" aria-pressed="${view.mode === "bio"}">Bio &amp; honors</button></div>
-      ${view.mode === "stats" ? `<section class="sec">${statsView(a, b)}</section>` : bioView(a, b)}`;
+        ${sv.ctl}</aside></div>`;
     // Bio rows compare words, not numbers: no winner marks there.
     el.querySelectorAll(".rows.bio .v.win").forEach((v) => v.classList.remove("win"));
   }
