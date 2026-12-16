@@ -1,26 +1,16 @@
-// Fill-in-the-blank game: kbGame() deals five cards, each one of three kinds:
+// Fill-in-the-blank game: kbGame() runs a two-minute round of cards, each one of three kinds:
 //   college  a player and team, you fill in where they went to college.
 //   who      team, season, position, college and a stat line; the photo starts blurred.
 //   leader   "____ was the 2018 AL HR leader."
-// Everyone gets the same five cards each day; "New set" deals a fresh random five.
+// A run is two minutes: right answers move straight on, and points go 3/2/1 by try.
 (() => {
   const NAMES = { college: "Name the college", who: "Name the player", leader: "Name the stat leader" };
   const LEAGUE = { nba: "NBA", nfl: "NFL", mlb: "MLB" };
-  const ROUNDS = 5, TRIES = 3;
+  const TRIES = 3;
   const FIRST = { college: 2006, who: 2008, leader: 2000 };
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-  const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
 
-  // Seeded random numbers, so a given day deals the same rounds to everyone.
-  function rng(seed) {
-    let h = 1779033703 ^ seed.length;
-    for (let i = 0; i < seed.length; i++) { h = Math.imul(h ^ seed.charCodeAt(i), 3432918353); h = (h << 13) | (h >>> 19); }
-    return () => {
-      h = Math.imul(h ^ (h >>> 16), 2246822507); h = Math.imul(h ^ (h >>> 13), 3266489909);
-      return ((h ^= h >>> 16) >>> 0) / 4294967296;
-    };
-  }
   const pick = (r, list) => list[Math.floor(r() * list.length)];
 
   const cache = new Map();
@@ -72,8 +62,17 @@
 
   // ---------- Dealing rounds ----------
   const TYPES = ["college", "who", "leader"];
-  async function deal(leagues, seed) {
-    const r = rng(seed);
+  // Deals cards on demand for a timed run: deal(n) adds n more, never repeating a player in the run.
+  function dealer(leagues) {
+    const r = Math.random;
+    const used = new Set();
+    let order = [];
+    return (n) => deal(leagues, r, used, n, () => {
+      if (!order.length) order = [...TYPES].sort(() => r() - 0.5);
+      return order.pop();
+    });
+  }
+  async function deal(leagues, r, used, count, nextType) {
     const [teams, names, ...rest] = await Promise.all([getJSON("data/teams.json"), getJSON("data/colleges/_names.json"),
       ...leagues.flatMap((s) => [getJSON(`data/colleges/${s}.json`), getJSON(`data/leaders/${s}.json`)])]);
     const colleges = {}, leaders = {};
@@ -82,12 +81,10 @@
     const collegeIds = {};
     for (const [id, n] of Object.entries(names || {})) if (n && !collegeIds[n]) collegeIds[n] = id;
     const now = new Date().getFullYear();
-    const rounds = [], used = new Set();
-    // Every kind shows up at least once in five, in a different order each day.
-    const order = [...TYPES, ...TYPES].map((t) => [r(), t]).sort((x, y) => x[0] - y[0]).map((x) => x[1]);
-    for (let tries = 0; rounds.length < ROUNDS && tries < 60; tries++) {
-      const sport = leagues[rounds.length % leagues.length];
-      const mode = order[rounds.length];
+    const rounds = [];
+    let mode = nextType();
+    for (let tries = 0; rounds.length < count && tries < count * 12; tries++) {
+      const sport = pick(r, leagues);
       const season = FIRST[mode] + Math.floor(r() * (now - FIRST[mode]));
       const data = await getJSON(`data/seasons/${sport}/${season}.json`);
       if (!data) continue;
@@ -113,18 +110,21 @@
         answer: mode === "college" ? college : a.n,
         options: mode === "college" ? collegeList : [...new Set(data.athletes.map((x) => x.n))].sort(),
       });
+      mode = nextType();
     }
     return rounds;
   }
 
   // ---------- Drawing ----------
-  function blanks(answer) {
-    return `<span class="blank" aria-label="${answer.length} letters">${answer.split(" ").map((w) => `<span class="w">${[...w].map((c) => (/[a-z0-9]/i.test(c) ? "<i></i>" : `<i class="p">${esc(c)}</i>`)).join("")}</span>`).join("")}</span>`;
+  // On the last try, some letters fill in: each word's first letter and about one in three after it.
+  function blanks(answer, hint) {
+    return `<span class="blank" aria-label="${answer.length} letters">${answer.split(" ").map((w) => `<span class="w">${[...w].map((c, k) =>
+      !/[a-z0-9]/i.test(c) ? `<i class="p">${esc(c)}</i>` : hint && (k === 0 || k % 3 === 2) ? `<i class="rv">${esc(c)}</i>` : "<i></i>").join("")}</span>`).join("")}</span>`;
   }
 
   function prompt(mode, q, misses, done) {
     const team = `<span class="tm">${q.team.logo ? `<img src="${esc(q.team.logo)}" alt="">` : ""}${esc(seasonName(q.sport, q.season))} ${esc(q.team.name || "")}</span>`;
-    const ans = done ? `<span class="ans">${esc(q.answer)}</span>` : blanks(q.answer);
+    const ans = done ? `<span class="ans">${esc(q.answer)}</span>` : blanks(q.answer, misses >= 2);
     if (mode === "college") {
       return `<p class="q"><b>${esc(q.name)}</b>, ${esc(posName(q.sport, q.pos))} for the ${team}, played college ball at ${ans}.</p>`;
     }
@@ -152,54 +152,82 @@
   }
 
   function photo(mode, q, misses, done) {
-    if (!q.photo) return "";
+    if (!q.photo) return `<div class="ph hidden"><span>?</span></div>`;
     const blur = done ? 0 : mode === "who" ? [22, 12, 5][misses] ?? 0 : mode === "leader" ? (misses >= 2 ? 6 : null) : 0;
     if (blur == null) return `<div class="ph hidden"><span>?</span></div>`;
     return `<div class="ph${q.sport === "mlb" ? " mlb" : ""}"><img src="${esc(q.photo)}" alt="" style="filter: blur(${blur}px)${blur ? " brightness(.8)" : ""}"></div>`;
   }
 
+  const RUN = 120; // seconds
+  const POINTS = [3, 2, 1]; // by try
+
   window.kbGame = function () {
     const root = document.getElementById("game");
-    const store = "kb-game";
-    const state = { leagues: JSON.parse(localStorage.getItem("kb-game-leagues") || '["nba","nfl","mlb"]'), seed: "", rounds: [], i: 0, misses: 0, results: [], guesses: [] };
+    const state = { leagues: JSON.parse(localStorage.getItem("kb-game-leagues") || '["nba","nfl","mlb"]'), deck: [], i: 0, misses: 0, guesses: [], log: [], score: 0, left: RUN, timer: 0, busy: false };
+    let deal;
+    const best = () => +localStorage.getItem("kb-game-best") || 0;
 
-    async function start(practice) {
-      state.seed = practice ? `${Math.random()}` : `${today}-mix-${state.leagues.join("")}`;
-      state.practice = practice;
+    function intro() {
+      clearInterval(state.timer);
+      root.style.setProperty("--team", "#ff5a1f");
+      root.innerHTML = `<div class="card end"><div class="body">
+        <p class="big">2:00</p>
+        <p class="note">Name the player, their college or the stat leader. Three tries a card: 3 points first try, 2 second, 1 third. The third try fills in part of the answer.</p>
+        <div class="row"><button class="go big-go" data-start>Start</button></div>
+        ${best() ? `<p class="note">Your best: <b>${best()}</b></p>` : ""}
+      </div></div>`;
+      deal = dealer(state.leagues);
+      state.ready = deal(6);
+    }
+
+    async function start() {
       root.innerHTML = `<div class="spin"></div>`;
-      const saved = !practice && JSON.parse(localStorage.getItem(store) || "null");
-      state.rounds = await deal(state.leagues, state.seed);
-      Object.assign(state, saved?.seed === state.seed ? { i: saved.i, results: saved.results, misses: 0, guesses: [] } : { i: 0, results: [], misses: 0, guesses: [] });
+      const first = await state.ready;
+      Object.assign(state, { deck: first, i: 0, misses: 0, guesses: [], log: [], score: 0, left: RUN, busy: false });
+      if (!state.deck.length) { root.innerHTML = `<p class="note">Couldn't deal cards right now. Try again in a moment.</p>`; return; }
+      state.ends = Date.now() + RUN * 1000;
+      clearInterval(state.timer);
+      state.timer = setInterval(tick, 200);
       draw();
     }
 
-    function save() {
-      if (!state.practice) localStorage.setItem(store, JSON.stringify({ seed: state.seed, i: state.i, results: state.results }));
+    function tick() {
+      state.left = Math.max(0, Math.ceil((state.ends - Date.now()) / 1000));
+      const t = root.querySelector(".clock");
+      if (t) { t.textContent = clock(state.left); t.classList.toggle("low", state.left <= 15); }
+      if (state.left <= 0) finish();
+    }
+    const clock = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+
+    // Keep a few cards ahead so the next one is always ready.
+    function topUp() {
+      if (state.deck.length - state.i < 4 && !state.dealing) {
+        state.dealing = deal(5).then((more) => { state.deck.push(...more); state.dealing = null; });
+      }
     }
 
-    function draw() {
-      if (!state.rounds.length) { root.innerHTML = `<p class="note">Couldn't deal a game right now. Try again in a moment.</p>`; return; }
-      if (state.i >= state.rounds.length) return finish();
-      const q = state.rounds[state.i];
-      const done = state.results[state.i] != null;
+    function draw(flash) {
+      const q = state.deck[state.i];
+      if (!q) { root.innerHTML = `<div class="spin"></div>`; (state.dealing || Promise.resolve()).then(() => draw()); return; }
+      topUp();
+      const done = flash === "good" || flash === "bad";
       root.style.setProperty("--team", q.team.color ? `#${q.team.color}` : "#ff5a1f");
       root.innerHTML = `
-        <div class="progress">${state.rounds.map((_, k) => `<span class="${k === state.i ? "on " : ""}${["", "s0", "s1", "s2", "s3"][(state.results[k] ?? -1) + 1]}"></span>`).join("")}<em>${state.i + 1} / ${state.rounds.length} · ${LEAGUE[q.sport]} · ${NAMES[q.type]}</em></div>
-        <div class="card">
+        <div class="hud"><span class="clock${state.left <= 15 ? " low" : ""}">${clock(state.left)}</span><span class="kind">${LEAGUE[q.sport]} · ${NAMES[q.type]}</span><span class="pts"><b>${state.score}</b> pts</span></div>
+        <div class="card${flash ? ` ${flash}` : ""}">
           ${photo(q.type, q, state.misses, done)}
           <div class="body">
             ${prompt(q.type, q, state.misses, done)}
             <div class="clues">${clues(q.type, q, state.misses, done)}</div>
-            ${done ? `<p class="verdict ${state.results[state.i] ? "good" : "bad"}">${state.results[state.i] ? ["", "Got it on the last try.", "Got it on the second try.", "Got it first try."][state.results[state.i]] : `The answer was ${esc(q.answer)}.`}</p>
-              <div class="row"><button class="go" data-next>${state.i + 1 < state.rounds.length ? "Next →" : "See score"}</button><button class="ghost" data-open>Open ${esc(q.name.split(" ").slice(-1)[0])}'s profile</button></div>`
-            : `<form class="guess" autocomplete="off"><div class="field"><input name="g" placeholder="${q.type === "college" ? "Type a college" : "Type a player"}" aria-label="Your answer" autofocus><div class="sug" hidden></div></div>
+            ${flash === "good" ? `<p class="verdict good">+${POINTS[state.misses]} · ${["First try", "Second try", "Third try"][state.misses]}</p>`
+            : flash === "bad" ? `<p class="verdict bad">It was ${esc(q.answer)}.</p>`
+            : `<form class="guess" autocomplete="off"><div class="field"><input name="g" placeholder="${q.type === "college" ? "Type a college" : "Type a player"}" aria-label="Your answer"><div class="sug" hidden></div></div>
                 <button class="go">Guess</button></form>
-                <div class="tries">${state.guesses.map((g) => `<span>✕ ${esc(g)}</span>`).join("")}<em>${TRIES - state.misses} ${TRIES - state.misses === 1 ? "try" : "tries"} left</em> <button type="button" class="link" data-give>Give up</button></div>`}
+                <div class="tries">${state.guesses.map((g) => `<span>✕ ${esc(g)}</span>`).join("")}<em>Try ${state.misses + 1} of ${TRIES} · worth ${POINTS[state.misses]}</em> <button type="button" class="link" data-skip>Skip</button></div>`}
           </div>
         </div>`;
       const form = root.querySelector(".guess");
-      if (form) suggest(form, q.options);
-      root.querySelector("input")?.focus();
+      if (form) { suggest(form, q.options); form.g.focus(); }
     }
 
     function suggest(form, options) {
@@ -224,50 +252,70 @@
       form.addEventListener("submit", (e) => {
         e.preventDefault();
         const g = input.value.trim();
-        if (!g) return;
-        guess(g);
+        if (g) guess(g);
       });
     }
 
     function guess(g) {
-      const q = state.rounds[state.i];
-      if (norm(g) === norm(q.answer)) { state.results[state.i] = TRIES - state.misses; }
-      else {
-        state.misses++; state.guesses.push(g);
-        if (state.misses >= TRIES) state.results[state.i] = 0;
-      }
-      save(); draw();
-      if (state.results[state.i] == null) root.querySelector(".card").animate([{ transform: "translateX(0)" }, { transform: "translateX(-8px)" }, { transform: "translateX(8px)" }, { transform: "translateX(0)" }], { duration: 260 });
+      if (state.busy || state.left <= 0) return;
+      const q = state.deck[state.i];
+      if (norm(g) === norm(q.answer)) return settle(POINTS[state.misses], "good");
+      state.misses++; state.guesses.push(g);
+      if (state.misses >= TRIES) return settle(0, "bad");
+      draw();
+      root.querySelector(".card").animate([{ transform: "translateX(0)" }, { transform: "translateX(-8px)" }, { transform: "translateX(8px)" }, { transform: "translateX(0)" }], { duration: 260 });
+    }
+
+    // Right answers move on quickly; misses stay up a beat longer so you can read the answer.
+    function settle(points, flash) {
+      const q = state.deck[state.i];
+      state.busy = true;
+      state.score += points;
+      state.log.push({ q, points });
+      draw(flash);
+      setTimeout(() => {
+        if (state.left <= 0) return;
+        state.i++; state.misses = 0; state.guesses = []; state.busy = false;
+        draw();
+      }, flash === "good" ? 650 : 1500);
     }
 
     function finish() {
-      const score = state.results.reduce((a, b) => a + (b || 0), 0), max = state.rounds.length * TRIES;
-      const squares = state.results.map((x) => ["⬛", "🟥", "🟨", "🟩"][x || 0]).join("");
-      const text = `Know Ball ${state.practice ? "(practice)" : today}\n${squares} ${score}/${max}\nknowball.wiki`;
+      clearInterval(state.timer);
+      if (state.finished === state.ends) return;
+      state.finished = state.ends;
+      const prev = best();
+      if (state.score > prev) localStorage.setItem("kb-game-best", state.score);
+      const right = state.log.filter((x) => x.points).length;
+      const squares = state.log.map((x) => ["⬛", "🟨", "🟧", "🟩"][x.points]).join("");
+      const text = `Know Ball · ${state.score} pts in 2:00\n${squares}\nknowball.wiki/game.html`;
       root.style.setProperty("--team", "#ff5a1f");
       root.innerHTML = `<div class="card end"><div class="body">
-        <p class="big">${score}<small>/${max}</small></p><p class="sq">${squares}</p>
-        <p class="note">${score >= 13 ? "You know ball." : score >= 9 ? "Solid. Not bad at all." : score >= 5 ? "Some of these were tough." : "Rough one. Tomorrow's another day."}</p>
-        <div class="row"><button class="go" data-share>Copy result</button><button class="ghost" data-new>New set</button></div>
-        <div class="recap">${state.rounds.map((q, k) => `<button data-recap="${k}"><img src="${esc(q.photo)}" alt="">${esc(q.name)}<small>${esc(q.answer === q.name ? q.team.name : q.answer)}</small><span>${["⬛", "🟥", "🟨", "🟩"][state.results[k] || 0]}</span></button>`).join("")}</div>
+        <p class="kick2">Time</p>
+        <p class="big">${state.score}<small> pts</small></p>
+        <p class="sq">${squares}</p>
+        <p class="note">${right} right of ${state.log.length} card${state.log.length === 1 ? "" : "s"}${state.score > prev ? (prev ? " · New best!" : "") : prev ? ` · Best: ${prev}` : ""}</p>
+        <div class="row"><button class="go" data-start>Play again</button><button class="ghost" data-share>Copy score</button></div>
+        <div class="recap">${state.log.map(({ q, points }, k) => `<button data-recap="${k}"><img src="${esc(q.photo)}" alt="">${esc(q.name)}<small>${esc(q.answer === q.name ? q.team.name : q.answer)}</small><span>${points ? `+${points}` : "–"}</span></button>`).join("")}</div>
       </div></div>`;
       root.querySelector("[data-share]").onclick = async (e) => {
         try { await navigator.clipboard.writeText(text); e.target.textContent = "Copied"; } catch { e.target.textContent = "Couldn't copy"; }
       };
+      deal = dealer(state.leagues);
+      state.ready = deal(6);
     }
 
     root.addEventListener("click", (e) => {
-      if (e.target.closest("[data-next]")) { state.i++; state.misses = 0; state.guesses = []; save(); draw(); }
-      if (e.target.closest("[data-give]")) { state.results[state.i] = 0; save(); draw(); }
-      if (e.target.closest("[data-new]")) start(true);
-      const open = e.target.closest("[data-open], [data-recap]");
+      if (e.target.closest("[data-start]")) start();
+      if (e.target.closest("[data-skip]")) settle(0, "bad");
+      const open = e.target.closest("[data-recap]");
       if (open) {
-        const q = state.rounds[open.dataset.recap ?? state.i];
-        kbOpenPlayer({ sport: q.sport, id: q.id, color: q.team.color ? `#${q.team.color}` : undefined, from: open.closest(".card"), preview: { name: q.name, headshot: q.photo } });
+        const q = state.log[open.dataset.recap].q;
+        kbOpenPlayer({ sport: q.sport, id: q.id, color: q.team.color ? `#${q.team.color}` : undefined, from: open, preview: { name: q.name, headshot: q.photo } });
       }
     });
 
-    // League chips
+    // League chips: change before a run starts.
     const chips = document.getElementById("leagues");
     const paintChips = () => chips.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", state.leagues.includes(b.dataset.l)));
     chips.addEventListener("click", (e) => {
@@ -278,10 +326,9 @@
       if (!next.length) return;
       state.leagues = next;
       localStorage.setItem("kb-game-leagues", JSON.stringify(next));
-      paintChips(); start(false);
+      paintChips(); intro();
     });
     paintChips();
-    document.getElementById("new")?.addEventListener("click", () => start(true));
-    start(false);
+    intro();
   };
 })();

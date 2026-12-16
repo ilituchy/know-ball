@@ -35,8 +35,6 @@ main { max-width: 760px; margin: 0 auto; padding: 26px 18px 60px; }
 .tm img { width: 30px; height: 30px; vertical-align: middle; }
 .blank { display: inline-flex; flex-wrap: wrap; gap: 12px; vertical-align: middle; margin: 0 4px; }
 .blank .w { display: inline-flex; gap: 3px; }
-.blank i { display: inline-block; width: 13px; height: 3px; background: var(--team); border-radius: 2px; margin-top: 18px; filter: brightness(1.5); }
-.blank i.p { width: auto; height: auto; background: none; margin: 0; font-style: normal; }
 .ans { color: var(--team); filter: brightness(1.6) saturate(1.2); font-weight: 700; border-bottom: 3px solid currentColor; }
 .clues { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .clue { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.09); border-radius: 12px; padding: 8px 12px; animation: pop .35s cubic-bezier(.2,.8,.2,1) both; }
@@ -70,3 +68,18 @@ main { max-width: 760px; margin: 0 auto; padding: 26px 18px 60px; }
   .card { grid-template-columns: 1fr; } .ph { max-height: 220px; border-radius: 22px 22px 0 0; } .ph img { width: 60%; margin: 0 auto; } .ph.mlb img { width: 46%; margin: 14px auto 0; }
   .body { padding: 18px; } .bar .navs { margin-left: 0; width: 100%; }
 }
+
+.hud { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.clock { font: 700 34px/1 Oswald; font-variant-numeric: tabular-nums; min-width: 84px; }
+.clock.low { color: #ff5a5a; animation: pulse 1s infinite; }
+@keyframes pulse { 50% { opacity: .55; } }
+.hud .kind { color: var(--muted); font: 700 11px Inter; letter-spacing: .14em; text-transform: uppercase; }
+.hud .pts { margin-left: auto; color: var(--muted); font: 600 13px Inter; } .hud .pts b { color: #fff; font: 700 30px Oswald; margin-right: 4px; }
+.card.good { box-shadow: 0 0 0 2px #3ecf8e, 0 0 40px -6px #3ecf8e; }
+.card.bad { box-shadow: 0 0 0 2px #e5484d; }
+.big-go { font-size: 18px; padding: 16px 44px; }
+.kick2 { margin: 0; font: 700 11px Inter; letter-spacing: .2em; text-transform: uppercase; color: #ff5a1f; }
+.recap span { font: 700 14px Oswald; color: #3ecf8e; }
+.blank i { display: inline-block; width: .62em; height: 1.15em; line-height: 1.15em; border-bottom: 3px solid color-mix(in srgb, var(--team) 60%, #fff); font-style: normal; text-align: center; }
+.blank i.p { width: auto; border-bottom: 0; }
+.blank i.rv { color: #fff; }

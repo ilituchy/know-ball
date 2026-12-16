@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Know Ball · Play</title>
-<meta name="description" content="Five cards a day: name the player, their college or the season's stat leader.">
+<meta name="description" content="Two minutes to name as many players, colleges and stat leaders as you can.">
 <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Know Ball">
 <meta property="og:title" content="Know Ball · Play">
-<meta property="og:description" content="Five cards a day: name the player, their college or the season's stat leader.">
+<meta property="og:description" content="Two minutes to name as many players, colleges and stat leaders as you can.">
 <meta property="og:url" content="https://knowball.wiki/game.html">
 <meta property="og:image" content="https://knowball.wiki/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <meta name="twitter:image" content="https://knowball.wiki/assets/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="games.css">
+<link rel="stylesheet" href="games.css?v=4">
 </head>
 <body>
 <div class="bar">
@@ -30,16 +30,16 @@
 </div>
 <main>
   <div class="head">
-    <div class="kick">Fill in the blank · Five cards a day</div>
+    <div class="kick">Fill in the blank · Two minutes</div>
     <h1>Know Ball</h1>
-    <p>Each card asks for a player, a college or a stat leader. Three tries each, and a new clue after every miss.</p>
+    <p>Get as many as you can before the clock runs out.</p>
     <div id="leagues"><button data-l="nba">NBA</button><button data-l="nfl">NFL</button><button data-l="mlb">MLB</button></div>
   </div>
   <div id="game"></div>
 </main>
 <script src="kb.js"></script>
 <script src="player.js"></script>
-<script src="games.js"></script>
+<script src="games.js?v=4"></script>
 <script>kbGame();</script>
 </body>
 </html>
