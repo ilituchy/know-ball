@@ -1,47 +1,51 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "sport": "nba",
   "league": "NBA",
   "player": {
-    "id": "5157587",
-    "name": "Rocco Zikarsky",
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5157587.png",
-    "jersey": "#44",
-    "position": "Center",
-    "espn_url": "https://www.espn.com/nba/player/_/id/5157587/rocco-zikarsky"
+    "id": "4702670",
+    "name": "Grant Nelson",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702670.png",
+    "jersey": "#16",
+    "position": "Forward",
+    "espn_url": "https://www.espn.com/nba/player/_/id/4702670/grant-nelson"
   },
   "team": {
-    "name": "Minnesota Timberwolves",
-    "abbreviation": "MIN",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-    "color": "266092"
+    "name": "Brooklyn Nets",
+    "abbreviation": "BKN",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+    "color": "000000"
   },
   "facts": {
-    "Age": 20,
-    "Height": "7' 3\"",
-    "Weight": "254 lbs",
-    "From": null,
-    "College": null,
-    "Draft": "2025: Rd 2, Pk 45 (CHI)",
+    "Age": 24,
+    "Height": "6' 11\"",
+    "Weight": "230 lbs",
+    "From": "Devils Lake, ND",
+    "College": "Alabama",
+    "Draft": "Undrafted",
     "Experience": "2nd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Rocco Zikarsky (born 11 July 2006) is an Australian professional basketball player for the Minnesota Timberwolves of the National Basketball Association (NBA), on a two-way contract with the Iowa Wolves of the NBA G League. He previously played for the Brisbane Bullets of the National Basketball League (NBL). He was drafted by the Chicago Bulls in the second round of the 2025 NBA draft."
+        "text": "Grant Nelson (born March 18, 2002) is an American professional basketball player for the Brooklyn Nets of the National Basketball Association (NBA), on a two-way contract with the Long Island Nets of the NBA G League. He played college basketball for the Alabama Crimson Tide and the North Dakota State Bison."
       },
       {
-        "heading": "Early life and career",
-        "text": "Zikarsky was born in Hurstville (Sydney), New South Wales to German Olympic medal-winning swimmer Björn Zikarsky and Australian champion ironwoman Kylie Zikarsky. He grew up on the Sunshine Coast, Queensland, excelled in Queensland representative teams and was a standout player at the NBA Global Academy in Canberra. He attended Brisbane Grammar School throughout his early teenage years. He has 3 siblings, Ruben, Jade and Lennox. He is the nephew of Bengt Zikarsky. In 2023, Zikarsky played for the BA Centre of Excellence in the NBL1 East, averaging 9.9 points, six rebounds, and 2.3 blocks in seven games."
+        "heading": "Early life and high school career",
+        "text": "Nelson grew up in Devils Lake, North Dakota and attended Devils Lake High School. He played mostly on the junior varsity team as a freshman and sophomore. Nelson averaged 16.4 points, 11.5 rebounds, and 5.1 blocks per game and was named second team All-State during his junior season. He was named North Dakota Mr. Basketball as a senior after averaging 25 points, 18 rebounds, and 5.7 blocks per game. Nelson committed to playing college basketball for North Dakota State over offers from North Dakota and Division II programs Northern State, University of Mary, Minot State, and Minnesota State-Moorhead."
+      },
+      {
+        "heading": "College career",
+        "text": "Nelson played in all 27 of NDSU's games, with five starts as a freshman and was named the Summit League Sixth Man of the Year after averaging 6.3 points and 3.7 rebounds per game. He became a starter as a sophomore and averaged 11.6 points and 4.9 rebounds per game. During Nelson's junior season, a highlight reel of his play went viral in early January 2023. As a junior, Grant averaged 17.9 points and 9.3 rebounds per game, as well as shooting 52.1% from the field. These stats also earned him his first All-Summit First Team and All-Summit Defensive Team honors."
       },
       {
         "heading": "Lately",
-        "text": "Zikarsky returned to the Bullets for the 2024–25 NBL season, entering his second season as one of the top prospects for the 2025 NBA draft. In the Bullets' season opener, Zikarsky played six minutes, scored four points and grabbed three rebounds. He struggled to break into the starting lineup ahead of fellow centre Tyrell Harrison. On 29 November 2024, he made his first NBL start with Harrison out with illness, recording thirteen points, eight rebounds and three blocks in a 117–89 loss to the Perth Wildcats. Zikarsky declared his eligibility for the 2025 NBA draft on 30 April 2025 and later attended the NBA draft combine. He was selected with the 45th overall pick by the Chicago Bulls."
+        "text": "On February 27, 2026, the Nets signed Nelson to a 10-day contract, where he saw his first NBA minutes. Across four appearances for Brooklyn, Nelson averaged 4.3 points, 1.5 rebounds, and 1.3 assists. Following the expiry of his contract on March 9, the Nets elected not to re-sign Nelson. On March 13, it was announced that Nelson had returned to Long Island; concurrently it was revealed that Brooklyn had not re-signed Nelson due to patellar tendinitis that would sideline him for the remainder of the season. On September 4, 2026, Nelson re–signed with Brooklyn on a two-way contract."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Rocco_Zikarsky",
-    "title": "Rocco Zikarsky"
+    "url": "https://en.wikipedia.org/wiki/Grant_Nelson_(basketball)",
+    "title": "Grant Nelson (basketball)"
   },
   "stats": {
     "labels": [
@@ -57,24 +61,24 @@
       {
         "name": "2026-27",
         "values": [
-          "1",
-          "2.0",
-          "0.0",
-          "1.0",
-          "0.0",
-          "0.0",
+          "8",
+          "15.3",
+          "2.4",
+          "3.5",
+          "2.3",
+          "53.3",
           "0.0"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "6",
-          "6.3",
-          "2.3",
-          "2.5",
-          "0.3",
-          "62.5",
+          "12",
+          "13.1",
+          "3.0",
+          "2.8",
+          "1.9",
+          "54.2",
           "0.0"
         ]
       }
@@ -82,44 +86,100 @@
   },
   "recent_games": [
     {
-      "date": "2026-11-09T00:00:00.000+00:00",
-      "opponent": "UTAH",
+      "date": "2026-12-15T00:00:00.000+00:00",
+      "opponent": "DET",
+      "at_vs": "@",
+      "result": "W",
+      "score": "108-106",
+      "stats": {
+        "MIN": "21",
+        "PTS": "6",
+        "REB": "2",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-12-11T00:30:00.000+00:00",
+      "opponent": "NO",
       "at_vs": "vs",
       "result": "W",
-      "score": "115-100",
+      "score": "121-116 OT",
       "stats": {
-        "MIN": "2",
+        "MIN": "16",
+        "PTS": "2",
+        "REB": "3",
+        "AST": "5"
+      }
+    },
+    {
+      "date": "2026-12-08T01:00:00.000+00:00",
+      "opponent": "CHI",
+      "at_vs": "@",
+      "result": "W",
+      "score": "118-91",
+      "stats": {
+        "MIN": "15",
+        "PTS": "6",
+        "REB": "3",
+        "AST": "3"
+      }
+    },
+    {
+      "date": "2026-12-03T01:00:00.000+00:00",
+      "opponent": "OKC",
+      "at_vs": "@",
+      "result": "W",
+      "score": "119-111",
+      "stats": {
+        "MIN": "9",
         "PTS": "0",
-        "REB": "1",
-        "AST": "0"
+        "REB": "3",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-01T00:30:00.000+00:00",
+      "opponent": "OKC",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "109-101",
+      "stats": {
+        "MIN": "21",
+        "PTS": "2",
+        "REB": "5",
+        "AST": "2"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Rocco+Zikarsky+NBA+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Grant+Nelson+NBA+highlights",
     "videos": [
       {
-        "id": "ER43GkfzmZk",
-        "title": "7'3\" Rookie Rocco Zikarsky Scored 24 PTS in 25 MIN for Wolves"
+        "id": "sHN69ZVu9t4",
+        "title": "Grant Nelson CAREER-HIGH 11 Points, 4 Rebs, 3 Blocks vs Cavaliers I 25-26 NBA Season"
       },
       {
-        "id": "kcPducW7EYY",
-        "title": "Rocco Zikarsky NBL 2024-25 Season Highlights!"
+        "id": "UkaRE_tPO1g",
+        "title": "Grant Nelson NBA DEBUT 3 Points, 4 Assists, 2 Blocks vs Celtics I 25-26 NBA Season"
       },
       {
-        "id": "eZ_MR8YxA8o",
-        "title": "Rocco Zikarsky Player Full High Lowlights vs PELICANS 12 04 2026 NBA REGULAR SEASON Game"
+        "id": "oRMtYULtfc0",
+        "title": "Grant Nelson's Top 10 Dunks of 2024-25 | HD | Alabama MBB 🐘"
       }
     ]
   },
   "news": [
     {
-      "headline": "Rocco Zikarsky gets the and-1 to fall",
-      "url": "https://www.espn.com/video/clip/_/id/49388326/rocco-zikarsky-gets-1-fall"
+      "headline": "Grant Nelson denies New Orleans Pelicans with swat",
+      "url": "https://www.espn.com/video/clip/_/id/50747446/grant-nelson-denies-new-orleans-pelicans-swat"
     },
     {
-      "headline": "Rocco Zikarsky denies Denver Nuggets with block",
-      "url": "https://www.espn.com/video/clip/_/id/49338830/rocco-zikarsky-denies-denver-nuggets-block"
+      "headline": "Nets roll in rout of Skyhawks behind duo's play",
+      "url": "http://www.espn.com/nba-g-league/recap?gameId=401914523"
+    },
+    {
+      "headline": "Grant Nelson gets the basket plus the foul",
+      "url": "https://www.espn.com/video/clip/_/id/50136923/grant-nelson-gets-basket-plus-foul"
     }
   ]
 }

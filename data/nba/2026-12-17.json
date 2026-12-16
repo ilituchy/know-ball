@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-17",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "3914044",
+    "name": "Landry Shamet",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3914044.png",
+    "jersey": "#44",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nba/player/_/id/3914044/landry-shamet"
+  },
+  "team": {
+    "name": "New York Knicks",
+    "abbreviation": "NY",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+    "color": "1d428a"
+  },
+  "facts": {
+    "Age": 29,
+    "Height": "6' 5\"",
+    "Weight": "190 lbs",
+    "From": "Kansas City, MO",
+    "College": "Wichita State",
+    "Draft": "2018: Rd 1, Pk 26 (PHI)",
+    "Experience": "9th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Landry Michael Shamet () (born March 13, 1997) is an American professional basketball player for the New York Knicks of the National Basketball Association (NBA). He played college basketball for the Wichita State Shockers and was selected 26th overall by the Philadelphia 76ers in the 2018 NBA draft. He has also played for the Los Angeles Clippers, Brooklyn Nets, Phoenix Suns, and Washington Wizards."
+      },
+      {
+        "heading": "Early life",
+        "text": "Landry Shamet was born on March 13, 1997, in Kansas City, Missouri, to Melanie Shamet, a single mother. Melanie Shamet attended Boise State University on a volleyball scholarship. Shamet's father, Ron Davis, is a former professional basketball player. Shamet did not know about his father until he was a teenager; he met him for the first time in 2021. Shamet is biracial. Shamet's uncle Tyler was a positive influence in his life growing up, and his extended family also provided support in his development. Shamet began playing basketball at the age of two. When he was in middle school, his family went bankrupt after the mortgage increased and they lost their duplex."
+      },
+      {
+        "heading": "College career",
+        "text": "Shamet played three games in his freshman season before having to redshirt the season due to a foot injury. In January 2017, he became the point guard for the Shockers. In his redshirt freshman season, Shamet averaged 11.4 points and 3.3 assists per game. He was named to the First team MVC All-Conference and MVC Freshman of the Year. Following the season Shamet had surgery to repair a stress fracture on his foot. Coming into his sophomore year, Shamet was named to the Preseason First Team All-AAC and was one of fifty players named in the Preseason Wooden Award watch list. He was one of only two sophomores to be selected for the 2018 Wooden Award Midseason Top 25 list."
+      },
+      {
+        "heading": "Lately",
+        "text": "In Game 1 of the Eastern Conference Finals, Shamet played key defense and hit three crucial three pointers in the 4th quarter and overtime of the Knicks' 22-point comeback win over the Cleveland Cavaliers in overtime, 115–104. He converted 11 of 12 three-point attempts in the series overall for a 91.7% three-point shooting percentage, the highest ever in an NBA postseason series for a player attempting at least ten three-point shots. In Game 5 of the NBA Finals, Shamet helped the Knicks achieve a 94–90 win and close out the NBA Finals against the San Antonio Spurs, 4–1, securing the Knicks' first NBA championship in 53 years."
+      },
+      {
+        "heading": "Personal life",
+        "text": "While attending Park Hill High School, Shamet became friends with World Series champion and Milwaukee Brewers pitcher Aaron Ashby."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Landry_Shamet",
+    "title": "Landry Shamet"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "26",
+          "28.4",
+          "11.4",
+          "2.3",
+          "1.9",
+          "47.8",
+          "45.1"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "475",
+          "21.7",
+          "8.6",
+          "1.7",
+          "1.5",
+          "42.0",
+          "39.0"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-15T01:30:00.000+00:00",
+      "opponent": "HOU",
+      "at_vs": "@",
+      "result": "W",
+      "score": "113-107",
+      "stats": {
+        "MIN": "34",
+        "PTS": "19",
+        "REB": "5",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-12-13T01:30:00.000+00:00",
+      "opponent": "MIA",
+      "at_vs": "@",
+      "result": "L",
+      "score": "104-98",
+      "stats": {
+        "MIN": "26",
+        "PTS": "3",
+        "REB": "2",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-11T00:00:00.000+00:00",
+      "opponent": "CHA",
+      "at_vs": "@",
+      "result": "W",
+      "score": "114-103",
+      "stats": {
+        "MIN": "35",
+        "PTS": "15",
+        "REB": "7",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-06T23:00:00.000+00:00",
+      "opponent": "WSH",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "115-112",
+      "stats": {
+        "MIN": "34",
+        "PTS": "15",
+        "REB": "2",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-12-03T01:00:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "114-103",
+      "stats": {
+        "MIN": "28",
+        "PTS": "11",
+        "REB": "3",
+        "AST": "3"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Landry+Shamet+NBA+highlights",
+    "videos": [
+      {
+        "id": "7hVq2-uLOB0",
+        "title": "Landry Shamet with 20 OFF THE BENCH Versus Portland | November 21, 2026"
+      },
+      {
+        "id": "MVrZxzAtPOE",
+        "title": "Landry Shamet CAREER-HIGH 36-PT Night vs Miami | November 14, 2025"
+      },
+      {
+        "id": "CqHij23l4gk",
+        "title": "Landry Shamet 19 pts 5 threes 5 rebs vs Rockets 26/27 season"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Landry Shamet hits the trey vs. Charlotte Hornets",
+      "url": "https://www.espn.com/video/clip/_/id/50747679/landry-shamet-hits-trey-vs-charlotte-hornets"
+    },
+    {
+      "headline": "Landry Shamet buries 3-point shot against Charlotte Hornets",
+      "url": "https://www.espn.com/video/clip/_/id/50747673/landry-shamet-buries-3-point-shot-charlotte-hornets"
+    },
+    {
+      "headline": "Landry Shamet gets the basket plus the foul",
+      "url": "https://www.espn.com/video/clip/_/id/50497318/landry-shamet-gets-basket-plus-foul"
+    }
+  ]
+}
