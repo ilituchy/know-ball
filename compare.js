@@ -66,19 +66,22 @@
     return Number.isFinite(n) ? n : null;
   }
 
-  // One row: label in the middle, values out to each side, a bar under each, the better one lit.
+  // One row: each side's number, the label between, and a split bar under the label showing who has more.
+  // Sides keep fixed colors (orange left, cyan right) so two blue teams never blur together.
   function row(label, va, vb, lower = false) {
+    const blank = (v) => v == null || v === "" || v === "--" || v === "-";
+    if (blank(va) && blank(vb)) return "";
     const na = num(va), nb = num(vb);
     let win = "";
     if (na != null && nb != null && na !== nb) win = (na > nb) !== lower ? "a" : "b";
-    const max = Math.max(Math.abs(na || 0), Math.abs(nb || 0)) || 1;
-    const w = (n) => (n == null ? 0 : Math.max(3, (Math.abs(n) / max) * 100));
-    const ca = color(slots.a), cb = color(slots.b);
-    return `<div class="r">
-      <div class="v a${win === "a" ? " win" : ""}" style="--c:${ca}">${esc(va ?? "–")}</div>
-      <div class="l">${esc(label)}</div>
-      <div class="v b${win === "b" ? " win" : ""}" style="--c:${cb}">${esc(vb ?? "–")}</div>
-      ${na != null || nb != null ? `<div class="bars"><span style="--c:${ca}"><b style="width:${w(na)}%"></b></span><span style="--c:${cb}"><b style="width:${w(nb)}%"></b></span></div>` : ""}
+    let share = 50;
+    if (na != null && nb != null && Math.abs(na) + Math.abs(nb) > 0) share = (Math.abs(na) / (Math.abs(na) + Math.abs(nb))) * 100;
+    if (lower && na != null && nb != null) share = 100 - share;
+    const bar = na != null && nb != null ? `<div class="split${win ? "" : " even"}"><b style="width:${share.toFixed(1)}%"></b><i></i></div>` : "";
+    return `<div class="r${win ? ` w-${win}` : ""}">
+      <div class="v a">${esc(blank(va) ? "–" : va)}</div>
+      <div class="mid"><div class="l">${esc(label)}${lower ? '<span class="lo" title="Lower is better">↓</span>' : ""}</div>${bar}</div>
+      <div class="v b">${esc(blank(vb) ? "–" : vb)}</div>
     </div>`;
   }
 
@@ -118,7 +121,12 @@
 
   // One season's line in a category. A player traded mid-season has a row per team: take the bigger one.
   function line(c, season) {
-    if (season === "career") return c.totals;
+    if (season === "career") {
+      const w = c.labels.indexOf("WAR");
+      if (w < 0 || num(c.totals[w]) != null) return c.totals;
+      const vals = (c.statistics || []).map((r) => num(r.stats[w])).filter((v) => v != null);
+      return vals.length ? c.totals.map((v, i) => (i === w ? vals.reduce((t, x) => t + x, 0).toFixed(1) : v)) : c.totals;
+    }
     const rows = (c.statistics || []).filter((r) => String(r.season?.year) === String(season));
     if (!rows.length) return null;
     return rows.sort((x, y) => (num(y.stats[0]) || 0) - (num(x.stats[0]) || 0))[0].stats;
@@ -181,7 +189,7 @@
 
   function bioView(a, b) {
     const ba = bio(a), bb = bio(b);
-    return `<section class="sec"><h3>Bio</h3><div class="rows bio">${Object.keys(ba).filter((k) => ba[k] || bb[k]).map((k) => row(k, ba[k], bb[k], false).replace(/<div class="bars">.*?<\/div>/s, "")).join("")}</div></section>
+    return `<section class="sec"><h3>Bio</h3><div class="rows bio">${Object.keys(ba).filter((k) => ba[k] || bb[k]).map((k) => row(k, ba[k], bb[k], false).replace(/<div class="split[^"]*">.*?<\/div>/s, "")).join("")}</div></section>
       <section class="sec"><h3>Honors</h3><div class="pills"><div>${honors(a)}</div><div>${honors(b)}</div></div></section>`;
   }
 
