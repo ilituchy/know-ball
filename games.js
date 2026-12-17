@@ -69,6 +69,7 @@
     WR: "wide receiver", TE: "tight end", FB: "fullback", DE: "defensive end", DT: "defensive tackle", LB: "linebacker", OLB: "linebacker", ILB: "linebacker", MLB: "linebacker",
     CB: "cornerback", S: "safety", FS: "safety", SS: "safety", SP: "starting pitcher", RP: "relief pitcher", P: "pitcher", "1B": "first baseman", "2B": "second baseman",
     "3B": "third baseman", LF: "left fielder", CF: "center fielder", RF: "right fielder", OF: "outfielder", DH: "designated hitter" };
+  const aOrAn = (w) => (/^[aeiou]/i.test(w) ? "an" : "a");
   const posName = (sport, p) => (sport === "mlb" && p === "SS" ? "shortstop" : POS[p] || p || "player");
 
   // ---------- Tiers and formats ----------
@@ -199,7 +200,7 @@
     const team = `<span class="tm">${q.team.logo ? `<img src="${esc(q.team.logo)}" alt="">` : ""}${esc(seasonName(q.sport, q.season))} ${esc(q.team.name || "")}</span>`;
     const ans = done ? `<span class="ans">${esc(q.answer)}</span>` : blanks(q.answer, hint);
     if (q.type === "college") return `<p class="q"><b>${esc(q.name)}</b>, ${esc(posName(q.sport, q.pos))} for the ${team}, played college ball at ${ans}.</p>`;
-    if (q.type === "who") return `<p class="q">${ans} played ${esc(posName(q.sport, q.pos))} for the ${team}.</p>`;
+    if (q.type === "who") return `<p class="q">${ans} was ${aOrAn(posName(q.sport, q.pos))} ${esc(posName(q.sport, q.pos))} for the ${team}.</p>`;
     const t = /^(AL|NL) /.test(q.title) ? q.title : `${LEAGUE[q.sport]} ${q.title.charAt(0).toLowerCase()}${q.title.slice(1)}`;
     const yr = esc(seasonName(q.sport, q.season));
     return /title$/.test(t) ? `<p class="q">${ans} won the ${yr} <b>${esc(t)}</b>.</p>` : `<p class="q">${ans} was the ${yr} <b>${esc(t)}</b>.</p>`;
