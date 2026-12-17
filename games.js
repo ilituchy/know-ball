@@ -200,7 +200,7 @@
     const team = `<span class="tm">${q.team.logo ? `<img src="${esc(q.team.logo)}" alt="">` : ""}${esc(seasonName(q.sport, q.season))} ${esc(q.team.name || "")}</span>`;
     const ans = done ? `<span class="ans">${esc(q.answer)}</span>` : blanks(q.answer, hint);
     if (q.type === "college") return `<p class="q"><b>${esc(q.name)}</b>, ${esc(posName(q.sport, q.pos))} for the ${team}, played college ball at ${ans}.</p>`;
-    if (q.type === "who") return `<p class="q">${ans} was ${aOrAn(posName(q.sport, q.pos))} ${esc(posName(q.sport, q.pos))} for the ${team}.</p>`;
+    if (q.type === "who") return `<p class="q">${ans} ${q.sport === "mlb" ? `was ${aOrAn(posName(q.sport, q.pos))}` : "played"} ${esc(posName(q.sport, q.pos))} for the ${team}.</p>`;
     const t = /^(AL|NL) /.test(q.title) ? q.title : `${LEAGUE[q.sport]} ${q.title.charAt(0).toLowerCase()}${q.title.slice(1)}`;
     const yr = esc(seasonName(q.sport, q.season));
     return /title$/.test(t) ? `<p class="q">${ans} won the ${yr} <b>${esc(t)}</b>.</p>` : `<p class="q">${ans} was the ${yr} <b>${esc(t)}</b>.</p>`;
