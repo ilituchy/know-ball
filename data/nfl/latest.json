@@ -1,55 +1,59 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "sport": "nfl",
   "league": "NFL",
   "player": {
-    "id": "2576399",
-    "name": "Nick Vannett",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2576399.png",
-    "jersey": "#87",
-    "position": "Tight End",
-    "espn_url": "https://www.espn.com/nfl/player/_/id/2576399/nick-vannett"
+    "id": "4372716",
+    "name": "Nikko Remigio",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372716.png",
+    "jersey": "#88",
+    "position": "Wide Receiver",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4372716/nikko-remigio"
   },
   "team": {
-    "name": "Baltimore Ravens",
-    "abbreviation": "BAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-    "color": "29126f"
+    "name": "Houston Texans",
+    "abbreviation": "HOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+    "color": "021018"
   },
   "facts": {
-    "Age": 33,
-    "Height": "6' 6\"",
-    "Weight": "261 lbs",
-    "From": "Westerville, OH",
-    "College": "Ohio State",
-    "Draft": "2016: Rd 3, Pk 94 (SEA)",
-    "Experience": "11th Season"
+    "Age": 27,
+    "Height": "5' 9\"",
+    "Weight": "187 lbs",
+    "From": "Orange, CA",
+    "College": "Fresno State",
+    "Draft": "Undrafted",
+    "Experience": "2nd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Nick Vannett ( VAN-eht; born March 6, 1993) is an American professional football tight end for the Baltimore Ravens of the National Football League (NFL). He played college football for the Ohio State Buckeyes and was a member of the Buckeyes team that won the 2015 College Football Playoff National Championship. Vannett was selected by the Seattle Seahawks in the third round of the 2016 NFL draft. He has played for an NFL-record ten  teams (tied with Tillie Voss and Shayne Graham). In addition to the Seahawks, he has also played for the Pittsburgh Steelers, Denver Broncos, New Orleans Saints, New York Giants, Los Angeles Chargers, Tennessee Titans, Minnesota Vikings, and Los Angeles Rams."
+        "text": "Nikko Remigio (born November 4, 1999) is an American professional football wide receiver and return specialist for the Houston Texans of the National Football League (NFL). He played college football for the California Golden Bears and Fresno State Bulldogs."
       },
       {
         "heading": "Early life",
-        "text": "Vannett attended Westerville Central High School in Westerville, Ohio, where he graduated in 2011. Vannett played high school football for the Warhawks football team. He achieved all-metro, all-OCC, and all-district selections in recognition of his contributions on the field. Vannett had 47 receptions for 606 yards and eight touchdowns as a senior. He also played baseball in his youth but did not pursue the sport into college."
+        "text": "Remigio was born on November 4, 1999, in Orange, California, to an American mother of mixed Black and White descent from Pontiac, Michigan, and a father of Filipino descent from Southern California whose family immigrated from the cities of Iloilo and Muntinlupa in the Philippines."
+      },
+      {
+        "heading": "High school career",
+        "text": "Remigio attended Mater Dei High School in Santa Ana, California. In three seasons on varsity, he caught 111 passes for 1,695 yards and 19 touchdowns. On June 16, 2017, Remigio committed to play college football for the California Golden Bears over offers from USC and Wisconsin."
       },
       {
         "heading": "College career",
-        "text": "Vannett committed to Ohio State on June 30, 2010, and signed his letter of intent on February 2, 2011. He redshirted his first year at Ohio State but played in the next four seasons playing in 53 games totaling 55 receptions for 585 yards and six touchdowns. Vannett played a key role in Ohio State’s run to their first national championship win since 2002. In the first quarter, he caught a one-yard touchdown, giving the Buckeyes a 14–7 lead in the contest where they ultimately prevailed 42–20 against the Oregon Ducks. Prior to his senior season, Vannett was ranked as the best tight end prospect by ESPN NFL Draft analyst Todd McShay."
+        "text": "Remigio played four seasons at California and made 97 receptions for 903 yards and 13 touchdowns. He also carried the ball 14 times for 75 yards and had 983 return yards and a kickoff return touchdown. Remigio's best season came in 2019 where he played in 12 games, hauling in 38 passes for 513 yards and three touchdowns. He also rushed for eight yards on three carries. After the conclusion of the 2021 season Remigio entered the transfer portal as a graduate transfer. Remigio transferred to Fresno State in 2022."
       },
       {
         "heading": "Lately",
-        "text": "On July 24, 2026, the Seattle Seahawks announced that they had re-signed Vannett. He was released by the Seahawks on August 30 as a part of final roster cuts. On September 2, 2026, the Baltimore Ravens signed Vannett to their practice squad. On October 7, he was signed to the active roster. On November 10, Vannett was released and re-signed to the practice squad the next day. He was signed back to the active roster on November 28."
+        "text": "On March 10, 2026, Remigio re-signed with the Chiefs. On November 11, he was waived. On November 12, 2026, Remigio was claimed off waivers by the Houston Texans."
       },
       {
         "heading": "Personal life",
-        "text": "Vannett graduated from Ohio State with a degree in sports industry."
+        "text": "Remigio has two younger brothers. He is married to Filipino professional track athlete Maureen Schrijvers, who represents the Philippines in the women's 400m dash and 4x400m relay."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Nick_Vannett",
-    "title": "Nick Vannett"
+    "url": "https://en.wikipedia.org/wiki/Nikko_Remigio",
+    "title": "Nikko Remigio"
   },
   "stats": {
     "labels": [
@@ -61,13 +65,23 @@
     ],
     "rows": [
       {
+        "name": "2026",
+        "values": [
+          "1",
+          "1",
+          "2",
+          "2.0",
+          "0"
+        ]
+      },
+      {
         "name": "Career",
         "values": [
-          "108",
-          "150",
-          "1,012",
-          "9.4",
-          "9"
+          "4",
+          "8",
+          "71",
+          "17.8",
+          "0"
         ]
       }
     ]
@@ -75,10 +89,10 @@
   "recent_games": [
     {
       "date": "2026-12-13T18:00:00.000+00:00",
-      "opponent": "TB",
-      "at_vs": "vs",
+      "opponent": "WSH",
+      "at_vs": "@",
       "result": "L",
-      "score": "33-32",
+      "score": "22-19 OT",
       "stats": {
         "REC": "0",
         "TGTS": "0",
@@ -88,11 +102,24 @@
     },
     {
       "date": "2026-11-29T18:00:00.000+00:00",
-      "opponent": "HOU",
-      "at_vs": "@",
-      "result": "L",
+      "opponent": "BAL",
+      "at_vs": "vs",
+      "result": "W",
       "score": "26-23 OT",
       "stats": {
+        "REC": "1",
+        "TGTS": "1",
+        "YDS": "2",
+        "TD": "0"
+      }
+    },
+    {
+      "date": "2026-11-20T01:15:00.000+00:00",
+      "opponent": "IND",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "26-3",
+      "stats": {
         "REC": "0",
         "TGTS": "0",
         "YDS": "0",
@@ -100,11 +127,11 @@
       }
     },
     {
-      "date": "2026-11-22T18:00:00.000+00:00",
-      "opponent": "CAR",
+      "date": "2026-11-15T18:00:00.000+00:00",
+      "opponent": "CLE",
       "at_vs": "@",
       "result": "L",
-      "score": "35-33",
+      "score": "27-24",
       "stats": {
         "REC": "0",
         "TGTS": "0",
@@ -113,24 +140,11 @@
       }
     },
     {
-      "date": "2026-11-17T01:15:00.000+00:00",
-      "opponent": "LAC",
+      "date": "2026-11-08T18:00:00.000+00:00",
+      "opponent": "NYJ",
       "at_vs": "vs",
-      "result": "L",
-      "score": "23-20",
-      "stats": {
-        "REC": "0",
-        "TGTS": "0",
-        "YDS": "0",
-        "TD": "0"
-      }
-    },
-    {
-      "date": "2026-11-06T01:15:00.000+00:00",
-      "opponent": "JAX",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "33-10",
+      "result": "W",
+      "score": "35-12",
       "stats": {
         "REC": "0",
         "TGTS": "0",
@@ -140,34 +154,30 @@
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Nick+Vannett+NFL+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Nikko+Remigio+NFL+highlights",
     "videos": [
       {
-        "id": "NkuDpCjjFZQ",
-        "title": "Nick Vannett || \"Welcome to Denver\" || Career Highlights"
+        "id": "k8rTjqGmA3U",
+        "title": "Nikko Remigio 2022 Highlights | Fresno State WR | 2023 NFL Draft Prospect"
       },
       {
-        "id": "lr-GMgI43YA",
-        "title": "Nick Vannett NFL highlights"
+        "id": "2wmYv1eSHyA",
+        "title": "63-yard opening kickoff return! Remigio opens Divisional Round loudly"
       },
       {
-        "id": "uXKdH6xbojY",
-        "title": "Jalen Milroe finds Nick Vannett for the TD"
+        "id": "kG_uqi93oo4",
+        "title": "Nikko Remigio’s 48-yard kick return gets Texans inside Commanders’ territory quickly | NFL Highlight"
       }
     ]
   },
   "news": [
     {
-      "headline": "New Orleans Saints lose TE Nick Vannett for weeks, source says; injuries piling up as season nears",
-      "url": "https://www.espn.com/nfl/story/_/id/32082816/new-orleans-saints-lose-te-nick-vannett-weeks-source-says-injuries-piling-season-nears"
+      "headline": "Nikko Remigio makes catch for 7-yard TD",
+      "url": "http://www.espn.com/video/clip?id=32190187"
     },
     {
-      "headline": "Broncos agree to 2-year, $5.7M deal with TE Nick Vannett, source says",
-      "url": "http://www.espn.com/nfl/story/_/id/28937626/broncos-agree-2-year-57m-deal-te-nick-vannett-per-reports"
-    },
-    {
-      "headline": "Seahawks trade TE Vannett to Steelers for pick",
-      "url": "http://www.espn.com/nfl/story/_/id/27694613/seahawks-trade-te-vannett-steelers-pick"
+      "headline": "Garbers finds Remigio in the end zone for a Cal TD",
+      "url": "https://www.espn.com/video/clip?id=28398026"
     }
   ]
 }

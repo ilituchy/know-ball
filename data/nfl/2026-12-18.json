@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-18",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4870612",
+    "name": "Zachariah Branch",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870612.png",
+    "jersey": "#17",
+    "position": "Wide Receiver",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4870612/zachariah-branch"
+  },
+  "team": {
+    "name": "Atlanta Falcons",
+    "abbreviation": "ATL",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+    "color": "a71930"
+  },
+  "facts": {
+    "Age": 22,
+    "Height": "5' 10\"",
+    "Weight": "180 lbs",
+    "From": "Las Vegas, NV",
+    "College": "Georgia",
+    "Draft": "2026: Rd 3, Pk 79 (ATL)",
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Zachariah Eric Branch (born March 29, 2004) is an American professional football wide receiver and kick returner for the Atlanta Falcons of the National Football League (NFL). He played college football for the USC Trojans and the Georgia Bulldogs and was selected by the Falcons in the third round of the 2026 NFL draft."
+      },
+      {
+        "heading": "Early life",
+        "text": "Branch was born on March 29, 2004, the youngest of two sons to Sheve and Renee Branch. Branch Welcomed a Son in June named Zachariah Branch Jr. His father is a sports performance coach. Branch and his brother grew up attending USC football games. Branch was raised in Las Vegas and attended Bishop Gorman High School. He was one of the top players in the 2023 college football recruiting class, ranked No. 6 nationally by ESPN and No. 9 by 247Sports. He was the top wide receiver in the class."
+      },
+      {
+        "heading": "College career",
+        "text": "Branch enrolled at the University of Southern California in early 2023. In June 2023, he was recorded on a treadmill sprint at 26 miles per hour, close to Usain Bolt's top speed. Prior to the start of the 2023 season, he was selected by 247Sports as a true freshman preseason All-American. In his college football debut, Branch tallied 232 all-purpose yards, including his first touchdown reception and a 96-yard kickoff return. Following his first game, the Los Angeles Times wrote that his \"feats had even his opponents in awe\", and his speed and ability to change direction drew comparisons to Reggie Bush. In December 2024, Branch entered the transfer portal."
+      },
+      {
+        "heading": "Lately",
+        "text": "Branch was selected in third round, 79th overall by the Atlanta Falcons in the 2026 NFL draft."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Branch is a great–nephew of Cliff Branch, a Hall of Fame wide receiver who won Super Bowls XI, XV, and XVIII with the Oakland / Los Angeles Raiders. On April 19, 2026, Branch was arrested in Athens, Georgia on two charges of obstruction; the charges stemmed from an incident in which Branch allegedly blocked a public sidewalk and failed to follow instructions from law enforcement. On June 3, it was announced that the charges against Branch had been dropped."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Zachariah_Branch",
+    "title": "Zachariah Branch"
+  },
+  "stats": {
+    "labels": [
+      "REC",
+      "TGTS",
+      "YDS",
+      "AVG",
+      "TD"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "15",
+          "22",
+          "100",
+          "6.7",
+          "0"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "15",
+          "22",
+          "100",
+          "6.7",
+          "0"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-13T18:00:00.000+00:00",
+      "opponent": "CLE",
+      "at_vs": "@",
+      "result": "L",
+      "score": "27-13",
+      "stats": {
+        "REC": "3",
+        "TGTS": "5",
+        "YDS": "22",
+        "TD": "0"
+      }
+    },
+    {
+      "date": "2026-12-06T18:00:00.000+00:00",
+      "opponent": "DET",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "20-12",
+      "stats": {
+        "REC": "2",
+        "TGTS": "5",
+        "YDS": "14",
+        "TD": "0"
+      }
+    },
+    {
+      "date": "2026-11-01T18:00:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "@",
+      "result": "L",
+      "score": "16-0",
+      "stats": {
+        "REC": "0",
+        "TGTS": "0",
+        "YDS": "0",
+        "TD": "0"
+      }
+    },
+    {
+      "date": "2026-10-25T17:00:00.000+00:00",
+      "opponent": "SF",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "29-20",
+      "stats": {
+        "REC": "1",
+        "TGTS": "2",
+        "YDS": "9",
+        "TD": "0"
+      }
+    },
+    {
+      "date": "2026-10-18T17:00:00.000+00:00",
+      "opponent": "CHI",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "31-23",
+      "stats": {
+        "REC": "2",
+        "TGTS": "2",
+        "YDS": "9",
+        "TD": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Zachariah+Branch+NFL+highlights",
+    "videos": [
+      {
+        "id": "4CVWTEvlfPE",
+        "title": "Zachariah Branch | 2025 Highlights"
+      },
+      {
+        "id": "nRVqiaqQYdU",
+        "title": "Zachariah Branch Highlights | 2026 Preseason"
+      },
+      {
+        "id": "fGcuwNReiIg",
+        "title": "Zachariah Branch 🔥 Shiftiest WR in College Football ᴴᴰ"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Falcons WR Zachariah Branch charges dropped, attorney says",
+      "url": "https://www.espn.com/nfl/story/_/id/48957177/falcons-wr-zachariah-branch-charges-dropped"
+    },
+    {
+      "headline": "Falcons believe rookie WR Branch fits new scheme",
+      "url": "https://www.espn.com/nfl/story/_/id/48677316/atlanta-falcons-rookie-zachariah-branch-2026-outlook"
+    },
+    {
+      "headline": "NFL draft prospect Zachariah Branch arrested in Georgia",
+      "url": "https://www.espn.com/nfl/story/_/id/48532665/nfl-draft-prospect-zachariah-branch-arrested-georgia"
+    }
+  ]
+}
