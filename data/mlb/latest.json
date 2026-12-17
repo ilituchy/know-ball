@@ -1,182 +1,167 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "39635",
-    "name": "Hunter Greene",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/39635.png",
-    "jersey": "#21",
-    "position": "Starting Pitcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/39635"
+    "id": "5136815",
+    "name": "Zach Cole",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/5136815.png",
+    "jersey": "#16",
+    "position": "Left Fielder",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/5136815"
   },
   "team": {
-    "name": "Cincinnati Reds",
-    "abbreviation": "CIN",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/cin.png",
-    "color": "c6011f"
+    "name": "Houston Astros",
+    "abbreviation": "HOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/hou.png",
+    "color": "002d62"
   },
   "facts": {
-    "Age": 27,
-    "Height": "6' 5\"",
-    "Weight": "242 lbs",
-    "From": "Los Angeles, CA",
+    "Age": 26,
+    "Height": "6' 2\"",
+    "Weight": "190 lbs",
+    "From": "Springfield, MO",
     "College": null,
-    "Draft": "2017: Rd 1, Pk 2 (CIN)",
-    "Experience": "5th Season"
+    "Draft": null,
+    "Experience": "2nd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Christian Hunter Greene (born August 6, 1999) is an American professional baseball pitcher for the Cincinnati Reds of Major League Baseball (MLB). The Reds selected him second overall in the 2017 MLB draft. Born in Los Angeles, California, Greene learned how to pitch at the Major League Baseball Urban Youth Academy in Compton. His fastball velocity was already 93 mph (150 km/h) during his first year at Notre Dame High School, and by the time he graduated in 2017, it was up to 102 mph (164 km/h). The Reds drafted Greene out of high school, and he joined their farm system rather than playing college baseball."
-      },
-      {
-        "heading": "Early life",
-        "text": "Greene was born on August 6, 1999, in Los Angeles, California. His mother Senta worked as an educational consultant, while his father Russell worked as a private investigator for Johnnie Cochran. In 2007, when he was seven years old, he joined the Major League Baseball Urban Youth Academy in Compton, California. Greene learned how to pitch at the instructional facility and appeared in several youth showcase events hosted by Major League Baseball (MLB), such as the Junior Home Run Derby at the 2016 MLB All-Star Game at Petco Park. At Notre Dame High School in Sherman Oaks, Los Angeles, Greene played shortstop when he was not pitching."
+        "text": "Zachary Robert Cole (born August 4, 2000) is an American professional baseball outfielder for the Houston Astros of Major League Baseball (MLB). He made his MLB debut in 2025."
       },
       {
         "heading": "Lately",
-        "text": "On May 7, Greene exited a game against the Atlanta Braves after pitching only three innings, having sustained a groin injury. A day later, it was revealed that Greene had suffered a grade 1 groin strain; he was placed on the 15-day injured list. Greene made his return from the IL on May 23 against the Chicago Cubs, where he pitched four innings, giving up three hits, two earned runs and walking a batter while striking out three. However, the Cubs scored 11 runs in the last three innings off of Cincinnati's bullpen, defeating the Reds, 13–6, and leaving Greene with a no decision."
-      },
-      {
-        "heading": "Personal life",
-        "text": "Greene and his family live in Stevenson Ranch, California. He has two younger siblings. His sister was diagnosed with leukemia when she was five years old but went into remission four years later. Outside of baseball, Greene enjoys painting and playing the violin. He has a French Bulldog, Ross."
+        "text": "Cole began the 2025 season with the Double-A Corpus Christi Hooks, and later received a promotion to the Triple-A Sugar Land Space Cowboys; in 97 appearances for the two affiliates, he batted .279/.377/.539 with 19 home runs, 65 RBI, and 18 stolen bases. On September 12, 2025, Cole was selected to the 40-man roster and promoted to the major leagues for the first time. He made his debut starting in left field on the same day against the Atlanta Braves, recording a home run on the first pitch of his first major league at-bat and a total of four RBI in a 11–3 win."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Hunter_Greene",
-    "title": "Hunter Greene"
+    "url": "https://en.wikipedia.org/wiki/Zach_Cole",
+    "title": "Zach Cole"
   },
   "stats": {
     "labels": [
       "GP",
-      "GS",
-      "IP",
-      "ERA",
+      "AB",
+      "H",
+      "AVG",
+      "HR",
+      "RBI",
       "BB",
-      "K"
+      "SO"
     ],
     "rows": [
       {
         "name": "2026",
         "values": [
-          "5",
-          "5",
-          "27.2",
-          "6.83",
-          "9",
-          "33"
+          "19",
+          "51",
+          "8",
+          ".157",
+          "3",
+          "8",
+          "1",
+          "21"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "96",
-          "96",
-          "523.1",
-          "3.82",
-          "188",
-          "650"
+          "34",
+          "98",
+          "20",
+          ".204",
+          "7",
+          "19",
+          "6",
+          "41"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-07-31T22:10:00.000+00:00",
+      "date": "2026-06-04T00:10:00.000+00:00",
       "opponent": "PIT",
       "at_vs": "vs",
       "result": "W",
-      "score": "8-7",
+      "score": "11-9",
       "stats": {
-        "IP": "6.0",
-        "H": "7",
-        "ER": "4",
-        "K": "4"
+        "AB": "0",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
       }
     },
     {
-      "date": "2026-07-25T23:15:00.000+00:00",
-      "opponent": "STL",
-      "at_vs": "@",
-      "result": "L",
-      "score": "7-0",
-      "stats": {
-        "IP": "5.1",
-        "H": "8",
-        "ER": "6",
-        "K": "3"
-      }
-    },
-    {
-      "date": "2026-07-19T19:10:00.000+00:00",
-      "opponent": "COL",
+      "date": "2026-05-25T23:05:00.000+00:00",
+      "opponent": "TEX",
       "at_vs": "@",
       "result": "W",
-      "score": "9-6",
+      "score": "9-0",
       "stats": {
-        "IP": "6.0",
-        "H": "4",
-        "ER": "3",
-        "K": "7"
+        "AB": "1",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
       }
     },
     {
-      "date": "2026-07-10T23:10:00.000+00:00",
+      "date": "2026-05-23T18:20:00.000+00:00",
       "opponent": "CHC",
-      "at_vs": "vs",
+      "at_vs": "@",
       "result": "W",
-      "score": "4-0",
+      "score": "3-0",
       "stats": {
-        "IP": "7.0",
-        "H": "3",
-        "ER": "0",
-        "K": "12"
+        "AB": "3",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
       }
     },
     {
-      "date": "2026-07-04T23:10:00.000+00:00",
-      "opponent": "BAL",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "8-5",
+      "date": "2026-05-22T18:20:00.000+00:00",
+      "opponent": "CHC",
+      "at_vs": "@",
+      "result": "W",
+      "score": "4-2",
       "stats": {
-        "IP": "3.1",
-        "H": "7",
-        "ER": "8",
-        "K": "7"
+        "AB": "4",
+        "H": "0",
+        "HR": "0",
+        "RBI": "1"
+      }
+    },
+    {
+      "date": "2026-05-20T17:40:00.000+00:00",
+      "opponent": "MIN",
+      "at_vs": "@",
+      "result": "L",
+      "score": "4-1",
+      "stats": {
+        "AB": "1",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Hunter+Greene+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Zach+Cole+MLB+highlights",
     "videos": [
       {
-        "id": "Sjph1hhwS9I",
-        "title": "Hunter Greene continues to emerge as a top starter in MLB! 🔥 (2025 season highlights)"
+        "id": "uoK52yjox9A",
+        "title": "Zach Cole's 1st home run of the 2026 season"
       },
       {
-        "id": "vUxgtj1OZIk",
-        "title": "Hunter Greene | 2025 Highlights"
+        "id": "VyL1yIArSb4",
+        "title": "Road to the Stros: Zach Cole | The MLB Debut Every Kid Dreams About | S2E1"
       },
       {
-        "id": "pNxl8o2NWNw",
-        "title": "Hunter Greene Strikes Out 12 over 7 Shutout Innings vs Cubs!"
+        "id": "It8SpDoVEso",
+        "title": "FIRST CAREER HOMER IN HIS VERY FIRST AT-BAT! A SPECIAL family reaction for Zach Cole's 1st homer ❤️"
       }
     ]
   },
-  "news": [
-    {
-      "headline": "Reds' Greene could miss 2027 season after Tommy John surgery",
-      "url": "https://www.espn.com/mlb/story/_/id/49601602/reds-greene-miss-2027-season-tommy-john-surgery"
-    },
-    {
-      "headline": "Reds' Hunter Greene to have season-ending surgery for torn UCL",
-      "url": "https://www.espn.com/mlb/story/_/id/49574527/reds-hunter-greene-season-ending-surgery-torn-ucl"
-    },
-    {
-      "headline": "Reds' Hunter Greene put on IL with right elbow soreness",
-      "url": "https://www.espn.com/mlb/story/_/id/49540629/reds-hunter-greene-placed-il-right-elbow-soreness"
-    }
-  ]
+  "news": []
 }

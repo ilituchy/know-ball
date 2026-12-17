@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-18",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "4417230",
+    "name": "Gavin Stone",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4417230.png",
+    "jersey": "#35",
+    "position": "Starting Pitcher",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/4417230"
+  },
+  "team": {
+    "name": "Los Angeles Dodgers",
+    "abbreviation": "LAD",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/lad.png",
+    "color": "005a9c"
+  },
+  "facts": {
+    "Age": 28,
+    "Height": "6' 1\"",
+    "Weight": "175 lbs",
+    "From": "Lake City, AR",
+    "College": "Central Arkansas",
+    "Draft": "2020: Rd 5, Pk 159 (LAD)",
+    "Experience": "2nd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Gavin Blaine Stone (born October 15, 1998) is an American professional baseball pitcher for the Los Angeles Dodgers of Major League Baseball (MLB). He made his MLB debut in 2023."
+      },
+      {
+        "heading": "Lately",
+        "text": "During spring training in 2024, manager Dave Roberts announced that Stone would break camp as the team's fifth starter in the rotation. On June 26, Stone pitched a four hit complete game shutout against the Chicago White Sox, the first by a Dodgers rookie pitcher since Hyun-jin Ryu in 2013. Stone made a team high 25 starts for the Dodgers in 2024, with a 11–5 record and 3.53 ERA while striking out 116 batters. He was shut down on September 6 due to shoulder inflammation which ultimately ended his season. Stone underwent shoulder surgery on October 9 and it was announced that he would miss the 2025 season while recovering."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Stone grew up a St. Louis Cardinals fan."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Gavin_Stone",
+    "title": "Gavin Stone"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "GS",
+      "IP",
+      "ERA",
+      "BB",
+      "K"
+    ],
+    "rows": [
+      {
+        "name": "Career",
+        "values": [
+          "33",
+          "29",
+          "171.1",
+          "4.52",
+          "50",
+          "138"
+        ]
+      }
+    ]
+  },
+  "recent_games": [],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Gavin+Stone+MLB+highlights",
+    "videos": [
+      {
+        "id": "_QNLufwORug",
+        "title": "Gavin Stone 2024 Highlights!"
+      },
+      {
+        "id": "aP9oEiix81U",
+        "title": "Gavin Stone 2024 MLB Rookie Highlights"
+      },
+      {
+        "id": "L90FT1_q_bU",
+        "title": "Gavin Stone Strikes Out Career High 10 Batters vs Mariners!!"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Dodgers P Stone has inflammation, no structural damage in shoulder",
+      "url": "https://www.espn.com/mlb/story/_/id/48091813/dodgers-p-stone-inflammation-no-structural-damage-shoulder"
+    },
+    {
+      "headline": "Dodgers rotation takes another hit as Gavin Stone put on IL",
+      "url": "https://www.espn.com/mlb/story/_/id/41155124/dodgers-rotation-takes-another-hit-gavin-stone-put-il"
+    },
+    {
+      "headline": "Dodgers recall lefty Alex Vesia from Triple-A, option righty Gavin Stone",
+      "url": "https://www.espn.com/mlb/story/_/id/37761745/dodgers-recall-alex-vesia-triple-option-gavin-stone"
+    }
+  ]
+}
