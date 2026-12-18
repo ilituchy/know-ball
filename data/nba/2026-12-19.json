@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-19",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "2581018",
+    "name": "Kentavious Caldwell-Pope",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2581018.png",
+    "jersey": "#1",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nba/player/_/id/2581018/kentavious-caldwell-pope"
+  },
+  "team": {
+    "name": "Philadelphia 76ers",
+    "abbreviation": "PHI",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+    "color": "1d428a"
+  },
+  "facts": {
+    "Age": 33,
+    "Height": "6' 5\"",
+    "Weight": "213 lbs",
+    "From": "Thomaston, GA",
+    "College": "Georgia",
+    "Draft": "2013: Rd 1, Pk 8 (DET)",
+    "Experience": "14th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Kentavious Tannell Caldwell-Pope ( ken-TAY-vee-əs; né  Caldwell; born February 18, 1993), also known by his initials KCP, is an American professional basketball player for the Philadelphia 76ers of the National Basketball Association (NBA). He was named a McDonald's All-American as one of the top high school basketball players in the class of 2011. He played college basketball for two years with the Georgia Bulldogs in the Southeastern Conference (SEC), and was voted the SEC Player of the Year as a sophomore in 2013. Caldwell-Pope was selected with the eighth overall pick in the 2013 NBA draft by the Detroit Pistons."
+      },
+      {
+        "heading": "Early life",
+        "text": "Caldwell-Pope was born as Kentavious Caldwell to Rhonda Caldwell and Lawrence Pope. He decided to add his father's surname to his own when he was a junior in high school."
+      },
+      {
+        "heading": "High school career",
+        "text": "Caldwell-Pope was a highly heralded player in high school. As a senior, he averaged 31 points and 8.2 rebounds per game at Greenville High School in Greenville, Georgia. He led the Patriots to the State Class A Final Four in 2011 and to consecutive Sweet 16 berths in 2009–10. He was named to several prominent high school All-America teams as a senior, including being selected to play in the 2011 McDonald's All-American Game and the Jordan Brand Classic. As a senior, he was rated the nation's No. 3 shooting guard prospect, the No. 12 prospect overall, by recruiting analysts for Rivals.com."
+      },
+      {
+        "heading": "College career",
+        "text": "As a freshman at Georgia, Caldwell-Pope was named to the Coaches' Freshman All-SEC Team, which also included NBA lottery picks Bradley Beal, Anthony Davis, and Michael Kidd-Gilchrist. His highest output as a freshman was 25 points against Ole Miss, which was the most by a UGA freshman in almost 13 years. As a sophomore, Caldwell-Pope was named SEC Player of the Year after averaging 18.5 points and 7.1 rebounds per game. In his final collegiate game, he scored a career-high 32 points and 13 rebounds in a loss against LSU at the SEC tournament in Nashville. He declared for the NBA draft after the season."
+      },
+      {
+        "heading": "Lately",
+        "text": "On August 5, 2026, Caldwell-Pope signed a one-year, $3.9 million contract with the Philadelphia 76ers. On October 20, 2026, Caldwell-Pope made his 76ers debut, recording 10 points and four rebounds in a 106–100 win over the New York Knicks."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Caldwell-Pope married partner McKenzie Redmon in June 2016. They have three sons and one daughter."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Kentavious_Caldwell-Pope",
+    "title": "Kentavious Caldwell-Pope"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "28",
+          "23.9",
+          "6.0",
+          "2.5",
+          "1.5",
+          "43.1",
+          "42.7"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "991",
+          "29.1",
+          "10.9",
+          "2.9",
+          "1.9",
+          "42.7",
+          "36.6"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-18T00:00:00.000+00:00",
+      "opponent": "DAL",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "111-108",
+      "stats": {
+        "MIN": "16",
+        "PTS": "0",
+        "REB": "1",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-12-15T00:00:00.000+00:00",
+      "opponent": "ORL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "133-101",
+      "stats": {
+        "MIN": "25",
+        "PTS": "6",
+        "REB": "2",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-13T00:30:00.000+00:00",
+      "opponent": "ORL",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "118-100",
+      "stats": {
+        "MIN": "30",
+        "PTS": "11",
+        "REB": "2",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-12-11T00:00:00.000+00:00",
+      "opponent": "DET",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "110-93",
+      "stats": {
+        "MIN": "25",
+        "PTS": "3",
+        "REB": "1",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-05T00:00:00.000+00:00",
+      "opponent": "ATL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "107-98",
+      "stats": {
+        "MIN": "24",
+        "PTS": "4",
+        "REB": "0",
+        "AST": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Kentavious+Caldwell-Pope+NBA+highlights",
+    "videos": [
+      {
+        "id": "kioE0VsjkN0",
+        "title": "Kentavious Caldwell-Pope 2022-23 NBA Finals Highlights | DEN vs. MIA"
+      },
+      {
+        "id": "0Pix2x_7qhk",
+        "title": "Kentavious Caldwell-Pope - 11 Points, 2 Assists, 1 Rebound vs Bucks - 2026-27 Regular Season"
+      },
+      {
+        "id": "LFS1yICXKcY",
+        "title": "Kentavious Caldwell-Pope 2023-2024 Season Highlights 🎥"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Kentavious Caldwell-Pope cites team chemistry as key to 76ers' success",
+      "url": "https://www.espn.com/nba/story/_/id/50168000/kentavious-caldwell-pope-cites-team-chemistry-key-76ers"
+    },
+    {
+      "headline": "Sources: Caldwell-Pope to join 76ers after Grizzlies buyout",
+      "url": "https://www.espn.com/nba/story/_/id/49449509/sources-caldwell-pope-join-76ers-grizzlies-buyout"
+    },
+    {
+      "headline": "Sources: Caldwell-Pope opts into $21.6M deal with Grizzlies",
+      "url": "https://www.espn.com/nba/story/_/id/49120723/sources-caldwell-pope-opts-216-million-deal-grizzlies"
+    }
+  ]
+}
