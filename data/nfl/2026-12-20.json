@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-20",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4879561",
+    "name": "Skyler Thomas",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4879561.png",
+    "jersey": "#38",
+    "position": "Safety",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4879561/skyler-thomas"
+  },
+  "team": {
+    "name": "Chicago Bears",
+    "abbreviation": "CHI",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+    "color": "0b1c3a"
+  },
+  "facts": {
+    "Age": 23,
+    "Height": "6' 2\"",
+    "Weight": "191 lbs",
+    "From": "Menlo Park, CA",
+    "College": "Oregon State",
+    "Draft": "Undrafted",
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Skyler Thomas (born September 17, 2003) is an American professional football safety for the Chicago Bears of the National Football League (NFL). He played college football for the Oregon State Beavers and he was signed as an undrafted free agent by the Bears in 2026."
+      },
+      {
+        "heading": "Early life",
+        "text": "Thomas attended Menlo-Atherton High School in Atherton, California, before transferring to Heard County High School in Franklin, Georgia, for his senior season. He was rated as a three-star recruit by 247Sports and committed to play college football for the Oregon State Beavers over California."
+      },
+      {
+        "heading": "College career",
+        "text": "As a freshman in 2021, Thomas played in 12 games, where he notched his first-career interception. In the 2022 season, he totaled 29 tackles with one being for a loss and a fumble recovery. Heading into the 2023 season, he was expected to be a major contributor, but suffered a season-ending knee injury in training camp. In 2024, Thomas posted a team-high 81 tackles, nine pass deflections, and an interception. In the 2025 season, he played in all 12 games, notching 78 tackles, four pass deflections, and an interception."
+      },
+      {
+        "heading": "Lately",
+        "text": "Thomas was signed as an undrafted free agent by the Chicago Bears after the conclusion of the 2026 NFL draft."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Skyler_Thomas",
+    "title": "Skyler Thomas"
+  },
+  "stats": {
+    "labels": [
+      "TOT",
+      "SOLO",
+      "SACK",
+      "FF",
+      "INT",
+      "PD"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "8",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "8",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-13T18:00:00.000+00:00",
+      "opponent": "MIA",
+      "at_vs": "@",
+      "result": "W",
+      "score": "29-23",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-12-06T18:00:00.000+00:00",
+      "opponent": "JAX",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "27-9",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-26T18:00:00.000+00:00",
+      "opponent": "DET",
+      "at_vs": "@",
+      "result": "W",
+      "score": "39-35",
+      "stats": {
+        "TOT": "1",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-22T18:00:00.000+00:00",
+      "opponent": "NO",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "21-13",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-09T01:20:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "27-24",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Skyler+Thomas+NFL+highlights",
+    "videos": [
+      {
+        "id": "L2unamZ2fvE",
+        "title": "Skyler Thomas Highlights | Safety | Oregon State | 2026 NFL Draft"
+      },
+      {
+        "id": "JGd0vAjnkHE",
+        "title": "Skyler Thomas Highlights 🔥 | Welcome to the Bears"
+      },
+      {
+        "id": "IKRttU7BeXk",
+        "title": "Skyler Thomas Official Washington State Highlights ᴴᴰ"
+      }
+    ]
+  },
+  "news": []
+}
