@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-21",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "4706557",
+    "name": "Chris Youngblood",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4706557.png",
+    "jersey": "#11",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nba/player/_/id/4706557/chris-youngblood"
+  },
+  "team": {
+    "name": "Portland Trail Blazers",
+    "abbreviation": "POR",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+    "color": "e03a3e"
+  },
+  "facts": {
+    "Age": 24,
+    "Height": "6' 4\"",
+    "Weight": "221 lbs",
+    "From": "Tuscaloosa, AL",
+    "College": "Alabama",
+    "Draft": "Undrafted",
+    "Experience": "2nd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Christopher Youngblood (born February 9, 2002) is an American professional basketball player for the Portland Trail Blazers of the National Basketball Association (NBA), on a two-way contract with the Rip City Remix of the NBA G League. He played college basketball for the Kennesaw State Owls, South Florida Bulls, and Alabama Crimson Tide."
+      },
+      {
+        "heading": "College career",
+        "text": "Coming to Kennesaw State from East Coweta High School, Youngblood was a three-year starter for the Owls. He averaged double-figures and improved his scoring average in each season. As a junior in the 2022–23 season, he led the Owls to their first NCAA tournament berth, earning first-team All-Atlantic Sun Conference honors. After three seasons at Kennesaw State, Youngblood followed coach Amir Abdur-Rahim, transferring to South Florida with Owl teammates Brandon Stroud and Kasen Jennings. The trio led the Bulls to a surprising American Athletic Conference regular season title. Youngblood averaged 15.3 points per game and was named the AAC co-Player of the Year."
+      },
+      {
+        "heading": "Lately",
+        "text": "After going undrafted in the 2025 NBA draft, Youngblood signed an NBA Summer League deal with the Oklahoma City Thunder. After an impressive preseason with the team, he signed a two-way contract with the Thunder on October 18, 2025. Youngblood made 32 appearances for Oklahoma City, recording averages of 2.0 points, 0.9 rebounds, and 0.3 assists. He was waived by the Thunder on February 6, 2026. On March 2, 2026, Youngblood signed a two-way contract with the Portland Trail Blazers."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Chris_Youngblood_(basketball)",
+    "title": "Chris Youngblood (basketball)"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "11",
+          "10.3",
+          "4.0",
+          "1.1",
+          "0.6",
+          "33.3",
+          "30.3"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "45",
+          "6.6",
+          "2.6",
+          "0.9",
+          "0.4",
+          "34.3",
+          "32.2"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-18T00:00:00.000+00:00",
+      "opponent": "IND",
+      "at_vs": "@",
+      "result": "W",
+      "score": "108-100",
+      "stats": {
+        "MIN": "2",
+        "PTS": "0",
+        "REB": "0",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-12-16T04:00:00.000+00:00",
+      "opponent": "DEN",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "120-111",
+      "stats": {
+        "MIN": "1",
+        "PTS": "3",
+        "REB": "0",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-11T01:00:00.000+00:00",
+      "opponent": "DAL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "129-95",
+      "stats": {
+        "MIN": "14",
+        "PTS": "0",
+        "REB": "2",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-12-06T03:00:00.000+00:00",
+      "opponent": "MEM",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "102-88",
+      "stats": {
+        "MIN": "8",
+        "PTS": "5",
+        "REB": "0",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-12-04T03:00:00.000+00:00",
+      "opponent": "UTAH",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "118-109",
+      "stats": {
+        "MIN": "8",
+        "PTS": "0",
+        "REB": "2",
+        "AST": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Chris+Youngblood+NBA+highlights",
+    "videos": [
+      {
+        "id": "0GssWQCmVls",
+        "title": "Chris Youngblood Highlights (20 Points, 5 Rebounds) | July 13, 2026 vs. Timberwolves"
+      },
+      {
+        "id": "9-_yPR2DPd0",
+        "title": "Chris Youngblood 2024-25 Highlights | HD | Regular Season"
+      },
+      {
+        "id": "mfGQGSvik5g",
+        "title": "Chris Youngblood Scored A CAREER-HIGH 35 PTS In Win Over Spurs"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Yang, Youngblood lead Trail Blazers past Timberwolves",
+      "url": "http://www.espn.com/nba-summer-league/recap/_/gameId/401881858/league/nba-summer-las-vegas"
+    },
+    {
+      "headline": "Chris Youngblood fights off defender for and-1",
+      "url": "https://www.espn.com/video/clip/_/id/49355588/chris-youngblood-fights-defender-1"
+    },
+    {
+      "headline": "Chris Youngblood gets the hoop and the harm",
+      "url": "https://www.espn.com/video/clip/_/id/49347012/chris-youngblood-gets-hoop-harm"
+    }
+  ]
+}
