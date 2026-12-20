@@ -1,43 +1,47 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "4722916",
-    "name": "Luis Perales",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4722916.png",
-    "jersey": "#43",
+    "id": "4991251",
+    "name": "Justin Hagenman",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4991251.png",
+    "jersey": "#47",
     "position": "Relief Pitcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/4722916"
+    "espn_url": "https://www.espn.com/mlb/player/_/id/4991251"
   },
   "team": {
-    "name": "Washington Nationals",
-    "abbreviation": "WSH",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/wsh.png",
-    "color": "ab0003"
+    "name": "New York Mets",
+    "abbreviation": "NYM",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/nym.png",
+    "color": "002d72"
   },
   "facts": {
-    "Age": 23,
-    "Height": "6' 0\"",
-    "Weight": "160 lbs",
-    "From": "Guacara, Venezuela",
-    "College": null,
+    "Age": 30,
+    "Height": "6' 3\"",
+    "Weight": "205 lbs",
+    "From": "Voorhees, NJ",
+    "College": "Penn State",
     "Draft": null,
-    "Experience": "1st Season"
+    "Experience": "2nd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Luis Alexis Perales (born April 14, 2003) is a Venezuelan professional baseball pitcher for the Washington Nationals of Major League Baseball (MLB). He made his MLB debut in 2026."
+        "text": "Justin Michael Hagenman (born October 7, 1996) is an American professional baseball pitcher for the New York Mets of Major League Baseball (MLB). He made his MLB debut in 2025."
+      },
+      {
+        "heading": "Early life and amateur career",
+        "text": "Born and raised in Voorhees Township, New Jersey, Hagenman played prep baseball at Bishop Eustace Preparatory School in Pennsauken Township. He attended Pennsylvania State University, where he played college baseball for the Penn State Nittany Lions baseball team. In November 2015, Hagenman earned the win for Penn State in a game against Mayabeque in a friendly tournament in Cuba. In 2016, he was one of three freshmen named to the Big Ten Conference's All-Freshman Team. In 2017, he played collegiate summer baseball with the Wareham Gatemen of the Cape Cod Baseball League. He started 14 games in each of his three seasons at Penn State."
       },
       {
         "heading": "Lately",
-        "text": "The Nationals acquired Perales in a prospect-for-prospect swap with the Red Sox on December 15, 2025, with left-hander Jake Bennett going back the other way. Perales was optioned to the Triple-A Rochester Red Wings to begin the 2026 season. Perales moved into a relief role after beginning the 2026 season in the Rochester rotation. The Nationals recalled him August 26, 2026, for his major league debut. Facing the Colorado Rockies at Nationals Park, Perales pitched two innings, giving up four runs on a grand slam in the seventh inning."
+        "text": "On November 18, 2024, Hagenman signed a one-year, major league contract with the New York Mets. He was optioned to the Triple-A Syracuse Mets to begin the 2025 season. On April 16, 2025, Hagenman was promoted to the major leagues for the first time. He entered the bottom of the second inning against the Minnesota Twins and went 31⁄3 innings in a 4–3 extra inning loss. Hagenman gave up three hits, one run and had four strikeouts. The last Mets pitcher to strike out four batters in the first two innings of his MLB debut was Zack Wheeler in 2013. Hagenman earned his first save of his MLB career as he pitched the final four innings of a 13–5 win against the Atlanta Braves on August 12."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Luis_Perales",
-    "title": "Luis Perales"
+    "url": "https://en.wikipedia.org/wiki/Justin_Hagenman",
+    "title": "Justin Hagenman"
   },
   "stats": {
     "labels": [
@@ -52,108 +56,82 @@
       {
         "name": "2026",
         "values": [
-          "6",
-          "0",
-          "11.0",
-          "11.45",
-          "13",
-          "13"
+          "3",
+          "1",
+          "8.0",
+          "3.38",
+          "2",
+          "4"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "6",
-          "0",
-          "11.0",
-          "11.45",
-          "13",
-          "13"
+          "12",
+          "2",
+          "31.2",
+          "4.26",
+          "4",
+          "27"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-09-21T22:40:00.000+00:00",
-      "opponent": "DET",
+      "date": "2026-09-25T22:45:00.000+00:00",
+      "opponent": "WSH",
       "at_vs": "@",
       "result": "L",
-      "score": "9-2",
+      "score": "7-6",
       "stats": {
-        "IP": "2.0",
+        "IP": "4.0",
         "H": "5",
-        "ER": "5",
+        "ER": "1",
         "K": "2"
       }
     },
     {
-      "date": "2026-09-16T22:45:00.000+00:00",
-      "opponent": "PHI",
+      "date": "2026-09-05T20:10:00.000+00:00",
+      "opponent": "SF",
       "at_vs": "vs",
       "result": "L",
-      "score": "3-0",
+      "score": "9-5",
       "stats": {
-        "IP": "2.0",
-        "H": "0",
-        "ER": "0",
-        "K": "2"
-      }
-    },
-    {
-      "date": "2026-09-09T20:10:00.000+00:00",
-      "opponent": "SD",
-      "at_vs": "@",
-      "result": "L",
-      "score": "9-2",
-      "stats": {
-        "IP": "2.0",
-        "H": "1",
-        "ER": "1",
-        "K": "4"
-      }
-    },
-    {
-      "date": "2026-09-05T02:10:00.000+00:00",
-      "opponent": "LAD",
-      "at_vs": "@",
-      "result": "L",
-      "score": "5-3",
-      "stats": {
-        "IP": "2.0",
+        "IP": "1.0",
         "H": "1",
         "ER": "1",
         "K": "0"
       }
     },
     {
-      "date": "2026-08-31T22:45:00.000+00:00",
-      "opponent": "MIA",
-      "at_vs": "vs",
+      "date": "2026-09-02T22:40:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "@",
       "result": "W",
-      "score": "6-3",
+      "score": "10-4",
       "stats": {
-        "IP": "1.0",
-        "H": "4",
-        "ER": "3",
+        "IP": "3.0",
+        "H": "2",
+        "ER": "1",
         "K": "2"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Luis+Perales+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Justin+Hagenman+MLB+highlights",
     "videos": [
       {
-        "id": "E_zz43QToSI",
-        "title": "Luis Perales 2026 Minor League Highlights! (Mid-Season)"
+        "id": "eJwAU1CrNpI",
+        "title": "Justin Hagenman 2025 MLB Highlights!"
       },
       {
-        "id": "jEBARBE-SLI",
-        "title": "Luis Perales 2026 MLB Highlights!"
+        "id": "WBMoDFgOGFA",
+        "title": "NYY@NYM: Justin Hagenman strikes out five over 4 1/3 innings "
       },
       {
-        "id": "gsZYMqMBS8g",
-        "title": "Luis Perales, RHP, Washington Nationals"
+        "id": "YfB7KnJbz4o",
+        "title": "NYM v. ATL, 8/12/25 - Mets win!  Justin Hagenman earns his 1st MLB save!  Complete top of the 9th."
       }
     ]
   },

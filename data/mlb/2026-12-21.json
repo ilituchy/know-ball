@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-21",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "35773",
+    "name": "Tim Mayza",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/35773.png",
+    "jersey": "#37",
+    "position": "Relief Pitcher",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/35773"
+  },
+  "team": {
+    "name": "Philadelphia Phillies",
+    "abbreviation": "PHI",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/phi.png",
+    "color": "e81828"
+  },
+  "facts": {
+    "Age": 34,
+    "Height": "6' 3\"",
+    "Weight": "215 lbs",
+    "From": "Allentown, PA",
+    "College": "Millersville",
+    "Draft": "2013: Rd 12, Pk 355 (TOR)",
+    "Experience": "9th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Timothy Gerard Mayza (born January 15, 1992) is an American professional baseball pitcher for the Philadelphia Phillies of Major League Baseball (MLB). He has previously played in MLB for the Toronto Blue Jays, New York Yankees, and Pittsburgh Pirates. The Blue Jays selected Mayza in the 12th round of the 2013 MLB draft, and he made his MLB debut in 2017."
+      },
+      {
+        "heading": "Lately",
+        "text": "On January 22, 2026, Mayza re-signed with the Phillies organization on a minor league contract. On March 22, the Phillies signed Mayza to a major league contract. In sixty appearances, Mayza recorded a 3.48 ERA with 64 strikeouts across 67+1⁄3 innings pitched. On October 15, 2026, general manager Dave Dombrowski announced that the Phillies had re-signed Mayza to a one-year, major league contract."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Mayza is the eldest of four children born to Jerry and Marlene Mayza. His father played NCAA Division III basketball for Allentown College, and his sister Deanna played basketball for the University of Hartford."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Tim_Mayza",
+    "title": "Tim Mayza"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "GS",
+      "IP",
+      "ERA",
+      "BB",
+      "K"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "60",
+          "6",
+          "67.1",
+          "3.48",
+          "18",
+          "64"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "406",
+          "6",
+          "385.2",
+          "3.80",
+          "122",
+          "383"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-10-02T00:00:00.000+00:00",
+      "opponent": "ATL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "6-2",
+      "stats": {
+        "IP": "0.1",
+        "H": "0",
+        "ER": "0",
+        "K": "0"
+      }
+    },
+    {
+      "date": "2026-09-25T22:40:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "2-0",
+      "stats": {
+        "IP": "1.0",
+        "H": "1",
+        "ER": "0",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-09-24T22:05:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "5-1",
+      "stats": {
+        "IP": "1.0",
+        "H": "2",
+        "ER": "1",
+        "K": "0"
+      }
+    },
+    {
+      "date": "2026-09-22T22:40:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "6-4",
+      "stats": {
+        "IP": "0.1",
+        "H": "0",
+        "ER": "0",
+        "K": "0"
+      }
+    },
+    {
+      "date": "2026-09-18T23:10:00.000+00:00",
+      "opponent": "NYM",
+      "at_vs": "@",
+      "result": "L",
+      "score": "6-3",
+      "stats": {
+        "IP": "0.1",
+        "H": "3",
+        "ER": "3",
+        "K": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Tim+Mayza+MLB+highlights",
+    "videos": [
+      {
+        "id": "xgp-TrsjrYg",
+        "title": "Tim Mayza 2025 MLB Highlights!"
+      },
+      {
+        "id": "ObMMNnW42Bk",
+        "title": "Tim Mayza 2025 MLB Highlights! (Mid-Season)"
+      },
+      {
+        "id": "IJJEGHv-hkw",
+        "title": "WELCOME TO THE PHILLIES TIM MAYZA #MLB, #TIMMAYZA, #PHILLIES"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "LHP Tim Mayza, Pirates agree to 1-year, $1.15 million deal",
+      "url": "https://www.espn.com/mlb/story/_/id/43682593/pitcher-tim-mayza-pittsburgh-pirates-agree-1-year-contract"
+    },
+    {
+      "headline": "Blue Jays shut down closer Jordan Romano, cut Tim Mayza",
+      "url": "https://www.espn.com/mlb/story/_/id/40459792/blue-jays-shut-closer-jordan-romano-cut-tim-mayza"
+    },
+    {
+      "headline": "Jays' Mayza has torn UCL following painful pitch",
+      "url": "http://www.espn.com/mlb/story/_/id/27613297/jays-mayza-torn-ucl-following-painful-pitch"
+    }
+  ]
+}
