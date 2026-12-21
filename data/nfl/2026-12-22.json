@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-22",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4033855",
+    "name": "Sam Kamara",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4033855.png",
+    "jersey": "#92",
+    "position": "Defensive Tackle",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4033855/sam-kamara"
+  },
+  "team": {
+    "name": "Cleveland Browns",
+    "abbreviation": "CLE",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+    "color": "472a08"
+  },
+  "facts": {
+    "Age": 28,
+    "Height": "6' 0\"",
+    "Weight": "272 lbs",
+    "From": "Carteret, NJ",
+    "College": "Stony Brook",
+    "Draft": "Undrafted",
+    "Experience": "4th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Sam Kamara (born December 21, 1997) is an American professional football defensive end for the Cleveland Browns of the National Football League (NFL). Kamara played college football for the Stony Brook Seawolves."
+      },
+      {
+        "heading": "Early life",
+        "text": "Kamara was raised in Carteret, New Jersey. He attended Carteret High School, where he played on both sides of the ball, also scoring seven touchdowns as the team's fullback. Kamara earned first-team All-Conference honors as well as the Mini Max award, a New Jersey accolade based on performance, academic achievement and community service. His head coach compared him favorably to fellow Carteret standout Jason Worilds, a second-round draft pick from Virginia Tech in 2010.  Although Kamara earned FCS offers from colleges including Maine, Monmouth and Stony Brook, the only FBS school to show interest in him was Pittsburgh."
+      },
+      {
+        "heading": "College career",
+        "text": "Kamara played in eight games in his freshman season in 2016, making three starts. His first career start came on October 29, 2016, against New Hampshire, where he became the first true freshman to start a game for Stony Brook in the season. In his sophomore season, Kamara started all thirteen games at defensive end, recording 31 tackles and a sack. Kamara led the team with nine sacks in his 2018 junior season, also recording 42 tackles with 11.5 for loss. He set a collegiate career high with seven tackles against Air Force, and also recorded six tackles and 2.5 sacks against Southeast Missouri State in the first round of the FCS playoffs."
+      },
+      {
+        "heading": "Lately",
+        "text": "On August 26, 2025, Kamara was released by the Browns as part of final roster cuts and re-signed to the practice squad the next day. He was signed to the active roster on December 2. On March 24, 2026, Kamara re-signed with the Browns. He was released by Cleveland as a part of final roster cuts on August 30. On September 1, Kamara was re–signed to the Browns' practice squad. He was elevated to the active roster for Week 5 against the New York Jets, where Kamara recorded his first career sack, against Geno Smith. He was signed to the active roster on November 7."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Sam_Kamara",
+    "title": "Sam Kamara"
+  },
+  "stats": {
+    "labels": [
+      "TOT",
+      "SOLO",
+      "SACK",
+      "FF",
+      "INT",
+      "PD"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "19",
+          "7",
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "57",
+          "31",
+          "1",
+          "0",
+          "0",
+          "1"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-20T18:00:00.000+00:00",
+      "opponent": "NYG",
+      "at_vs": "@",
+      "result": "L",
+      "score": "21-13",
+      "stats": {
+        "TOT": "2",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-12-13T18:00:00.000+00:00",
+      "opponent": "ATL",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "27-13",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-12-06T18:00:00.000+00:00",
+      "opponent": "CIN",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "27-10",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-30T01:20:00.000+00:00",
+      "opponent": "LV",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "16-13",
+      "stats": {
+        "TOT": "2",
+        "SOLO": "1",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-15T18:00:00.000+00:00",
+      "opponent": "HOU",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "27-24",
+      "stats": {
+        "TOT": "2",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Sam+Kamara+NFL+highlights",
+    "videos": [
+      {
+        "id": "JZXf80rVVv8",
+        "title": "Next Man Up: Browns DT Sam Kamara is a Crocs-loving, car guy who is ready to step up at any moment"
+      },
+      {
+        "id": "X1ThCX-ukik",
+        "title": "Bangally Kamara Highlights | Linebacker | Kansas | 2026 NFL Draft"
+      },
+      {
+        "id": "qbnUG4TjJyM",
+        "title": "Alvin Kamara Ultimate Career Highlights | NFL"
+      }
+    ]
+  },
+  "news": []
+}
