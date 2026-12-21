@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "4991251",
-    "name": "Justin Hagenman",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4991251.png",
-    "jersey": "#47",
+    "id": "35773",
+    "name": "Tim Mayza",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/35773.png",
+    "jersey": "#37",
     "position": "Relief Pitcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/4991251"
+    "espn_url": "https://www.espn.com/mlb/player/_/id/35773"
   },
   "team": {
-    "name": "New York Mets",
-    "abbreviation": "NYM",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/nym.png",
-    "color": "002d72"
+    "name": "Philadelphia Phillies",
+    "abbreviation": "PHI",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/phi.png",
+    "color": "e81828"
   },
   "facts": {
-    "Age": 30,
+    "Age": 34,
     "Height": "6' 3\"",
-    "Weight": "205 lbs",
-    "From": "Voorhees, NJ",
-    "College": "Penn State",
-    "Draft": null,
-    "Experience": "2nd Season"
+    "Weight": "215 lbs",
+    "From": "Allentown, PA",
+    "College": "Millersville",
+    "Draft": "2013: Rd 12, Pk 355 (TOR)",
+    "Experience": "9th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Justin Michael Hagenman (born October 7, 1996) is an American professional baseball pitcher for the New York Mets of Major League Baseball (MLB). He made his MLB debut in 2025."
-      },
-      {
-        "heading": "Early life and amateur career",
-        "text": "Born and raised in Voorhees Township, New Jersey, Hagenman played prep baseball at Bishop Eustace Preparatory School in Pennsauken Township. He attended Pennsylvania State University, where he played college baseball for the Penn State Nittany Lions baseball team. In November 2015, Hagenman earned the win for Penn State in a game against Mayabeque in a friendly tournament in Cuba. In 2016, he was one of three freshmen named to the Big Ten Conference's All-Freshman Team. In 2017, he played collegiate summer baseball with the Wareham Gatemen of the Cape Cod Baseball League. He started 14 games in each of his three seasons at Penn State."
+        "text": "Timothy Gerard Mayza (born January 15, 1992) is an American professional baseball pitcher for the Philadelphia Phillies of Major League Baseball (MLB). He has previously played in MLB for the Toronto Blue Jays, New York Yankees, and Pittsburgh Pirates. The Blue Jays selected Mayza in the 12th round of the 2013 MLB draft, and he made his MLB debut in 2017."
       },
       {
         "heading": "Lately",
-        "text": "On November 18, 2024, Hagenman signed a one-year, major league contract with the New York Mets. He was optioned to the Triple-A Syracuse Mets to begin the 2025 season. On April 16, 2025, Hagenman was promoted to the major leagues for the first time. He entered the bottom of the second inning against the Minnesota Twins and went 31⁄3 innings in a 4–3 extra inning loss. Hagenman gave up three hits, one run and had four strikeouts. The last Mets pitcher to strike out four batters in the first two innings of his MLB debut was Zack Wheeler in 2013. Hagenman earned his first save of his MLB career as he pitched the final four innings of a 13–5 win against the Atlanta Braves on August 12."
+        "text": "On January 22, 2026, Mayza re-signed with the Phillies organization on a minor league contract. On March 22, the Phillies signed Mayza to a major league contract. In sixty appearances, Mayza recorded a 3.48 ERA with 64 strikeouts across 67+1⁄3 innings pitched. On October 15, 2026, general manager Dave Dombrowski announced that the Phillies had re-signed Mayza to a one-year, major league contract."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Mayza is the eldest of four children born to Jerry and Marlene Mayza. His father played NCAA Division III basketball for Allentown College, and his sister Deanna played basketball for the University of Hartford."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Justin_Hagenman",
-    "title": "Justin Hagenman"
+    "url": "https://en.wikipedia.org/wiki/Tim_Mayza",
+    "title": "Tim Mayza"
   },
   "stats": {
     "labels": [
@@ -56,84 +56,123 @@
       {
         "name": "2026",
         "values": [
-          "3",
-          "1",
-          "8.0",
-          "3.38",
-          "2",
-          "4"
+          "60",
+          "6",
+          "67.1",
+          "3.48",
+          "18",
+          "64"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "12",
-          "2",
-          "31.2",
-          "4.26",
-          "4",
-          "27"
+          "406",
+          "6",
+          "385.2",
+          "3.80",
+          "122",
+          "383"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-09-25T22:45:00.000+00:00",
-      "opponent": "WSH",
+      "date": "2026-10-02T00:00:00.000+00:00",
+      "opponent": "ATL",
       "at_vs": "@",
       "result": "L",
-      "score": "7-6",
+      "score": "6-2",
       "stats": {
-        "IP": "4.0",
-        "H": "5",
-        "ER": "1",
-        "K": "2"
+        "IP": "0.1",
+        "H": "0",
+        "ER": "0",
+        "K": "0"
       }
     },
     {
-      "date": "2026-09-05T20:10:00.000+00:00",
-      "opponent": "SF",
+      "date": "2026-09-25T22:40:00.000+00:00",
+      "opponent": "TB",
       "at_vs": "vs",
       "result": "L",
-      "score": "9-5",
+      "score": "2-0",
       "stats": {
         "IP": "1.0",
         "H": "1",
+        "ER": "0",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-09-24T22:05:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "5-1",
+      "stats": {
+        "IP": "1.0",
+        "H": "2",
         "ER": "1",
         "K": "0"
       }
     },
     {
-      "date": "2026-09-02T22:40:00.000+00:00",
-      "opponent": "TB",
-      "at_vs": "@",
+      "date": "2026-09-22T22:40:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "vs",
       "result": "W",
-      "score": "10-4",
+      "score": "6-4",
       "stats": {
-        "IP": "3.0",
-        "H": "2",
-        "ER": "1",
-        "K": "2"
+        "IP": "0.1",
+        "H": "0",
+        "ER": "0",
+        "K": "0"
+      }
+    },
+    {
+      "date": "2026-09-18T23:10:00.000+00:00",
+      "opponent": "NYM",
+      "at_vs": "@",
+      "result": "L",
+      "score": "6-3",
+      "stats": {
+        "IP": "0.1",
+        "H": "3",
+        "ER": "3",
+        "K": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Justin+Hagenman+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Tim+Mayza+MLB+highlights",
     "videos": [
       {
-        "id": "eJwAU1CrNpI",
-        "title": "Justin Hagenman 2025 MLB Highlights!"
+        "id": "xgp-TrsjrYg",
+        "title": "Tim Mayza 2025 MLB Highlights!"
       },
       {
-        "id": "WBMoDFgOGFA",
-        "title": "NYY@NYM: Justin Hagenman strikes out five over 4 1/3 innings "
+        "id": "ObMMNnW42Bk",
+        "title": "Tim Mayza 2025 MLB Highlights! (Mid-Season)"
       },
       {
-        "id": "YfB7KnJbz4o",
-        "title": "NYM v. ATL, 8/12/25 - Mets win!  Justin Hagenman earns his 1st MLB save!  Complete top of the 9th."
+        "id": "IJJEGHv-hkw",
+        "title": "WELCOME TO THE PHILLIES TIM MAYZA #MLB, #TIMMAYZA, #PHILLIES"
       }
     ]
   },
-  "news": []
+  "news": [
+    {
+      "headline": "LHP Tim Mayza, Pirates agree to 1-year, $1.15 million deal",
+      "url": "https://www.espn.com/mlb/story/_/id/43682593/pitcher-tim-mayza-pittsburgh-pirates-agree-1-year-contract"
+    },
+    {
+      "headline": "Blue Jays shut down closer Jordan Romano, cut Tim Mayza",
+      "url": "https://www.espn.com/mlb/story/_/id/40459792/blue-jays-shut-closer-jordan-romano-cut-tim-mayza"
+    },
+    {
+      "headline": "Jays' Mayza has torn UCL following painful pitch",
+      "url": "http://www.espn.com/mlb/story/_/id/27613297/jays-mayza-torn-ucl-following-painful-pitch"
+    }
+  ]
 }
