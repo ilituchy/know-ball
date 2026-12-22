@@ -1,47 +1,51 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "sport": "nba",
   "league": "NBA",
   "player": {
-    "id": "4706557",
-    "name": "Chris Youngblood",
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4706557.png",
-    "jersey": "#11",
-    "position": "Guard",
-    "espn_url": "https://www.espn.com/nba/player/_/id/4706557/chris-youngblood"
+    "id": "4917149",
+    "name": "Alex Karaban",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4917149.png",
+    "jersey": "#33",
+    "position": "Forward",
+    "espn_url": "https://www.espn.com/nba/player/_/id/4917149/alex-karaban"
   },
   "team": {
-    "name": "Portland Trail Blazers",
-    "abbreviation": "POR",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-    "color": "e03a3e"
+    "name": "Sacramento Kings",
+    "abbreviation": "SAC",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+    "color": "5a2d81"
   },
   "facts": {
     "Age": 24,
-    "Height": "6' 4\"",
-    "Weight": "221 lbs",
-    "From": "Tuscaloosa, AL",
-    "College": "Alabama",
-    "Draft": "Undrafted",
-    "Experience": "2nd Season"
+    "Height": "6' 7\"",
+    "Weight": "225 lbs",
+    "From": "Southborough, MA",
+    "College": "UConn",
+    "Draft": "2026: Rd 1, Pk 29 (CLE)",
+    "Experience": "Rookie"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Christopher Youngblood (born February 9, 2002) is an American professional basketball player for the Portland Trail Blazers of the National Basketball Association (NBA), on a two-way contract with the Rip City Remix of the NBA G League. He played college basketball for the Kennesaw State Owls, South Florida Bulls, and Alabama Crimson Tide."
+        "text": "Alexander Karaban (born November 11, 2002) is an American basketball player for the Sacramento Kings of the National Basketball Association (NBA). He played college basketball for the UConn Huskies."
+      },
+      {
+        "heading": "Early life and high school career",
+        "text": "Karaban was born to Alexi and Olga Karaban, immigrants from Belarus and Ukraine respectively. He has two siblings, younger sister Ana and younger brother Andrew. He grew up in Southborough, Massachusetts, and initially attended Algonquin Regional High School. He transferred to the New Hampton School in New Hampton, New Hampshire after his freshman year. Karaban was named the New Hampshire Gatorade Player of the Year as a junior after averaging 25.8 points, 8.7 rebounds, 2.9 assists, and 1.9 blocks per game. After two years at New Hampton, he  transferred a second time to IMG Academy in Bradenton, Florida for one semester before leaving early for UConn."
       },
       {
         "heading": "College career",
-        "text": "Coming to Kennesaw State from East Coweta High School, Youngblood was a three-year starter for the Owls. He averaged double-figures and improved his scoring average in each season. As a junior in the 2022–23 season, he led the Owls to their first NCAA tournament berth, earning first-team All-Atlantic Sun Conference honors. After three seasons at Kennesaw State, Youngblood followed coach Amir Abdur-Rahim, transferring to South Florida with Owl teammates Brandon Stroud and Kasen Jennings. The trio led the Bulls to a surprising American Athletic Conference regular season title. Youngblood averaged 15.3 points per game and was named the AAC co-Player of the Year."
+        "text": "Karaban accelerated his graduation at IMG Academy and enrolled at UConn in January 2022. He practiced with the team for the rest of the 2021–2022 season and redshirted the year. Karaban was a unanimous selection to the Big East Conference's All-Freshman team at the end of his redshirt freshman season. He started the 2023 national championship game and scored five points with five rebounds and three blocked shots as the Huskies won 76–59. Karaban entered his sophomore year on the watchlist for the Karl Malone Award. He scored a career-high 22 points in the Huskies' season-opener against Northern Arizona as UConn won 95–52."
       },
       {
         "heading": "Lately",
-        "text": "After going undrafted in the 2025 NBA draft, Youngblood signed an NBA Summer League deal with the Oklahoma City Thunder. After an impressive preseason with the team, he signed a two-way contract with the Thunder on October 18, 2025. Youngblood made 32 appearances for Oklahoma City, recording averages of 2.0 points, 0.9 rebounds, and 0.3 assists. He was waived by the Thunder on February 6, 2026. On March 2, 2026, Youngblood signed a two-way contract with the Portland Trail Blazers."
+        "text": "Karaban was selected by the Cleveland Cavaliers with the 29th overall pick in the 2026 NBA draft but was subsequently traded to the Sacramento Kings for pick 34 (Meleek Thomas) and a future second round pick."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Chris_Youngblood_(basketball)",
-    "title": "Chris Youngblood (basketball)"
+    "url": "https://en.wikipedia.org/wiki/Alex_Karaban",
+    "title": "Alex Karaban"
   },
   "stats": {
     "labels": [
@@ -57,125 +61,125 @@
       {
         "name": "2026-27",
         "values": [
-          "11",
-          "10.3",
-          "4.0",
-          "1.1",
-          "0.6",
-          "33.3",
-          "30.3"
+          "10",
+          "8.8",
+          "0.7",
+          "1.2",
+          "0.3",
+          "18.2",
+          "20.0"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "45",
-          "6.6",
-          "2.6",
-          "0.9",
-          "0.4",
-          "34.3",
-          "32.2"
+          "10",
+          "8.8",
+          "0.7",
+          "1.2",
+          "0.3",
+          "18.2",
+          "20.0"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-12-18T00:00:00.000+00:00",
-      "opponent": "IND",
+      "date": "2026-12-17T01:00:00.000+00:00",
+      "opponent": "OKC",
       "at_vs": "@",
-      "result": "W",
-      "score": "108-100",
+      "result": "L",
+      "score": "113-102",
+      "stats": {
+        "MIN": "3",
+        "PTS": "0",
+        "REB": "1",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-26T03:00:00.000+00:00",
+      "opponent": "GS",
+      "at_vs": "@",
+      "result": "L",
+      "score": "129-110",
       "stats": {
         "MIN": "2",
         "PTS": "0",
-        "REB": "0",
+        "REB": "1",
         "AST": "0"
       }
     },
     {
-      "date": "2026-12-16T04:00:00.000+00:00",
-      "opponent": "DEN",
+      "date": "2026-11-24T03:00:00.000+00:00",
+      "opponent": "SA",
       "at_vs": "vs",
       "result": "L",
-      "score": "120-111",
+      "score": "123-107",
       "stats": {
         "MIN": "1",
-        "PTS": "3",
+        "PTS": "0",
         "REB": "0",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-19T03:00:00.000+00:00",
+      "opponent": "PHX",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "128-107",
+      "stats": {
+        "MIN": "4",
+        "PTS": "0",
+        "REB": "1",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-16T02:00:00.000+00:00",
+      "opponent": "OKC",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "125-103",
+      "stats": {
+        "MIN": "29",
+        "PTS": "0",
+        "REB": "5",
         "AST": "1"
-      }
-    },
-    {
-      "date": "2026-12-11T01:00:00.000+00:00",
-      "opponent": "DAL",
-      "at_vs": "@",
-      "result": "L",
-      "score": "129-95",
-      "stats": {
-        "MIN": "14",
-        "PTS": "0",
-        "REB": "2",
-        "AST": "0"
-      }
-    },
-    {
-      "date": "2026-12-06T03:00:00.000+00:00",
-      "opponent": "MEM",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "102-88",
-      "stats": {
-        "MIN": "8",
-        "PTS": "5",
-        "REB": "0",
-        "AST": "0"
-      }
-    },
-    {
-      "date": "2026-12-04T03:00:00.000+00:00",
-      "opponent": "UTAH",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "118-109",
-      "stats": {
-        "MIN": "8",
-        "PTS": "0",
-        "REB": "2",
-        "AST": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Chris+Youngblood+NBA+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Alex+Karaban+NBA+highlights",
     "videos": [
       {
-        "id": "0GssWQCmVls",
-        "title": "Chris Youngblood Highlights (20 Points, 5 Rebounds) | July 13, 2026 vs. Timberwolves"
+        "id": "5jh664d9FEk",
+        "title": "Alex Karaban highlights: Watch Kings rookie's top plays in NBA Summer League win | NBCSCA"
       },
       {
-        "id": "9-_yPR2DPd0",
-        "title": "Chris Youngblood 2024-25 Highlights | HD | Regular Season"
+        "id": "ZiXXFW6blP8",
+        "title": "Alex Karaban Highlights (2024-25)"
       },
       {
-        "id": "mfGQGSvik5g",
-        "title": "Chris Youngblood Scored A CAREER-HIGH 35 PTS In Win Over Spurs"
+        "id": "AJyMSrpxaq4",
+        "title": "Alex Karaban 2026 NCAA tournament highlights"
       }
     ]
   },
   "news": [
     {
-      "headline": "Yang, Youngblood lead Trail Blazers past Timberwolves",
-      "url": "http://www.espn.com/nba-summer-league/recap/_/gameId/401881858/league/nba-summer-las-vegas"
+      "headline": "Alex Karaban gets the hoop and the harm",
+      "url": "https://www.espn.com/video/clip/_/id/50114792/alex-karaban-gets-hoop-harm"
     },
     {
-      "headline": "Chris Youngblood fights off defender for and-1",
-      "url": "https://www.espn.com/video/clip/_/id/49355588/chris-youngblood-fights-defender-1"
+      "headline": "Dan Hurley sees Alex Karaban's memorable UConn run close",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/48417424/dan-hurley-sees-alex-karaban-memorable-uconn-run-close"
     },
     {
-      "headline": "Chris Youngblood gets the hoop and the harm",
-      "url": "https://www.espn.com/video/clip/_/id/49347012/chris-youngblood-gets-hoop-harm"
+      "headline": "Karaban on UConn's winner: 'Felt like I was in a movie'",
+      "url": "https://www.espn.com/video/clip?id=48353300"
     }
   ]
 }

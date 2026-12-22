@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-23",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "5101845",
+    "name": "Jayden Quaintance",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5101845.png",
+    "jersey": "#22",
+    "position": "Forward",
+    "espn_url": "https://www.espn.com/nba/player/_/id/5101845/jayden-quaintance"
+  },
+  "team": {
+    "name": "San Antonio Spurs",
+    "abbreviation": "SA",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+    "color": "000000"
+  },
+  "facts": {
+    "Age": 19,
+    "Height": "6' 10\"",
+    "Weight": "255 lbs",
+    "From": "Cleveland, OH",
+    "College": "Kentucky",
+    "Draft": "2026: Rd 1, Pk 20 (SA)",
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Jayden Warren Quaintance (born July 11, 2007) is an American basketball player for the San Antonio Spurs of the National Basketball Association (NBA). He played college basketball for the Arizona State Sun Devils and Kentucky Wildcats."
+      },
+      {
+        "heading": "Early life and high school",
+        "text": "Quaintance grew up in Cleveland, Ohio. He moved to Phoenix, Arizona before the start of high school and enrolled at Hillcrest Prep. Quaintance transferred again to Word of God Christian Academy in Raleigh, North Carolina before his sophomore year. He also reclassified from the class of 2025 to 2024. Quaintance was selected to play in the 2024 McDonald's All-American Boys Game during his senior year. Quaintance was a consensus five-star recruit and one of the top players in the 2024 class, according to major recruiting services. He committed to play college basketball at Kentucky over offers from Missouri, Florida, South Florida, and Ohio State."
+      },
+      {
+        "heading": "College career",
+        "text": "Quaintance played one season with Arizona State, averaging 9.4 points and 7.9 rebounds per game over 24 games. In February 2025, he injured his knee and missed the remainder of the season. He had knee surgery on March 19. Following the season, he entered the transfer portal. He later announced he would transfer to Kentucky, where he had originally committed to play his freshman year. Following the healing of his injury, Quaintance made his Wildcats debut on December 20, 2025, where he posted 10 points, eight rebounds, and two blocks in 17 minutes of playtime against the St. John's Red Storm."
+      },
+      {
+        "heading": "Lately",
+        "text": "Quaintance was selected with the 20th overall pick by the San Antonio Spurs in the 2026 NBA draft. On July 6, 2026, the San Antonio Spurs announced that they had signed Quaintance. On July 15, the Spurs announced that Quaintance had undergone successful surgery on his right meniscus."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Quaintance's father, Haminn Quaintance, played college basketball at Jacksonville and Kent State. In his free time, Quaintance enjoys playing chess and watching anime. His favorite anime is One Piece."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Jayden_Quaintance",
+    "title": "Jayden Quaintance"
+  },
+  "stats": {
+    "labels": [],
+    "rows": []
+  },
+  "recent_games": [],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Jayden+Quaintance+NBA+highlights",
+    "videos": [
+      {
+        "id": "SgHRvq9CjT0",
+        "title": "Jayden Quaintance 2025-26 Kentucky Highlights"
+      },
+      {
+        "id": "eyQl44LnaQ4",
+        "title": "Jayden Quaintance 2024-25 Arizona State Sun Devils Highlights"
+      },
+      {
+        "id": "4M0nqOmA978",
+        "title": "A Defensive MONSTER At 18 Years Old?! Jayden Quaintance | Arizona State & Kentucky Season Highlights"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Kentucky's Jayden Quaintance explains love for chess, NBA Draft Process",
+      "url": "https://www.espn.com/video/clip/_/id/49158445/kentucky-jayden-quaintance-explains-love-chess-nba-draft-process"
+    },
+    {
+      "headline": "Manga keeps Kentucky's Jayden Quaintance grounded in March Madness",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/48273040/march-madness-2026-jayden-quaintance-kentucky-wildcats-manga"
+    },
+    {
+      "headline": "Jayden Quaintance gets the and-1 to fall",
+      "url": "https://www.espn.com/video/clip?id=47491629"
+    }
+  ]
+}
