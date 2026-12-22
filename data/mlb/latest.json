@@ -1,47 +1,43 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "35773",
-    "name": "Tim Mayza",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/35773.png",
-    "jersey": "#37",
+    "id": "4298378",
+    "name": "Carmen Mlodzinski",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4298378.png",
+    "jersey": "#50",
     "position": "Relief Pitcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/35773"
+    "espn_url": "https://www.espn.com/mlb/player/_/id/4298378"
   },
   "team": {
-    "name": "Philadelphia Phillies",
-    "abbreviation": "PHI",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/phi.png",
-    "color": "e81828"
+    "name": "Pittsburgh Pirates",
+    "abbreviation": "PIT",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/pit.png",
+    "color": "000000"
   },
   "facts": {
-    "Age": 34,
-    "Height": "6' 3\"",
-    "Weight": "215 lbs",
-    "From": "Allentown, PA",
-    "College": "Millersville",
-    "Draft": "2013: Rd 12, Pk 355 (TOR)",
-    "Experience": "9th Season"
+    "Age": 27,
+    "Height": "6' 2\"",
+    "Weight": "210 lbs",
+    "From": "Hilton Head Island, SC",
+    "College": "South Carolina",
+    "Draft": null,
+    "Experience": "4th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Timothy Gerard Mayza (born January 15, 1992) is an American professional baseball pitcher for the Philadelphia Phillies of Major League Baseball (MLB). He has previously played in MLB for the Toronto Blue Jays, New York Yankees, and Pittsburgh Pirates. The Blue Jays selected Mayza in the 12th round of the 2013 MLB draft, and he made his MLB debut in 2017."
+        "text": "Carmen Alexander Mlodzinski ( muh-JIN-ski; born February 19, 1999) is an American professional baseball pitcher for the Pittsburgh Pirates of Major League Baseball (MLB). He played college baseball at the University of South Carolina and was selected by the Pirates with the 31st pick of the 2020 Major League Baseball draft. He made his MLB debut in 2023."
       },
       {
         "heading": "Lately",
-        "text": "On January 22, 2026, Mayza re-signed with the Phillies organization on a minor league contract. On March 22, the Phillies signed Mayza to a major league contract. In sixty appearances, Mayza recorded a 3.48 ERA with 64 strikeouts across 67+1⁄3 innings pitched. On October 15, 2026, general manager Dave Dombrowski announced that the Phillies had re-signed Mayza to a one-year, major league contract."
-      },
-      {
-        "heading": "Personal life",
-        "text": "Mayza is the eldest of four children born to Jerry and Marlene Mayza. His father played NCAA Division III basketball for Allentown College, and his sister Deanna played basketball for the University of Hartford."
+        "text": "Mlodzinski opened the 2025 season as Pittsburgh's fifth starter. He posted a 1–4 record and 5.67 ERA over nine starts before he was optioned to Indianapolis on May 21. The Pirates recalled him to the major leagues on June 11 and moved him back into the bullpen. Mlodzinski made a total of 34 appearances (12 starts) for Pittsburgh during the 2025 season and went 5–8 with a 3.55 ERA and 89 strikeouts across 99 innings. Mlodzinski was named the Pirates' fifth starter to open the 2026 season."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Tim_Mayza",
-    "title": "Tim Mayza"
+    "url": "https://en.wikipedia.org/wiki/Carmen_Mlodzinski",
+    "title": "Carmen Mlodzinski"
   },
   "stats": {
     "labels": [
@@ -56,123 +52,115 @@
       {
         "name": "2026",
         "values": [
-          "60",
-          "6",
-          "67.1",
-          "3.48",
-          "18",
-          "64"
+          "37",
+          "12",
+          "123.0",
+          "3.95",
+          "44",
+          "97"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "406",
-          "6",
-          "385.2",
-          "3.80",
-          "122",
-          "383"
+          "146",
+          "29",
+          "308.2",
+          "3.53",
+          "108",
+          "266"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-10-02T00:00:00.000+00:00",
-      "opponent": "ATL",
+      "date": "2026-09-26T17:10:00.000+00:00",
+      "opponent": "DET",
       "at_vs": "@",
       "result": "L",
-      "score": "6-2",
+      "score": "4-3",
       "stats": {
-        "IP": "0.1",
-        "H": "0",
-        "ER": "0",
-        "K": "0"
+        "IP": "2.1",
+        "H": "1",
+        "ER": "1",
+        "K": "5"
       }
     },
     {
-      "date": "2026-09-25T22:40:00.000+00:00",
-      "opponent": "TB",
+      "date": "2026-09-20T17:35:00.000+00:00",
+      "opponent": "KC",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "4-3",
+      "stats": {
+        "IP": "3.0",
+        "H": "3",
+        "ER": "2",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-09-16T22:40:00.000+00:00",
+      "opponent": "MIL",
       "at_vs": "vs",
       "result": "L",
-      "score": "2-0",
+      "score": "5-4",
       "stats": {
-        "IP": "1.0",
-        "H": "1",
+        "IP": "2.0",
+        "H": "2",
+        "ER": "2",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-09-13T18:20:00.000+00:00",
+      "opponent": "CHC",
+      "at_vs": "@",
+      "result": "W",
+      "score": "4-3",
+      "stats": {
+        "IP": "1.2",
+        "H": "0",
         "ER": "0",
         "K": "1"
       }
     },
     {
-      "date": "2026-09-24T22:05:00.000+00:00",
-      "opponent": "MIL",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "5-1",
+      "date": "2026-09-09T23:40:00.000+00:00",
+      "opponent": "CHW",
+      "at_vs": "@",
+      "result": "W",
+      "score": "4-2",
       "stats": {
         "IP": "1.0",
-        "H": "2",
-        "ER": "1",
-        "K": "0"
-      }
-    },
-    {
-      "date": "2026-09-22T22:40:00.000+00:00",
-      "opponent": "MIL",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "6-4",
-      "stats": {
-        "IP": "0.1",
         "H": "0",
         "ER": "0",
-        "K": "0"
-      }
-    },
-    {
-      "date": "2026-09-18T23:10:00.000+00:00",
-      "opponent": "NYM",
-      "at_vs": "@",
-      "result": "L",
-      "score": "6-3",
-      "stats": {
-        "IP": "0.1",
-        "H": "3",
-        "ER": "3",
         "K": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Tim+Mayza+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Carmen+Mlodzinski+MLB+highlights",
     "videos": [
       {
-        "id": "xgp-TrsjrYg",
-        "title": "Tim Mayza 2025 MLB Highlights!"
+        "id": "wF0BqNwyPvo",
+        "title": "Carmen Mlodzinski 2025 MLB Highlights!"
       },
       {
-        "id": "ObMMNnW42Bk",
-        "title": "Tim Mayza 2025 MLB Highlights! (Mid-Season)"
+        "id": "A51W1K3CdoU",
+        "title": "Carmen Mlodzinski’s Debut | EVERY PITCH"
       },
       {
-        "id": "IJJEGHv-hkw",
-        "title": "WELCOME TO THE PHILLIES TIM MAYZA #MLB, #TIMMAYZA, #PHILLIES"
+        "id": "uz9PJ9he4bo",
+        "title": "Carmen Mlodzinski 2024 Highlights"
       }
     ]
   },
   "news": [
     {
-      "headline": "LHP Tim Mayza, Pirates agree to 1-year, $1.15 million deal",
-      "url": "https://www.espn.com/mlb/story/_/id/43682593/pitcher-tim-mayza-pittsburgh-pirates-agree-1-year-contract"
-    },
-    {
-      "headline": "Blue Jays shut down closer Jordan Romano, cut Tim Mayza",
-      "url": "https://www.espn.com/mlb/story/_/id/40459792/blue-jays-shut-closer-jordan-romano-cut-tim-mayza"
-    },
-    {
-      "headline": "Jays' Mayza has torn UCL following painful pitch",
-      "url": "http://www.espn.com/mlb/story/_/id/27613297/jays-mayza-torn-ucl-following-painful-pitch"
+      "headline": "Pirates put right-hander Carmen Mlodzinski on restricted list",
+      "url": "https://www.espn.com/mlb/story/_/id/48931761/pirates-put-right-hander-carmen-mlodzinski-restricted-list"
     }
   ]
 }
