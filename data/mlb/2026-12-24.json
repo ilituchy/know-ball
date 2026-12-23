@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-24",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "40577",
+    "name": "Rodolfo Duran",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/40577.png",
+    "jersey": "#48",
+    "position": "Catcher",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/40577"
+  },
+  "team": {
+    "name": "San Diego Padres",
+    "abbreviation": "SD",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/sd.png",
+    "color": "2f241d"
+  },
+  "facts": {
+    "Age": 28,
+    "Height": "5' 8\"",
+    "Weight": "181 lbs",
+    "From": "Santo Domingo, Dominican Republic",
+    "College": null,
+    "Draft": null,
+    "Experience": "1st Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Rodolfo José Durán (born February 19, 1998) is a Dominican professional baseball catcher for the San Diego Padres of Major League Baseball (MLB). He made his MLB debut in 2026."
+      },
+      {
+        "heading": "Lately",
+        "text": "On January 6, 2025, Durán signed a minor league contract with the San Diego Padres. He made 86 appearances for the Triple-A El Paso Chihuahuas during the regular season, batting .288/.344/.503 with 16 home runs and 73 RBI. The Padres promoted Durán to the major leagues on May 7, 2026, to replace Luis Campusano, who was placed on the injured list, to make his debut that night. He recorded his first major league hit, a home run off of the Seattle Mariners' Logan Gilbert, on May 16. Durán made 38 appearances for San Diego during his rookie campaign, slashing .146/.222/.305 with three home runs and eight RBI."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Rodolfo_Dur%C3%A1n",
+    "title": "Rodolfo Durán"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "AB",
+      "H",
+      "AVG",
+      "HR",
+      "RBI",
+      "BB",
+      "SO"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "38",
+          "82",
+          "12",
+          ".146",
+          "3",
+          "8",
+          "7",
+          "24"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "38",
+          "82",
+          "12",
+          ".146",
+          "3",
+          "8",
+          "7",
+          "24"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-07-12T20:10:00.000+00:00",
+      "opponent": "TOR",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "5-4",
+      "stats": {
+        "AB": "4",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-07-11T01:40:00.000+00:00",
+      "opponent": "TOR",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "5-3",
+      "stats": {
+        "AB": "2",
+        "H": "2",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-07-07T01:40:00.000+00:00",
+      "opponent": "ARI",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "8-0",
+      "stats": {
+        "AB": "3",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-07-04T02:10:00.000+00:00",
+      "opponent": "LAD",
+      "at_vs": "@",
+      "result": "L",
+      "score": "4-3",
+      "stats": {
+        "AB": "3",
+        "H": "1",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-07-03T02:10:00.000+00:00",
+      "opponent": "LAD",
+      "at_vs": "@",
+      "result": "L",
+      "score": "12-7",
+      "stats": {
+        "AB": "2",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Rodolfo+Duran+MLB+highlights",
+    "videos": [
+      {
+        "id": "DftSULM-SV4",
+        "title": "Rodolfo Duran highlights from July 22, 2019"
+      },
+      {
+        "id": "b9rlp62_Fco",
+        "title": "Rodolfo Duran 2023 Highlights!"
+      },
+      {
+        "id": "DVRki1xLCWE",
+        "title": "RODOLFO DURAN Crushes HR - Prospect Video (Padres 40-MAN ROSTER) 2026 El Paso Chihuahuas Footage"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Padres put Luis Campusano on IL, recall Rodolfo Durán for MLB debut",
+      "url": "https://www.espn.com/mlb/story/_/id/48707247/padres-put-luis-campusano-il-recall-rodolfo-duran-mlb-debut"
+    }
+  ]
+}

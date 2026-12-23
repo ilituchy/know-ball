@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "4298378",
-    "name": "Carmen Mlodzinski",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4298378.png",
-    "jersey": "#50",
+    "id": "4917836",
+    "name": "George Soriano",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4917836.png",
+    "jersey": "#65",
     "position": "Relief Pitcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/4298378"
+    "espn_url": "https://www.espn.com/mlb/player/_/id/4917836"
   },
   "team": {
-    "name": "Pittsburgh Pirates",
-    "abbreviation": "PIT",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/pit.png",
-    "color": "000000"
+    "name": "St. Louis Cardinals",
+    "abbreviation": "STL",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/stl.png",
+    "color": "be0a14"
   },
   "facts": {
     "Age": 27,
     "Height": "6' 2\"",
     "Weight": "210 lbs",
-    "From": "Hilton Head Island, SC",
-    "College": "South Carolina",
+    "From": "San Pedro de Macoris, Dominican Republic",
+    "College": null,
     "Draft": null,
     "Experience": "4th Season"
   },
@@ -29,15 +29,15 @@
     "sections": [
       {
         "heading": "The short version",
-        "text": "Carmen Alexander Mlodzinski ( muh-JIN-ski; born February 19, 1999) is an American professional baseball pitcher for the Pittsburgh Pirates of Major League Baseball (MLB). He played college baseball at the University of South Carolina and was selected by the Pirates with the 31st pick of the 2020 Major League Baseball draft. He made his MLB debut in 2023."
+        "text": "George Soriano (born March 24, 1999) is a Dominican professional baseball pitcher for the St. Louis Cardinals of Major League Baseball (MLB). He has previously played in MLB for the Miami Marlins. He made his MLB debut in 2023."
       },
       {
         "heading": "Lately",
-        "text": "Mlodzinski opened the 2025 season as Pittsburgh's fifth starter. He posted a 1–4 record and 5.67 ERA over nine starts before he was optioned to Indianapolis on May 21. The Pirates recalled him to the major leagues on June 11 and moved him back into the bullpen. Mlodzinski made a total of 34 appearances (12 starts) for Pittsburgh during the 2025 season and went 5–8 with a 3.55 ERA and 89 strikeouts across 99 innings. Mlodzinski was named the Pirates' fifth starter to open the 2026 season."
+        "text": "On June 27, 2025, Soriano, Matt Pushard, Anderson Pilar, and Christian Roa threw a combined no-hitter for Jacksonville against the Nashville Sounds. In 29 appearances for Jacksonville, he posted a 4–1 record and 2.32 ERA with 49 strikeouts and two saves. Soriano also made 24 relief outings for the Marlins, but struggled to an 8.35 ERA with 36 strikeouts and one save over 36+2⁄3 innings pitched. On November 5, 2025, Soriano was claimed off waivers by the Baltimore Orioles. He was designated for assignment following the acquisition of Jhonkensy Noel on January 5, 2026. On January 9, Soriano was claimed off waivers by the Atlanta Braves."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Carmen_Mlodzinski",
-    "title": "Carmen Mlodzinski"
+    "url": "https://en.wikipedia.org/wiki/George_Soriano",
+    "title": "George Soriano"
   },
   "stats": {
     "labels": [
@@ -52,115 +52,115 @@
       {
         "name": "2026",
         "values": [
-          "37",
-          "12",
-          "123.0",
-          "3.95",
-          "44",
-          "97"
+          "70",
+          "0",
+          "66.0",
+          "4.23",
+          "35",
+          "66"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "146",
-          "29",
-          "308.2",
-          "3.53",
-          "108",
-          "266"
+          "142",
+          "1",
+          "184.0",
+          "5.33",
+          "90",
+          "183"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-09-26T17:10:00.000+00:00",
-      "opponent": "DET",
-      "at_vs": "@",
-      "result": "L",
-      "score": "4-3",
-      "stats": {
-        "IP": "2.1",
-        "H": "1",
-        "ER": "1",
-        "K": "5"
-      }
-    },
-    {
-      "date": "2026-09-20T17:35:00.000+00:00",
-      "opponent": "KC",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "4-3",
-      "stats": {
-        "IP": "3.0",
-        "H": "3",
-        "ER": "2",
-        "K": "1"
-      }
-    },
-    {
-      "date": "2026-09-16T22:40:00.000+00:00",
-      "opponent": "MIL",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "5-4",
-      "stats": {
-        "IP": "2.0",
-        "H": "2",
-        "ER": "2",
-        "K": "1"
-      }
-    },
-    {
-      "date": "2026-09-13T18:20:00.000+00:00",
-      "opponent": "CHC",
+      "date": "2026-09-23T22:40:00.000+00:00",
+      "opponent": "PIT",
       "at_vs": "@",
       "result": "W",
-      "score": "4-3",
-      "stats": {
-        "IP": "1.2",
-        "H": "0",
-        "ER": "0",
-        "K": "1"
-      }
-    },
-    {
-      "date": "2026-09-09T23:40:00.000+00:00",
-      "opponent": "CHW",
-      "at_vs": "@",
-      "result": "W",
-      "score": "4-2",
+      "score": "5-1",
       "stats": {
         "IP": "1.0",
         "H": "0",
         "ER": "0",
+        "K": "2"
+      }
+    },
+    {
+      "date": "2026-09-19T23:15:00.000+00:00",
+      "opponent": "WSH",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "8-5 F/11",
+      "stats": {
+        "IP": "1.0",
+        "H": "0",
+        "ER": "0",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-09-13T18:15:00.000+00:00",
+      "opponent": "CHW",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "3-1",
+      "stats": {
+        "IP": "1.0",
+        "H": "1",
+        "ER": "0",
+        "K": "0"
+      }
+    },
+    {
+      "date": "2026-09-12T23:15:00.000+00:00",
+      "opponent": "CHW",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "6-5",
+      "stats": {
+        "IP": "1.0",
+        "H": "0",
+        "ER": "0",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-09-09T19:45:00.000+00:00",
+      "opponent": "SF",
+      "at_vs": "@",
+      "result": "L",
+      "score": "7-6",
+      "stats": {
+        "IP": "0.1",
+        "H": "3",
+        "ER": "2",
         "K": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Carmen+Mlodzinski+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=George+Soriano+MLB+highlights",
     "videos": [
       {
-        "id": "wF0BqNwyPvo",
-        "title": "Carmen Mlodzinski 2025 MLB Highlights!"
+        "id": "--h1qQGCdHQ",
+        "title": "George Soriano 2025 MLB Highlights!"
       },
       {
-        "id": "A51W1K3CdoU",
-        "title": "Carmen Mlodzinski’s Debut | EVERY PITCH"
+        "id": "Q5UUymdWay4",
+        "title": "George Soriano 2026 MLB Highlights!"
       },
       {
-        "id": "uz9PJ9he4bo",
-        "title": "Carmen Mlodzinski 2024 Highlights"
+        "id": "Wnsyy-rh5EY",
+        "title": "George Soriano 2024 Highlights!"
       }
     ]
   },
   "news": [
     {
-      "headline": "Pirates put right-hander Carmen Mlodzinski on restricted list",
-      "url": "https://www.espn.com/mlb/story/_/id/48931761/pirates-put-right-hander-carmen-mlodzinski-restricted-list"
+      "headline": "Marlins C Rob Brantly on 10-day injured list with lat strain",
+      "url": "https://www.espn.com/mlb/story/_/id/44785022/marlins-c-rob-brantly-10-day-injured-list-lat-strain"
     }
   ]
 }
