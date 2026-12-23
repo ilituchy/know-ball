@@ -1,51 +1,55 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "sport": "nfl",
   "league": "NFL",
   "player": {
-    "id": "4033855",
-    "name": "Sam Kamara",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4033855.png",
-    "jersey": "#92",
-    "position": "Defensive Tackle",
-    "espn_url": "https://www.espn.com/nfl/player/_/id/4033855/sam-kamara"
+    "id": "4427816",
+    "name": "Marist Liufau",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427816.png",
+    "jersey": "#35",
+    "position": "Linebacker",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4427816/marist-liufau"
   },
   "team": {
-    "name": "Cleveland Browns",
-    "abbreviation": "CLE",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-    "color": "472a08"
+    "name": "Dallas Cowboys",
+    "abbreviation": "DAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+    "color": "002a5c"
   },
   "facts": {
-    "Age": 28,
-    "Height": "6' 0\"",
-    "Weight": "272 lbs",
-    "From": "Carteret, NJ",
-    "College": "Stony Brook",
-    "Draft": "Undrafted",
-    "Experience": "4th Season"
+    "Age": 25,
+    "Height": "6' 2\"",
+    "Weight": "238 lbs",
+    "From": "Kalihi, HI",
+    "College": "Notre Dame",
+    "Draft": "2024: Rd 3, Pk 87 (DAL)",
+    "Experience": "3rd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Sam Kamara (born December 21, 1997) is an American professional football defensive end for the Cleveland Browns of the National Football League (NFL). Kamara played college football for the Stony Brook Seawolves."
+        "text": "Marist Lealofi Liufau (born February 9, 2001) is an American professional football outside linebacker for the Dallas Cowboys of the National Football League (NFL). He played college football for the Notre Dame Fighting Irish."
       },
       {
         "heading": "Early life",
-        "text": "Kamara was raised in Carteret, New Jersey. He attended Carteret High School, where he played on both sides of the ball, also scoring seven touchdowns as the team's fullback. Kamara earned first-team All-Conference honors as well as the Mini Max award, a New Jersey accolade based on performance, academic achievement and community service. His head coach compared him favorably to fellow Carteret standout Jason Worilds, a second-round draft pick from Virginia Tech in 2010.  Although Kamara earned FCS offers from colleges including Maine, Monmouth and Stony Brook, the only FBS school to show interest in him was Pittsburgh."
+        "text": "Liufau attended Punahou School in Honolulu, Hawaii. He was selected to play in the 2019 Polynesian Bowl. He committed to the University of Notre Dame to play college football."
       },
       {
         "heading": "College career",
-        "text": "Kamara played in eight games in his freshman season in 2016, making three starts. His first career start came on October 29, 2016, against New Hampshire, where he became the first true freshman to start a game for Stony Brook in the season. In his sophomore season, Kamara started all thirteen games at defensive end, recording 31 tackles and a sack. Kamara led the team with nine sacks in his 2018 junior season, also recording 42 tackles with 11.5 for loss. He set a collegiate career high with seven tackles against Air Force, and also recorded six tackles and 2.5 sacks against Southeast Missouri State in the first round of the FCS playoffs."
+        "text": "In his first season at Notre Dame in 2019, Liufau appeared in four games and in 2020 he started three of 10 games and had 22 tackles and 0.5 sacks. He missed the 2021 season after suffering an ankle injury in practice. Liufau returned from the injury in 2022 to start all 13 games and finished with 51 tackles, 0.5 sacks and an interception. As a senior in 2023, he started all 12 games he played in, recording 44 tackles and three sacks. Liufau opted out of the 2023 Sun Bowl and entered the 2024 NFL draft."
       },
       {
         "heading": "Lately",
-        "text": "On August 26, 2025, Kamara was released by the Browns as part of final roster cuts and re-signed to the practice squad the next day. He was signed to the active roster on December 2. On March 24, 2026, Kamara re-signed with the Browns. He was released by Cleveland as a part of final roster cuts on August 30. On September 1, Kamara was re–signed to the Browns' practice squad. He was elevated to the active roster for Week 5 against the New York Jets, where Kamara recorded his first career sack, against Geno Smith. He was signed to the active roster on November 7."
+        "text": "Liufau was drafted by the Dallas Cowboys in the third round with the 87th overall selection in the 2024 NFL draft. On August 30, 2026, Liufau was placed on injured reserve after suffering a fractured forearm in the preseason. He was activated on November 7."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Liufau is the cousin of Los Angeles Rams wide receiver Puka Nacua. Liufau is dating WNBA star guard, and former Notre Dame Fighting Irish, Sonia Citron."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Sam_Kamara",
-    "title": "Sam Kamara"
+    "url": "https://en.wikipedia.org/wiki/Marist_Liufau",
+    "title": "Marist Liufau"
   },
   "stats": {
     "labels": [
@@ -60,9 +64,9 @@
       {
         "name": "2026",
         "values": [
-          "19",
-          "7",
-          "1",
+          "6",
+          "3",
+          "0",
           "0",
           "0",
           "0"
@@ -71,99 +75,112 @@
       {
         "name": "Career",
         "values": [
-          "57",
-          "31",
-          "1",
+          "86",
+          "50",
+          "2.5",
+          "3",
           "0",
-          "0",
-          "1"
+          "3"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-12-20T18:00:00.000+00:00",
-      "opponent": "NYG",
+      "date": "2026-12-20T21:25:00.000+00:00",
+      "opponent": "LAR",
       "at_vs": "@",
       "result": "L",
-      "score": "21-13",
+      "score": "30-23",
       "stats": {
-        "TOT": "2",
+        "TOT": "1",
         "SOLO": "0",
         "SACK": "0",
         "INT": "0"
       }
     },
     {
-      "date": "2026-12-13T18:00:00.000+00:00",
-      "opponent": "ATL",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "27-13",
-      "stats": {
-        "TOT": "0",
-        "SOLO": "0",
-        "SACK": "0",
-        "INT": "0"
-      }
-    },
-    {
-      "date": "2026-12-06T18:00:00.000+00:00",
-      "opponent": "CIN",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "27-10",
-      "stats": {
-        "TOT": "0",
-        "SOLO": "0",
-        "SACK": "0",
-        "INT": "0"
-      }
-    },
-    {
-      "date": "2026-11-30T01:20:00.000+00:00",
-      "opponent": "LV",
-      "at_vs": "vs",
+      "date": "2026-12-08T01:15:00.000+00:00",
+      "opponent": "SEA",
+      "at_vs": "@",
       "result": "L",
-      "score": "16-13",
+      "score": "36-10",
       "stats": {
-        "TOT": "2",
+        "TOT": "1",
         "SOLO": "1",
         "SACK": "0",
         "INT": "0"
       }
     },
     {
-      "date": "2026-11-15T18:00:00.000+00:00",
-      "opponent": "HOU",
+      "date": "2026-11-26T21:30:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "39-38",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-22T18:00:00.000+00:00",
+      "opponent": "TEN",
       "at_vs": "vs",
       "result": "W",
-      "score": "27-24",
+      "score": "51-30",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-15T21:25:00.000+00:00",
+      "opponent": "SF",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "46-40",
       "stats": {
         "TOT": "2",
-        "SOLO": "0",
+        "SOLO": "1",
         "SACK": "0",
         "INT": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Sam+Kamara+NFL+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Marist+Liufau+NFL+highlights",
     "videos": [
       {
-        "id": "JZXf80rVVv8",
-        "title": "Next Man Up: Browns DT Sam Kamara is a Crocs-loving, car guy who is ready to step up at any moment"
+        "id": "LErqSB0rM68",
+        "title": "Notre Dame LB Marist Liufau Highlights 🍀 ᴴᴰ"
       },
       {
-        "id": "X1ThCX-ukik",
-        "title": "Bangally Kamara Highlights | Linebacker | Kansas | 2026 NFL Draft"
+        "id": "5bmjB4o7W_Y",
+        "title": "Cowboys LB Marist Liufau Is A DYNAMIC Playmaker | Film Review"
       },
       {
-        "id": "qbnUG4TjJyM",
-        "title": "Alvin Kamara Ultimate Career Highlights | NFL"
+        "id": "WxJamkmBpfw",
+        "title": "Cooper DeJean & Marist Liufau FIGHT 😳 Cowboys vs Eagles Highlights "
       }
     ]
   },
-  "news": []
+  "news": [
+    {
+      "headline": "Cowboys' Marist Liufau to miss time after fracturing forearm",
+      "url": "https://www.espn.com/nfl/story/_/id/49759181/cowboys-marist-liufau-fractures-forearm-preseason-finale-set-surgery"
+    },
+    {
+      "headline": "Cowboys' rookie LB Marist Liufau earning trust of coaches",
+      "url": "https://www.espn.com/nfl/story/_/id/40931663/marist-liufau-cowboys-rookie-linebacker-mike-mccarthy"
+    },
+    {
+      "headline": "Notre Dame's Marist Liufau undergoes ankle surgery; linebacker's season likely over, says coach Brian Kelly",
+      "url": "https://www.espn.com/college-football/story/_/id/32114496/notre-dame-marist-liufau-undergoes-ankle-surgery-linebacker-season-likely-says-head-coach-brian-kelly"
+    }
+  ]
 }
