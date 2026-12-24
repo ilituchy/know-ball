@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-25",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4035270",
+    "name": "Devin Cochran",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035270.png",
+    "jersey": "#77",
+    "position": "Offensive Tackle",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4035270/devin-cochran"
+  },
+  "team": {
+    "name": "Detroit Lions",
+    "abbreviation": "DET",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+    "color": "0076b6"
+  },
+  "facts": {
+    "Age": 28,
+    "Height": "6' 7\"",
+    "Weight": "322 lbs",
+    "From": "Norcross, GA",
+    "College": "Georgia Tech",
+    "Draft": "Undrafted",
+    "Experience": "3rd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Devin Cochran (born July 17, 1998) is an American professional football offensive tackle for the Detroit Lions of the National Football League (NFL). He played college football for the Vanderbilt Commodores and Georgia Tech Yellow Jackets."
+      },
+      {
+        "heading": "Early life",
+        "text": "Cochran was born on July 17, 1998, in Norcross, Georgia. He attended Greater Atlanta Christian School in Norcross, being a two-year starter as an offensive tackle and a first-team all-state selection as a senior, helping the football team reach the state championship in 2014 and the state semifinals in 2015. A three-star recruit, he committed to play college football for the Vanderbilt Commodores."
+      },
+      {
+        "heading": "College career",
+        "text": "Cochran redshirted as a freshman at Vanderbilt in 2016. He won a starting role in 2017, starting all 10 games that year. In 2018, he started all 13 games, being named to the Southeastern Conference (SEC) honor roll while helping Vanderbilt compile the second-most rushing yards in team history. He missed the first three games of the 2019 season due to injury, then started the final nine games at left tackle. He entered the NCAA transfer portal following the 2019 season, concluding his stint at Vanderbilt having started 32 games. Cochran announced his transfer to the Georgia Tech Yellow Jackets for a final season in 2020. However, he later decided not to enroll at the school that year."
+      },
+      {
+        "heading": "Lately",
+        "text": "On September 9, 2025, Cochran was signed to the Detroit Lions' practice squad. He signed a reserve/future contract with Detroit on January 5, 2026. On August 30, 2026, Cochran was waived by the Lions as a part of final roster cuts; he was re-signed to the team's practice squad the following day. On December 9, Cochran was added to the active roster."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Devin_Cochran",
+    "title": "Devin Cochran"
+  },
+  "stats": {
+    "labels": [],
+    "rows": []
+  },
+  "recent_games": [],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Devin+Cochran+NFL+highlights",
+    "videos": [
+      {
+        "id": "gKu8LIVwe7M",
+        "title": "Devin Cochran NFL Draft Tape | Georgia Tech OL"
+      },
+      {
+        "id": "MKyJ5g97v9I",
+        "title": "Devin Cochran (76) warms up before first career start at LT."
+      },
+      {
+        "id": "rmlOt87upmw",
+        "title": "Glacier's #5 Devin Cochran with a 55 yard touchdown reception."
+      }
+    ]
+  },
+  "news": []
+}

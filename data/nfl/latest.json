@@ -1,55 +1,51 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "sport": "nfl",
   "league": "NFL",
   "player": {
-    "id": "4427816",
-    "name": "Marist Liufau",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427816.png",
-    "jersey": "#35",
-    "position": "Linebacker",
-    "espn_url": "https://www.espn.com/nfl/player/_/id/4427816/marist-liufau"
+    "id": "3894915",
+    "name": "D.J. Jones",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3894915.png",
+    "jersey": "#93",
+    "position": "Defensive Tackle",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/3894915/dj-jones"
   },
   "team": {
-    "name": "Dallas Cowboys",
-    "abbreviation": "DAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-    "color": "002a5c"
+    "name": "Denver Broncos",
+    "abbreviation": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+    "color": "0a2343"
   },
   "facts": {
-    "Age": 25,
-    "Height": "6' 2\"",
-    "Weight": "238 lbs",
-    "From": "Kalihi, HI",
-    "College": "Notre Dame",
-    "Draft": "2024: Rd 3, Pk 87 (DAL)",
-    "Experience": "3rd Season"
+    "Age": 31,
+    "Height": "6' 0\"",
+    "Weight": "305 lbs",
+    "From": "Greenville, SC",
+    "College": "Ole Miss",
+    "Draft": "2017: Rd 6, Pk 198 (SF)",
+    "Experience": "10th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Marist Lealofi Liufau (born February 9, 2001) is an American professional football outside linebacker for the Dallas Cowboys of the National Football League (NFL). He played college football for the Notre Dame Fighting Irish."
-      },
-      {
-        "heading": "Early life",
-        "text": "Liufau attended Punahou School in Honolulu, Hawaii. He was selected to play in the 2019 Polynesian Bowl. He committed to the University of Notre Dame to play college football."
+        "text": "David Oliver \"D. J.\" Jones (born January 19, 1995) is an American professional football nose tackle for the Denver Broncos of the National Football League (NFL). He played college football for the Ole Miss Rebels. Jones was selected by the San Francisco 49ers in the sixth round of the 2017 NFL draft."
       },
       {
         "heading": "College career",
-        "text": "In his first season at Notre Dame in 2019, Liufau appeared in four games and in 2020 he started three of 10 games and had 22 tackles and 0.5 sacks. He missed the 2021 season after suffering an ankle injury in practice. Liufau returned from the injury in 2022 to start all 13 games and finished with 51 tackles, 0.5 sacks and an interception. As a senior in 2023, he started all 12 games he played in, recording 44 tackles and three sacks. Liufau opted out of the 2023 Sun Bowl and entered the 2024 NFL draft."
+        "text": "After impressive years throughout high school, Jones was heavily recruited for football by colleges throughout the U.S. Jones began his college career at the East Mississippi Community College in Scooba, Mississippi, the school that was featured in the 2016 Netflix documentary \"Last Chance U\". As a two-year starter during his two seasons, Jones helped guide East Mississippi to a perfect 24–0 record and two NJCAA national championships. In 2013, as a freshman, he played in 12 games and registered 49 tackles, 8.0 sacks, 5.0 tackles-for-loss and 1 forced fumble."
       },
       {
         "heading": "Lately",
-        "text": "Liufau was drafted by the Dallas Cowboys in the third round with the 87th overall selection in the 2024 NFL draft. On August 30, 2026, Liufau was placed on injured reserve after suffering a fractured forearm in the preseason. He was activated on November 7."
+        "text": "On March 17, 2022, Jones signed a three-year, $30 million contract with the Denver Broncos. Jones served as the primary defensive tackle and nose tackle in their 3–4 defensive scheme, starting 48 games and logging 122 tackles, eleven quarterback hits, nine tackles-for-loss, nine pass deflections, five sacks, three forced fumbles, and three fumble recoveries over the course of three seasons. On March 11, 2025, Jones signed a three-year, $39 million extension with the Broncos."
       },
       {
         "heading": "Personal life",
-        "text": "Liufau is the cousin of Los Angeles Rams wide receiver Puka Nacua. Liufau is dating WNBA star guard, and former Notre Dame Fighting Irish, Sonia Citron."
+        "text": "On October 7, 2019, Jones and his girlfriend, Kayla Fannin, got engaged on the field at Levi's Stadium in the hours leading up to the kickoff against the Cleveland Browns. Jones decided to pop the question to his girlfriend, Kayla Fannin, ahead of the San Francisco 49ers' Monday Night Football matchup. Fannin and family gathered on the sidelines for pregame photos when Jones distracted his girlfriend and dropped to a knee behind her. The emotional affair was featured on the video boards across Levi's Stadium. In 2020, Jones announced, on Instagram, his marriage to Kayla and wedding pictures were posted."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Marist_Liufau",
-    "title": "Marist Liufau"
+    "url": "https://en.wikipedia.org/wiki/D._J._Jones_(defensive_lineman)",
+    "title": "D. J. Jones (defensive lineman)"
   },
   "stats": {
     "labels": [
@@ -64,23 +60,23 @@
       {
         "name": "2026",
         "values": [
-          "6",
-          "3",
+          "30",
+          "9",
+          "2",
+          "1",
           "0",
-          "0",
-          "0",
-          "0"
+          "2"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "86",
-          "50",
-          "2.5",
-          "3",
+          "317",
+          "195",
+          "17",
+          "7",
           "0",
-          "3"
+          "15"
         ]
       }
     ]
@@ -88,99 +84,99 @@
   "recent_games": [
     {
       "date": "2026-12-20T21:25:00.000+00:00",
-      "opponent": "LAR",
+      "opponent": "LV",
       "at_vs": "@",
-      "result": "L",
-      "score": "30-23",
-      "stats": {
-        "TOT": "1",
-        "SOLO": "0",
-        "SACK": "0",
-        "INT": "0"
-      }
-    },
-    {
-      "date": "2026-12-08T01:15:00.000+00:00",
-      "opponent": "SEA",
-      "at_vs": "@",
-      "result": "L",
-      "score": "36-10",
+      "result": "W",
+      "score": "31-30",
       "stats": {
         "TOT": "1",
         "SOLO": "1",
-        "SACK": "0",
+        "SACK": "1",
         "INT": "0"
       }
     },
     {
-      "date": "2026-11-26T21:30:00.000+00:00",
-      "opponent": "PHI",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "39-38",
+      "date": "2026-12-13T18:00:00.000+00:00",
+      "opponent": "NYJ",
+      "at_vs": "@",
+      "result": "W",
+      "score": "24-22",
       "stats": {
-        "TOT": "0",
+        "TOT": "3",
         "SOLO": "0",
         "SACK": "0",
         "INT": "0"
       }
     },
     {
-      "date": "2026-11-22T18:00:00.000+00:00",
-      "opponent": "TEN",
+      "date": "2026-12-06T21:05:00.000+00:00",
+      "opponent": "MIA",
       "at_vs": "vs",
       "result": "W",
-      "score": "51-30",
+      "score": "41-10",
       "stats": {
-        "TOT": "0",
+        "TOT": "1",
+        "SOLO": "1",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-27T20:00:00.000+00:00",
+      "opponent": "PIT",
+      "at_vs": "@",
+      "result": "L",
+      "score": "27-5",
+      "stats": {
+        "TOT": "3",
         "SOLO": "0",
         "SACK": "0",
         "INT": "0"
       }
     },
     {
-      "date": "2026-11-15T21:25:00.000+00:00",
-      "opponent": "SF",
+      "date": "2026-11-22T21:25:00.000+00:00",
+      "opponent": "LV",
       "at_vs": "vs",
-      "result": "L",
-      "score": "46-40",
+      "result": "W",
+      "score": "38-24",
       "stats": {
         "TOT": "2",
-        "SOLO": "1",
+        "SOLO": "0",
         "SACK": "0",
         "INT": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Marist+Liufau+NFL+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=D.J.+Jones+NFL+highlights",
     "videos": [
       {
-        "id": "LErqSB0rM68",
-        "title": "Notre Dame LB Marist Liufau Highlights 🍀 ᴴᴰ"
+        "id": "ZhwpnssRzSc",
+        "title": "D.J. Jones 2024 Highlights 🎥 Underrated DT"
       },
       {
-        "id": "5bmjB4o7W_Y",
-        "title": "Cowboys LB Marist Liufau Is A DYNAMIC Playmaker | Film Review"
+        "id": "WjszgDFgb_4",
+        "title": "D.J. Jones 2017 Combine Workout"
       },
       {
-        "id": "WxJamkmBpfw",
-        "title": "Cooper DeJean & Marist Liufau FIGHT 😳 Cowboys vs Eagles Highlights "
+        "id": "JFhYo2K_FaM",
+        "title": "DJ Jones 2021-22 Highlights"
       }
     ]
   },
   "news": [
     {
-      "headline": "Cowboys' Marist Liufau to miss time after fracturing forearm",
-      "url": "https://www.espn.com/nfl/story/_/id/49759181/cowboys-marist-liufau-fractures-forearm-preseason-finale-set-surgery"
+      "headline": "Broncos retain DT D.J. Jones with 3-year, $39M deal, source says",
+      "url": "https://www.espn.com/nfl/story/_/id/44187253/broncos-nearing-deal-retain-dt-dj-jones-source-says"
     },
     {
-      "headline": "Cowboys' rookie LB Marist Liufau earning trust of coaches",
-      "url": "https://www.espn.com/nfl/story/_/id/40931663/marist-liufau-cowboys-rookie-linebacker-mike-mccarthy"
+      "headline": "Denver Broncos make splash signings in Randy Gregory, D.J. Jones, but defense still needs help",
+      "url": "http://espn.com/blog/denver-broncos/post/_/id/40279/denver-broncos-make-splash-signings-in-randy-gregory-d-j-jones-but-defense-still-needs-help"
     },
     {
-      "headline": "Notre Dame's Marist Liufau undergoes ankle surgery; linebacker's season likely over, says coach Brian Kelly",
-      "url": "https://www.espn.com/college-football/story/_/id/32114496/notre-dame-marist-liufau-undergoes-ankle-surgery-linebacker-season-likely-says-head-coach-brian-kelly"
+      "headline": "D.J. Jones, 27, will leave San Francisco 49ers for three-year deal with Denver Broncos, sources say",
+      "url": "https://www.espn.com/nfl/story/_/id/33506337/dj-jones-27-leave-san-francisco-49ers-three-year-deal-denver-broncos-sources-say"
     }
   ]
 }
