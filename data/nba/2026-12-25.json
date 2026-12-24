@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-25",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "5105839",
+    "name": "Brice Sensabaugh",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105839.png",
+    "jersey": "#28",
+    "position": "Forward",
+    "espn_url": "https://www.espn.com/nba/player/_/id/5105839/brice-sensabaugh"
+  },
+  "team": {
+    "name": "Utah Jazz",
+    "abbreviation": "UTAH",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+    "color": "4e008e"
+  },
+  "facts": {
+    "Age": 23,
+    "Height": "6' 6\"",
+    "Weight": "235 lbs",
+    "From": "Orlando, FL",
+    "College": "Ohio State",
+    "Draft": "2023: Rd 1, Pk 28 (UTAH)",
+    "Experience": "4th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Brice Paul Sensabaugh ( SEN-sə-baw; born October 30, 2003) is an American professional basketball player for the Utah Jazz of the National Basketball Association (NBA). He played college basketball for the Ohio State Buckeyes."
+      },
+      {
+        "heading": "Early life and high school career",
+        "text": "Sensabaugh was born in Orlando, Florida where he attended Lake Highland Preparatory School. He was the team's leading scorer as a sophomore but missed his entire junior season due to a meniscus injury. Sensabaugh averaged 25.1 points, 7.2 rebounds and 1.5 assists per game as a senior and was named Florida Mr. Basketball. He was rated a four-star recruit and committed to playing college basketball for Ohio State over offers from Alabama, Georgia Tech and Florida. After graduating from high school, Sensabaugh played in the pro–am Kingdom Summer League in Ohio and scored 51 points in a game."
+      },
+      {
+        "heading": "College career",
+        "text": "Sensabaugh entered his freshman season at Ohio State as a key reserve off the bench. Sensabaugh was named the Big Ten Conference Freshman of the Week for three straight weeks. He was named third team All-Big Ten and to the Big Ten All-Freshman team at the end of the regular season. After the season, Sensabaugh declared for the 2023 NBA draft."
+      },
+      {
+        "heading": "Lately",
+        "text": "The Utah Jazz selected Sensabaugh with the 28th overall pick in the 2023 NBA draft. On January 14, 2026, Sensabaugh scored a career-high 43 points, including five three-pointers made, in a 126–128 loss to the Chicago Bulls. During this game, Sensabaugh also set the record for the most points off the bench in the first quarter, with 21 points."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Brice_Sensabaugh",
+    "title": "Brice Sensabaugh"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "31",
+          "21.0",
+          "12.2",
+          "3.8",
+          "1.6",
+          "48.0",
+          "41.8"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "209",
+          "21.2",
+          "12.0",
+          "3.2",
+          "1.7",
+          "45.5",
+          "38.5"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-24T00:30:00.000+00:00",
+      "opponent": "NY",
+      "at_vs": "@",
+      "result": "W",
+      "score": "127-114",
+      "stats": {
+        "MIN": "24",
+        "PTS": "8",
+        "REB": "2",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-12-20T23:00:00.000+00:00",
+      "opponent": "CLE",
+      "at_vs": "@",
+      "result": "L",
+      "score": "119-115",
+      "stats": {
+        "MIN": "19",
+        "PTS": "9",
+        "REB": "2",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-12-19T00:30:00.000+00:00",
+      "opponent": "BOS",
+      "at_vs": "@",
+      "result": "L",
+      "score": "144-129",
+      "stats": {
+        "MIN": "21",
+        "PTS": "20",
+        "REB": "1",
+        "AST": "3"
+      }
+    },
+    {
+      "date": "2026-12-17T01:00:00.000+00:00",
+      "opponent": "CHI",
+      "at_vs": "@",
+      "result": "L",
+      "score": "131-96",
+      "stats": {
+        "MIN": "25",
+        "PTS": "13",
+        "REB": "13",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-12-15T02:00:00.000+00:00",
+      "opponent": "MIN",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "119-115",
+      "stats": {
+        "MIN": "22",
+        "PTS": "6",
+        "REB": "6",
+        "AST": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Brice+Sensabaugh+NBA+highlights",
+    "videos": [
+      {
+        "id": "kA1CLdMWwPQ",
+        "title": "Brice Sensabaugh Makes Jazz HISTORY First With 40+ PTS, 10+ REB & 8+ 3PM! | November 17, 2026"
+      },
+      {
+        "id": "sSYhzhrKMW8",
+        "title": "Brice Sensabaugh vs Celtics December 18, 2026 Full Play"
+      },
+      {
+        "id": "I3USsNAeU5o",
+        "title": "Brice Sensabaugh scores 35 against Nuggets 🎥"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Brice Sensabaugh denies LA Clippers with stuff",
+      "url": "https://www.espn.com/video/clip/_/id/50517834/brice-sensabaugh-denies-la-clippers-stuff"
+    },
+    {
+      "headline": "Brice Sensabaugh gets up for the beautiful slam",
+      "url": "https://www.espn.com/video/clip/_/id/50495167/brice-sensabaugh-gets-beautiful-slam"
+    },
+    {
+      "headline": "Brice Sensabaugh elevates for dunk",
+      "url": "https://www.espn.com/video/clip/_/id/50262590/brice-sensabaugh-elevates-dunk"
+    }
+  ]
+}
