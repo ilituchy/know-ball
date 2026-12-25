@@ -1,182 +1,73 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "sport": "nfl",
   "league": "NFL",
   "player": {
-    "id": "3894915",
-    "name": "D.J. Jones",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3894915.png",
-    "jersey": "#93",
-    "position": "Defensive Tackle",
-    "espn_url": "https://www.espn.com/nfl/player/_/id/3894915/dj-jones"
+    "id": "4035270",
+    "name": "Devin Cochran",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035270.png",
+    "jersey": "#77",
+    "position": "Offensive Tackle",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4035270/devin-cochran"
   },
   "team": {
-    "name": "Denver Broncos",
-    "abbreviation": "DEN",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-    "color": "0a2343"
+    "name": "Detroit Lions",
+    "abbreviation": "DET",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+    "color": "0076b6"
   },
   "facts": {
-    "Age": 31,
-    "Height": "6' 0\"",
-    "Weight": "305 lbs",
-    "From": "Greenville, SC",
-    "College": "Ole Miss",
-    "Draft": "2017: Rd 6, Pk 198 (SF)",
-    "Experience": "10th Season"
+    "Age": 28,
+    "Height": "6' 7\"",
+    "Weight": "322 lbs",
+    "From": "Norcross, GA",
+    "College": "Georgia Tech",
+    "Draft": "Undrafted",
+    "Experience": "3rd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "David Oliver \"D. J.\" Jones (born January 19, 1995) is an American professional football nose tackle for the Denver Broncos of the National Football League (NFL). He played college football for the Ole Miss Rebels. Jones was selected by the San Francisco 49ers in the sixth round of the 2017 NFL draft."
+        "text": "Devin Cochran (born July 17, 1998) is an American professional football offensive tackle for the Detroit Lions of the National Football League (NFL). He played college football for the Vanderbilt Commodores and Georgia Tech Yellow Jackets."
+      },
+      {
+        "heading": "Early life",
+        "text": "Cochran was born on July 17, 1998, in Norcross, Georgia. He attended Greater Atlanta Christian School in Norcross, being a two-year starter as an offensive tackle and a first-team all-state selection as a senior, helping the football team reach the state championship in 2014 and the state semifinals in 2015. A three-star recruit, he committed to play college football for the Vanderbilt Commodores."
       },
       {
         "heading": "College career",
-        "text": "After impressive years throughout high school, Jones was heavily recruited for football by colleges throughout the U.S. Jones began his college career at the East Mississippi Community College in Scooba, Mississippi, the school that was featured in the 2016 Netflix documentary \"Last Chance U\". As a two-year starter during his two seasons, Jones helped guide East Mississippi to a perfect 24–0 record and two NJCAA national championships. In 2013, as a freshman, he played in 12 games and registered 49 tackles, 8.0 sacks, 5.0 tackles-for-loss and 1 forced fumble."
+        "text": "Cochran redshirted as a freshman at Vanderbilt in 2016. He won a starting role in 2017, starting all 10 games that year. In 2018, he started all 13 games, being named to the Southeastern Conference (SEC) honor roll while helping Vanderbilt compile the second-most rushing yards in team history. He missed the first three games of the 2019 season due to injury, then started the final nine games at left tackle. He entered the NCAA transfer portal following the 2019 season, concluding his stint at Vanderbilt having started 32 games. Cochran announced his transfer to the Georgia Tech Yellow Jackets for a final season in 2020. However, he later decided not to enroll at the school that year."
       },
       {
         "heading": "Lately",
-        "text": "On March 17, 2022, Jones signed a three-year, $30 million contract with the Denver Broncos. Jones served as the primary defensive tackle and nose tackle in their 3–4 defensive scheme, starting 48 games and logging 122 tackles, eleven quarterback hits, nine tackles-for-loss, nine pass deflections, five sacks, three forced fumbles, and three fumble recoveries over the course of three seasons. On March 11, 2025, Jones signed a three-year, $39 million extension with the Broncos."
-      },
-      {
-        "heading": "Personal life",
-        "text": "On October 7, 2019, Jones and his girlfriend, Kayla Fannin, got engaged on the field at Levi's Stadium in the hours leading up to the kickoff against the Cleveland Browns. Jones decided to pop the question to his girlfriend, Kayla Fannin, ahead of the San Francisco 49ers' Monday Night Football matchup. Fannin and family gathered on the sidelines for pregame photos when Jones distracted his girlfriend and dropped to a knee behind her. The emotional affair was featured on the video boards across Levi's Stadium. In 2020, Jones announced, on Instagram, his marriage to Kayla and wedding pictures were posted."
+        "text": "On September 9, 2025, Cochran was signed to the Detroit Lions' practice squad. He signed a reserve/future contract with Detroit on January 5, 2026. On August 30, 2026, Cochran was waived by the Lions as a part of final roster cuts; he was re-signed to the team's practice squad the following day. On December 9, Cochran was added to the active roster."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/D._J._Jones_(defensive_lineman)",
-    "title": "D. J. Jones (defensive lineman)"
+    "url": "https://en.wikipedia.org/wiki/Devin_Cochran",
+    "title": "Devin Cochran"
   },
   "stats": {
-    "labels": [
-      "TOT",
-      "SOLO",
-      "SACK",
-      "FF",
-      "INT",
-      "PD"
-    ],
-    "rows": [
-      {
-        "name": "2026",
-        "values": [
-          "30",
-          "9",
-          "2",
-          "1",
-          "0",
-          "2"
-        ]
-      },
-      {
-        "name": "Career",
-        "values": [
-          "317",
-          "195",
-          "17",
-          "7",
-          "0",
-          "15"
-        ]
-      }
-    ]
+    "labels": [],
+    "rows": []
   },
-  "recent_games": [
-    {
-      "date": "2026-12-20T21:25:00.000+00:00",
-      "opponent": "LV",
-      "at_vs": "@",
-      "result": "W",
-      "score": "31-30",
-      "stats": {
-        "TOT": "1",
-        "SOLO": "1",
-        "SACK": "1",
-        "INT": "0"
-      }
-    },
-    {
-      "date": "2026-12-13T18:00:00.000+00:00",
-      "opponent": "NYJ",
-      "at_vs": "@",
-      "result": "W",
-      "score": "24-22",
-      "stats": {
-        "TOT": "3",
-        "SOLO": "0",
-        "SACK": "0",
-        "INT": "0"
-      }
-    },
-    {
-      "date": "2026-12-06T21:05:00.000+00:00",
-      "opponent": "MIA",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "41-10",
-      "stats": {
-        "TOT": "1",
-        "SOLO": "1",
-        "SACK": "0",
-        "INT": "0"
-      }
-    },
-    {
-      "date": "2026-11-27T20:00:00.000+00:00",
-      "opponent": "PIT",
-      "at_vs": "@",
-      "result": "L",
-      "score": "27-5",
-      "stats": {
-        "TOT": "3",
-        "SOLO": "0",
-        "SACK": "0",
-        "INT": "0"
-      }
-    },
-    {
-      "date": "2026-11-22T21:25:00.000+00:00",
-      "opponent": "LV",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "38-24",
-      "stats": {
-        "TOT": "2",
-        "SOLO": "0",
-        "SACK": "0",
-        "INT": "0"
-      }
-    }
-  ],
+  "recent_games": [],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=D.J.+Jones+NFL+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Devin+Cochran+NFL+highlights",
     "videos": [
       {
-        "id": "ZhwpnssRzSc",
-        "title": "D.J. Jones 2024 Highlights 🎥 Underrated DT"
+        "id": "gKu8LIVwe7M",
+        "title": "Devin Cochran NFL Draft Tape | Georgia Tech OL"
       },
       {
-        "id": "WjszgDFgb_4",
-        "title": "D.J. Jones 2017 Combine Workout"
+        "id": "MKyJ5g97v9I",
+        "title": "Devin Cochran (76) warms up before first career start at LT."
       },
       {
-        "id": "JFhYo2K_FaM",
-        "title": "DJ Jones 2021-22 Highlights"
+        "id": "rmlOt87upmw",
+        "title": "Glacier's #5 Devin Cochran with a 55 yard touchdown reception."
       }
     ]
   },
-  "news": [
-    {
-      "headline": "Broncos retain DT D.J. Jones with 3-year, $39M deal, source says",
-      "url": "https://www.espn.com/nfl/story/_/id/44187253/broncos-nearing-deal-retain-dt-dj-jones-source-says"
-    },
-    {
-      "headline": "Denver Broncos make splash signings in Randy Gregory, D.J. Jones, but defense still needs help",
-      "url": "http://espn.com/blog/denver-broncos/post/_/id/40279/denver-broncos-make-splash-signings-in-randy-gregory-d-j-jones-but-defense-still-needs-help"
-    },
-    {
-      "headline": "D.J. Jones, 27, will leave San Francisco 49ers for three-year deal with Denver Broncos, sources say",
-      "url": "https://www.espn.com/nfl/story/_/id/33506337/dj-jones-27-leave-san-francisco-49ers-three-year-deal-denver-broncos-sources-say"
-    }
-  ]
+  "news": []
 }
