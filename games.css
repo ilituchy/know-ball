@@ -141,3 +141,10 @@ main { max-width: 880px; }
   .chs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .day-h { flex-wrap: wrap; gap: 8px 12px; } .day-h .dd { min-width: 0; }
 }
+
+/* Promo on the Play hub */
+.li-promo { display: flex; align-items: center; gap: 14px; margin: 18px 0 4px; padding: 14px 16px; border-radius: 16px; text-decoration: none; color: var(--ink);
+  background: linear-gradient(120deg, #ff5a1f22, transparent 70%), var(--panel); border: 1px solid #ff5a1f44; }
+.li-promo b { font: 700 20px Oswald; text-transform: uppercase; } .li-promo small { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+.li-promo span:last-child { margin-left: auto; color: #ff5a1f; font-weight: 700; white-space: nowrap; }
+

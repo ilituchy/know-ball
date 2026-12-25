@@ -436,6 +436,7 @@
           <div class="wallet" title="Coins: earned the first time you finish a challenge, spent on replays">${coin(S.coins)}<small>coins</small></div>
         </div>
         <div class="stats"><span><b>${streak()}</b> day streak</span><span><b>${runs.filter((r) => r.first != null).length}</b> played</span><span><b>${runs.reduce((s, r) => s + (r.best || 0), 0)}</b> points</span></div>
+        <a class="li-promo" href="locked.html"><span><b>Locked In</b><small>New daily game: rank seven players by a stat, one at a time. No take-backs.</small></span><span>Play →</span></a>
         <div class="chs today">${challengesFor(t).map(card).join("")}</div>
         <p class="rules">Harder tiers pay more: a right answer is 3, 2 or 1 points by try, times the tier. Your first play of a challenge is free and pays its score in coins. Replays cost coins and can only raise your best. Finish all four in a day for a ${coin(SWEEP)} bonus.</p>
         <div class="free">
