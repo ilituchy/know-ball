@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-26",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "5205710",
+    "name": "Rikuu Nishida",
+    "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/w_426,q_auto:best/v1/people/807747/headshot/67/current",
+    "jersey": "#51",
+    "position": "Right Fielder",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/5205710"
+  },
+  "team": {
+    "name": "Colorado Rockies",
+    "abbreviation": "COL",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/col.png",
+    "color": "33006f"
+  },
+  "facts": {
+    "Age": 25,
+    "Height": "5' 6\"",
+    "Weight": "150 lbs",
+    "From": "Osaka, Japan",
+    "College": null,
+    "Draft": null,
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Rikuu Nishida (西田 陸浮, Nishida Rikuu; born May 6, 2001) is a Japanese professional baseball second baseman and outfielder for the Colorado Rockies of Major League Baseball (MLB). He made his MLB debut in 2026 with the Chicago White Sox."
+      },
+      {
+        "heading": "Lately",
+        "text": "On May 25, 2026, Nishida was promoted to the major leagues for the first time. When he made his MLB debut against the Minnesota Twins on the same day, he became the first Japanese born and raised player to play NCAA Division I baseball in the United States and play in MLB. Nishida went 1-for-3 with a single, and threw out Orlando Arcia at home plate from right field. He appeared in eleven more games over the following two weeks, managing a .241 batting average and two runs batted in with no walks or extra base hits, before being returned to the minors on June 9 to make room for Chicago's top prospect, Braden Montgomery."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Rikuu_Nishida",
+    "title": "Rikuu Nishida"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "AB",
+      "H",
+      "AVG",
+      "HR",
+      "RBI",
+      "BB",
+      "SO"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "12",
+          "29",
+          "7",
+          ".241",
+          "0",
+          "2",
+          "0",
+          "5"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "12",
+          "29",
+          "7",
+          ".241",
+          "0",
+          "2",
+          "0",
+          "5"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-06-07T17:35:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "@",
+      "result": "L",
+      "score": "9-5",
+      "stats": {
+        "AB": "2",
+        "H": "1",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-06-06T20:05:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "@",
+      "result": "W",
+      "score": "6-3",
+      "stats": {
+        "AB": "2",
+        "H": "1",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-06-05T22:40:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "@",
+      "result": "L",
+      "score": "8-6",
+      "stats": {
+        "AB": "1",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-06-03T17:40:00.000+00:00",
+      "opponent": "MIN",
+      "at_vs": "@",
+      "result": "W",
+      "score": "8-0",
+      "stats": {
+        "AB": "3",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-06-01T23:40:00.000+00:00",
+      "opponent": "MIN",
+      "at_vs": "@",
+      "result": "L",
+      "score": "9-6",
+      "stats": {
+        "AB": "4",
+        "H": "1",
+        "HR": "0",
+        "RBI": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Rikuu+Nishida+MLB+highlights",
+    "videos": [
+      {
+        "id": "Z1eSoHVjvgk",
+        "title": "Rikuu Nishida | 2026 Highlights "
+      },
+      {
+        "id": "xj_2i4mAJT4",
+        "title": "Welcome to the show, Rikuu Nishida! (1st outfield assist & hit in first MLB game!) | MLB Highlights"
+      },
+      {
+        "id": "yTWstdNvAUQ",
+        "title": "Rikuu Nishida Nabs Orlando Arcia at home plate in MLB Debut "
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Nishida shows off arm, enthusiasm in MLB debut with White Sox",
+      "url": "https://www.espn.com/mlb/story/_/id/48875338/nishida-shows-arm-enthusiasm-mlb-debut-white-sox"
+    }
+  ]
+}
