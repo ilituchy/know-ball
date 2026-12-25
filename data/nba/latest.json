@@ -1,55 +1,51 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "sport": "nba",
   "league": "NBA",
   "player": {
-    "id": "4900671",
-    "name": "Ajay Mitchell",
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4900671.png",
-    "jersey": "#25",
-    "position": "Guard",
-    "espn_url": "https://www.espn.com/nba/player/_/id/4900671/ajay-mitchell"
+    "id": "5105839",
+    "name": "Brice Sensabaugh",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105839.png",
+    "jersey": "#28",
+    "position": "Forward",
+    "espn_url": "https://www.espn.com/nba/player/_/id/5105839/brice-sensabaugh"
   },
   "team": {
-    "name": "Oklahoma City Thunder",
-    "abbreviation": "OKC",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
-    "color": "007ac1"
+    "name": "Utah Jazz",
+    "abbreviation": "UTAH",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+    "color": "4e008e"
   },
   "facts": {
-    "Age": 24,
-    "Height": "6' 4\"",
-    "Weight": "190 lbs",
-    "From": "Liege, Belgium",
-    "College": "UC Santa Barbara",
-    "Draft": "2024: Rd 2, Pk 38 (NY)",
-    "Experience": "3rd Season"
+    "Age": 23,
+    "Height": "6' 6\"",
+    "Weight": "235 lbs",
+    "From": "Orlando, FL",
+    "College": "Ohio State",
+    "Draft": "2023: Rd 1, Pk 28 (UTAH)",
+    "Experience": "4th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Ajay Mitchell (born 25 June 2002) is a Belgian-American professional basketball player for the Oklahoma City Thunder of the National Basketball Association (NBA). He played college basketball for the UC Santa Barbara Gauchos. Mitchell was selected with the 38th overall pick in the second round of the 2024 NBA draft by the New York Knicks, but was immediately traded to the Thunder on draft night. During his rookie season with the Thunder, Mitchell won his first NBA championship in the 2025 NBA finals. He has also played for the Belgium national team."
+        "text": "Brice Paul Sensabaugh ( SEN-sə-baw; born October 30, 2003) is an American professional basketball player for the Utah Jazz of the National Basketball Association (NBA). He played college basketball for the Ohio State Buckeyes."
       },
       {
-        "heading": "Early life and career",
-        "text": "Mitchell grew up in Ans, Belgium. At age 17, he moved to France for a period of a few months, where he played thirteen games in the under-18 team of Nanterre 92 along with Victor Wembanyama. He began playing for Limburg United's youth team in 2019 and made two appearances with the senior team in the Pro Basketball League during the 2019–20 season. Mitchell played solely with the senior team during the 2020–21 season while maintaining his amateur status. After the season, he committed to playing college basketball for UC Santa Barbara."
+        "heading": "Early life and high school career",
+        "text": "Sensabaugh was born in Orlando, Florida where he attended Lake Highland Preparatory School. He was the team's leading scorer as a sophomore but missed his entire junior season due to a meniscus injury. Sensabaugh averaged 25.1 points, 7.2 rebounds and 1.5 assists per game as a senior and was named Florida Mr. Basketball. He was rated a four-star recruit and committed to playing college basketball for Ohio State over offers from Alabama, Georgia Tech and Florida. After graduating from high school, Sensabaugh played in the pro–am Kingdom Summer League in Ohio and scored 51 points in a game."
       },
       {
         "heading": "College career",
-        "text": "Mitchell played in 27 games during his freshman season and was named the Big West Conference Freshman of the Year and second team All-Big West after averaging 11.6 points, 3.7 assists, and 2.2 rebounds per game. He averaged 16.3 points, 5.1 assists, and 2.7 rebounds per game and was named the Big West Player of the Year during his sophomore season."
+        "text": "Sensabaugh entered his freshman season at Ohio State as a key reserve off the bench. Sensabaugh was named the Big Ten Conference Freshman of the Week for three straight weeks. He was named third team All-Big Ten and to the Big Ten All-Freshman team at the end of the regular season. After the season, Sensabaugh declared for the 2023 NBA draft."
       },
       {
         "heading": "Lately",
-        "text": "On 27 June 2024, Mitchell was selected with the 38th overall pick by the New York Knicks in the 2024 NBA Draft; however, immediately on draft night, he was traded to the Oklahoma City Thunder in exchange for the 40th overall pick in the 2024 draft and cash. On 6 July, Mitchell signed a two-way contract with the Thunder. During his first regular season, he would post a career-high 26 points against the Indiana Pacers on October 23rd. On 10 January 2025, Mitchell was ruled out for 10-to-12 weeks after undergoing surgery to repair a turf toe sprain in the great toe on his right foot."
-      },
-      {
-        "heading": "Personal life",
-        "text": "Born to Belgian Fabienne Wagemans and Barry Mitchell who played college basketball at Norfolk State and professionally in the Continental Basketball Association and World Basketball League before leaving a legacy in Belgian basketball. He is a Christian. On August 18, 2026, Mitchell was named as the general manager for his alma mater, the UC Santa Barbara Gauchos."
+        "text": "The Utah Jazz selected Sensabaugh with the 28th overall pick in the 2023 NBA draft. On January 14, 2026, Sensabaugh scored a career-high 43 points, including five three-pointers made, in a 126–128 loss to the Chicago Bulls. During this game, Sensabaugh also set the record for the most points off the bench in the first quarter, with 21 points."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Ajay_Mitchell",
-    "title": "Ajay Mitchell"
+    "url": "https://en.wikipedia.org/wiki/Brice_Sensabaugh",
+    "title": "Brice Sensabaugh"
   },
   "stats": {
     "labels": [
@@ -65,125 +61,125 @@
       {
         "name": "2026-27",
         "values": [
-          "25",
-          "28.9",
-          "17.2",
-          "3.5",
-          "4.0",
-          "49.0",
-          "33.8"
+          "31",
+          "21.0",
+          "12.2",
+          "3.8",
+          "1.6",
+          "48.0",
+          "41.8"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "118",
-          "23.7",
-          "12.2",
-          "2.9",
-          "3.1",
-          "48.8",
-          "35.1"
+          "209",
+          "21.2",
+          "12.0",
+          "3.2",
+          "1.7",
+          "45.5",
+          "38.5"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-12-19T00:00:00.000+00:00",
-      "opponent": "CHA",
+      "date": "2026-12-24T00:30:00.000+00:00",
+      "opponent": "NY",
+      "at_vs": "@",
+      "result": "W",
+      "score": "127-114",
+      "stats": {
+        "MIN": "24",
+        "PTS": "8",
+        "REB": "2",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-12-20T23:00:00.000+00:00",
+      "opponent": "CLE",
       "at_vs": "@",
       "result": "L",
-      "score": "121-109",
+      "score": "119-115",
       "stats": {
-        "MIN": "15",
-        "PTS": "12",
+        "MIN": "19",
+        "PTS": "9",
         "REB": "2",
-        "AST": "4"
+        "AST": "0"
       }
     },
     {
-      "date": "2026-12-17T01:00:00.000+00:00",
-      "opponent": "SAC",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "113-102",
+      "date": "2026-12-19T00:30:00.000+00:00",
+      "opponent": "BOS",
+      "at_vs": "@",
+      "result": "L",
+      "score": "144-129",
       "stats": {
-        "MIN": "26",
-        "PTS": "16",
-        "REB": "3",
-        "AST": "5"
-      }
-    },
-    {
-      "date": "2026-12-13T20:30:00.000+00:00",
-      "opponent": "TOR",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "116-110",
-      "stats": {
-        "MIN": "35",
-        "PTS": "14",
-        "REB": "5",
+        "MIN": "21",
+        "PTS": "20",
+        "REB": "1",
         "AST": "3"
       }
     },
     {
-      "date": "2026-12-11T02:00:00.000+00:00",
-      "opponent": "PHX",
+      "date": "2026-12-17T01:00:00.000+00:00",
+      "opponent": "CHI",
       "at_vs": "@",
-      "result": "W",
-      "score": "123-104",
+      "result": "L",
+      "score": "131-96",
       "stats": {
-        "MIN": "32",
-        "PTS": "25",
-        "REB": "3",
-        "AST": "4"
+        "MIN": "25",
+        "PTS": "13",
+        "REB": "13",
+        "AST": "0"
       }
     },
     {
-      "date": "2026-12-07T00:00:00.000+00:00",
-      "opponent": "LAL",
+      "date": "2026-12-15T02:00:00.000+00:00",
+      "opponent": "MIN",
       "at_vs": "vs",
       "result": "L",
-      "score": "117-113",
+      "score": "119-115",
       "stats": {
-        "MIN": "36",
-        "PTS": "17",
-        "REB": "2",
-        "AST": "6"
+        "MIN": "22",
+        "PTS": "6",
+        "REB": "6",
+        "AST": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Ajay+Mitchell+NBA+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Brice+Sensabaugh+NBA+highlights",
     "videos": [
       {
-        "id": "1i9qnrMRIIk",
-        "title": "Ajay Mitchell vs Suns December 10, 2026 Full Play"
+        "id": "kA1CLdMWwPQ",
+        "title": "Brice Sensabaugh Makes Jazz HISTORY First With 40+ PTS, 10+ REB & 8+ 3PM! | November 17, 2026"
       },
       {
-        "id": "IHzL-Ra8wu0",
-        "title": "Hidden Gems: Ajay Mitchell"
+        "id": "sSYhzhrKMW8",
+        "title": "Brice Sensabaugh vs Celtics December 18, 2026 Full Play"
       },
       {
-        "id": "Qo7lCpz15yE",
-        "title": "Ajay Mitchell scores new CAREER HIGH in OKC’s win vs. Phoenix 🔥 | NBA on ESPN"
+        "id": "I3USsNAeU5o",
+        "title": "Brice Sensabaugh scores 35 against Nuggets 🎥"
       }
     ]
   },
   "news": [
     {
-      "headline": "Thunder lose Ajay Mitchell for season with torn ACL, MCL",
-      "url": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl"
+      "headline": "Brice Sensabaugh denies LA Clippers with stuff",
+      "url": "https://www.espn.com/video/clip/_/id/50517834/brice-sensabaugh-denies-la-clippers-stuff"
     },
     {
-      "headline": "Thunder's Ajay Mitchell carried off court with apparent knee injury",
-      "url": "https://www.espn.com/video/clip/_/id/50823104/thunder-ajay-mitchell-carried-court-apparent-knee-injury"
+      "headline": "Brice Sensabaugh gets up for the beautiful slam",
+      "url": "https://www.espn.com/video/clip/_/id/50495167/brice-sensabaugh-gets-beautiful-slam"
     },
     {
-      "headline": "Injury-ravaged Thunder's Ajay Mitchell carried off with apparent leg injury",
-      "url": "https://www.espn.com/nba/story/_/id/50822800/thunder-ajay-mitchell-carried-court-apparent-leg-injury"
+      "headline": "Brice Sensabaugh elevates for dunk",
+      "url": "https://www.espn.com/video/clip/_/id/50262590/brice-sensabaugh-elevates-dunk"
     }
   ]
 }

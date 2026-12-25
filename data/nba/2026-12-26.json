@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-26",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "5104155",
+    "name": "Bilal Coulibaly",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5104155.png",
+    "jersey": "#0",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nba/player/_/id/5104155/bilal-coulibaly"
+  },
+  "team": {
+    "name": "Washington Wizards",
+    "abbreviation": "WSH",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+    "color": "e31837"
+  },
+  "facts": {
+    "Age": 22,
+    "Height": "6' 7\"",
+    "Weight": "195 lbs",
+    "From": "Saint-Cloud, France",
+    "College": null,
+    "Draft": "2023: Rd 1, Pk 7 (IND)",
+    "Experience": "4th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Bilal Coulibaly ( bee-LAHL KOO-lih-BAH-lee; French: [bilal kulibali]; born 26 July 2004) is a French professional basketball player for the Washington Wizards of the National Basketball Association (NBA). He played for the Metropolitans 92 of LNB Pro A prior to being selected seventh overall by the Indiana Pacers in the 2023 NBA draft. Coulibaly has also played for the French national team, winning silver at the 2024 Summer Olympics."
+      },
+      {
+        "heading": "Early life",
+        "text": "Coulibaly was born on 26 July 2004 in Saint-Cloud, France, a commune of Paris. He grew up in nearby Courbevoie and began playing basketball for Courbevoie Sport Basket at age eight. He began playing for the youth team of Levallois Sporting Club Basket in 2017. He is of Malian descent."
+      },
+      {
+        "heading": "Lately",
+        "text": "Coulibaly started 59 contests for the Wizards during the 2024–25 NBA season, averaging 12.3 points, five rebounds, and 3.4 assists. In March 2025, he suffered a right hamstring strain that forced him to miss the rest of the season. On 12 September 2025, it was announced that Coulibaly had undergone surgery to repair a torn ligament in his right thumb."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Bilal_Coulibaly",
+    "title": "Bilal Coulibaly"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "30",
+          "23.7",
+          "6.6",
+          "3.6",
+          "0.8",
+          "46.3",
+          "28.4"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "208",
+          "28.1",
+          "10.2",
+          "4.3",
+          "2.3",
+          "43.0",
+          "31.0"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-24T00:00:00.000+00:00",
+      "opponent": "CLE",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "125-112",
+      "stats": {
+        "MIN": "25",
+        "PTS": "15",
+        "REB": "6",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-12-23T00:00:00.000+00:00",
+      "opponent": "TOR",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "109-102",
+      "stats": {
+        "MIN": "26",
+        "PTS": "8",
+        "REB": "2",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-12-20T20:00:00.000+00:00",
+      "opponent": "BKN",
+      "at_vs": "@",
+      "result": "L",
+      "score": "105-102",
+      "stats": {
+        "MIN": "17",
+        "PTS": "2",
+        "REB": "2",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-19T00:00:00.000+00:00",
+      "opponent": "NY",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "108-105",
+      "stats": {
+        "MIN": "20",
+        "PTS": "6",
+        "REB": "4",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-12-17T00:00:00.000+00:00",
+      "opponent": "BOS",
+      "at_vs": "@",
+      "result": "L",
+      "score": "119-114",
+      "stats": {
+        "MIN": "24",
+        "PTS": "6",
+        "REB": "3",
+        "AST": "1"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Bilal+Coulibaly+NBA+highlights",
+    "videos": [
+      {
+        "id": "ViaAtDyty-Y",
+        "title": "Bilal Coulibaly Highlights from the 2025-26 Season"
+      },
+      {
+        "id": "fXdqGzOwmlw",
+        "title": "Bilal Coulibaly BEST HIGHLIGHTS 24-25 Season"
+      },
+      {
+        "id": "nB8X8tNuHTE",
+        "title": "Highlights: Bilal Coulibaly Scores Career-High 29 points at Orlando Magic | 3.12.26"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Bilal Coulibaly with the massive block at the rim",
+      "url": "https://www.espn.com/video/clip/_/id/50870300/bilal-coulibaly-massive-block-rim"
+    },
+    {
+      "headline": "Bilal Coulibaly with the massive stuff at the rim",
+      "url": "https://www.espn.com/video/clip/_/id/50870125/bilal-coulibaly-massive-stuff-rim"
+    },
+    {
+      "headline": "Bilal Coulibaly skies for big flush",
+      "url": "https://www.espn.com/video/clip/_/id/50804837/bilal-coulibaly-skies-big-flush"
+    }
+  ]
+}
