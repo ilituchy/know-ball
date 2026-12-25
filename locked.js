@@ -51,7 +51,7 @@
     mlb: [
       { cat: "batting", label: "HR", name: "Home runs", unit: "HR" },
       { cat: "batting", label: "H", name: "Hits", unit: "H" },
-      { cat: "batting", label: "RBI", name: "RBIs", unit: "RBI" },
+      { cat: "batting", label: "RBI", name: "Runs batted in", unit: "RBI" },
       { cat: "batting", label: "SB", name: "Stolen bases", unit: "SB" },
       { cat: "pitching", label: "K", name: "Strikeouts (pitching)", unit: "K" },
       { cat: "pitching", label: "SV", name: "Saves", unit: "SV" },
