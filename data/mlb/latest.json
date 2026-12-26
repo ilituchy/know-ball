@@ -1,178 +1,172 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "41337",
-    "name": "Camilo Doval",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/41337.png",
-    "jersey": "#57",
-    "position": "Relief Pitcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/41337"
+    "id": "5205710",
+    "name": "Rikuu Nishida",
+    "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/w_426,q_auto:best/v1/people/807747/headshot/67/current",
+    "jersey": "#51",
+    "position": "Right Fielder",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/5205710"
   },
   "team": {
-    "name": "San Francisco Giants",
-    "abbreviation": "SF",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/sf.png",
-    "color": "000000"
+    "name": "Colorado Rockies",
+    "abbreviation": "COL",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/col.png",
+    "color": "33006f"
   },
   "facts": {
-    "Age": 29,
-    "Height": "6' 2\"",
-    "Weight": "205 lbs",
-    "From": "Yamasa, Dominican Republic",
+    "Age": 25,
+    "Height": "5' 6\"",
+    "Weight": "150 lbs",
+    "From": "Osaka, Japan",
     "College": null,
     "Draft": null,
-    "Experience": "6th Season"
+    "Experience": "Rookie"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Camilo Doval (born July 4, 1997) is a Dominican professional baseball pitcher for the San Francisco Giants of Major League Baseball (MLB). He has previously played in MLB for the New York Yankees and Pittsburgh Pirates. Doval signed with the Giants as an international free agent in 2015, and made his MLB debut with them in 2021. His fastball has reached 104.5 miles per hour (168.2 km/h)."
-      },
-      {
-        "heading": "Early life",
-        "text": "Camilo Doval was born on July 4, 1997, in Yamasá, Dominican Republic. His parents are Rosa, an elementary school teacher, and Sergio, a farmer, who have separated. He is the third of Rosa's four children, and has a combined 23 siblings and half-siblings, with whom he often communicates in a group chat on WhatsApp."
+        "text": "Rikuu Nishida (西田 陸浮, Nishida Rikuu; born May 6, 2001) is a Japanese professional baseball second baseman and outfielder for the Colorado Rockies of Major League Baseball (MLB). He made his MLB debut in 2026 with the Chicago White Sox."
       },
       {
         "heading": "Lately",
-        "text": "On August 1, 2026, the Yankees traded Doval to the Pittsburgh Pirates in exchange for Omar Alfonzo and Luis Cruz. In 20 appearances for Pittsburgh, he logged an 0–1 record and 3.79 ERA with 23 strikeouts over 19 innings of work. Doval was designated for assignment by the Pirates on September 22. On September 24, 2026, Doval was claimed off of waivers by the San Francisco Giants. On November 20, Doval signed a one-year, $6.3 million deal, avoiding arbitration in the process."
-      },
-      {
-        "heading": "Personal life",
-        "text": "Doval has a son, born in 2020."
+        "text": "On May 25, 2026, Nishida was promoted to the major leagues for the first time. When he made his MLB debut against the Minnesota Twins on the same day, he became the first Japanese born and raised player to play NCAA Division I baseball in the United States and play in MLB. Nishida went 1-for-3 with a single, and threw out Orlando Arcia at home plate from right field. He appeared in eleven more games over the following two weeks, managing a .241 batting average and two runs batted in with no walks or extra base hits, before being returned to the minors on June 9 to make room for Chicago's top prospect, Braden Montgomery."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Camilo_Doval",
-    "title": "Camilo Doval"
+    "url": "https://en.wikipedia.org/wiki/Rikuu_Nishida",
+    "title": "Rikuu Nishida"
   },
   "stats": {
     "labels": [
       "GP",
-      "GS",
-      "IP",
-      "ERA",
+      "AB",
+      "H",
+      "AVG",
+      "HR",
+      "RBI",
       "BB",
-      "K"
+      "SO"
     ],
     "rows": [
       {
         "name": "2026",
         "values": [
-          "66",
+          "12",
+          "29",
+          "7",
+          ".241",
           "0",
-          "60.2",
-          "4.15",
-          "33",
-          "66"
+          "2",
+          "0",
+          "5"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "363",
+          "12",
+          "29",
+          "7",
+          ".241",
           "0",
-          "347.1",
-          "3.52",
-          "172",
-          "420"
+          "2",
+          "0",
+          "5"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-09-27T19:05:00.000+00:00",
-      "opponent": "LAD",
-      "at_vs": "vs",
+      "date": "2026-06-07T17:35:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "@",
       "result": "L",
-      "score": "5-1 F/10",
+      "score": "9-5",
       "stats": {
-        "IP": "1.0",
-        "H": "0",
-        "ER": "0",
-        "K": "1"
-      }
-    },
-    {
-      "date": "2026-09-26T20:05:00.000+00:00",
-      "opponent": "LAD",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "4-3",
-      "stats": {
-        "IP": "1.0",
-        "H": "0",
-        "ER": "0",
-        "K": "3"
-      }
-    },
-    {
-      "date": "2026-09-19T22:40:00.000+00:00",
-      "opponent": "KC",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "6-5",
-      "stats": {
-        "IP": "1.0",
-        "H": "4",
-        "ER": "2",
-        "K": "2"
-      }
-    },
-    {
-      "date": "2026-09-17T16:35:00.000+00:00",
-      "opponent": "MIL",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "7-4",
-      "stats": {
-        "IP": "1.0",
+        "AB": "2",
         "H": "1",
-        "ER": "0",
-        "K": "2"
+        "HR": "0",
+        "RBI": "0"
       }
     },
     {
-      "date": "2026-09-16T22:40:00.000+00:00",
-      "opponent": "MIL",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "5-4",
+      "date": "2026-06-06T20:05:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "@",
+      "result": "W",
+      "score": "6-3",
       "stats": {
-        "IP": "1.0",
+        "AB": "2",
         "H": "1",
-        "ER": "0",
-        "K": "0"
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-06-05T22:40:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "@",
+      "result": "L",
+      "score": "8-6",
+      "stats": {
+        "AB": "1",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-06-03T17:40:00.000+00:00",
+      "opponent": "MIN",
+      "at_vs": "@",
+      "result": "W",
+      "score": "8-0",
+      "stats": {
+        "AB": "3",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-06-01T23:40:00.000+00:00",
+      "opponent": "MIN",
+      "at_vs": "@",
+      "result": "L",
+      "score": "9-6",
+      "stats": {
+        "AB": "4",
+        "H": "1",
+        "HR": "0",
+        "RBI": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Camilo+Doval+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Rikuu+Nishida+MLB+highlights",
     "videos": [
       {
-        "id": "G5OTXWDREDE",
-        "title": "Camilo Doval 2026 MLB Highlights!"
+        "id": "Z1eSoHVjvgk",
+        "title": "Rikuu Nishida | 2026 Highlights "
       },
       {
-        "id": "hMtvdnff-pc",
-        "title": "Camilo Doval 2024 Highlights!"
+        "id": "xj_2i4mAJT4",
+        "title": "Welcome to the show, Rikuu Nishida! (1st outfield assist & hit in first MLB game!) | MLB Highlights"
       },
       {
-        "id": "dm_o7Wczgv8",
-        "title": "Camilo Doval's 108 career SF Giants saves"
+        "id": "yTWstdNvAUQ",
+        "title": "Rikuu Nishida Nabs Orlando Arcia at home plate in MLB Debut "
       }
     ]
   },
   "news": [
     {
-      "headline": "Pirates acquire reliever Camilo Doval in trade with Yankees",
-      "url": "https://www.espn.com/mlb/story/_/id/49504765/pirates-trading-yankees-reliever-camilo-doval-sources-say"
-    },
-    {
-      "headline": "Yankees trade for Bednar, Doval, say Williams still closer",
-      "url": "https://www.espn.com/mlb/story/_/id/45870491/sources-yankees-finalizing-trade-pirates-closer-david-bednar"
+      "headline": "Nishida shows off arm, enthusiasm in MLB debut with White Sox",
+      "url": "https://www.espn.com/mlb/story/_/id/48875338/nishida-shows-arm-enthusiasm-mlb-debut-white-sox"
     }
   ]
 }
