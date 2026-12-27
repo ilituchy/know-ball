@@ -1,169 +1,77 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "sport": "nfl",
   "league": "NFL",
   "player": {
-    "id": "4430438",
-    "name": "Edgerrin Cooper",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430438.png",
-    "jersey": "#56",
-    "position": "Linebacker",
-    "espn_url": "https://www.espn.com/nfl/player/_/id/4430438/edgerrin-cooper"
+    "id": "4431437",
+    "name": "JC Latham",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431437.png",
+    "jersey": "#55",
+    "position": "Offensive Tackle",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4431437/jc-latham"
   },
   "team": {
-    "name": "Green Bay Packers",
-    "abbreviation": "GB",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-    "color": "204e32"
+    "name": "Tennessee Titans",
+    "abbreviation": "TEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+    "color": "4495d2"
   },
   "facts": {
-    "Age": 25,
-    "Height": "6' 2\"",
-    "Weight": "229 lbs",
-    "From": "Covington, LA",
-    "College": "Texas A&M",
-    "Draft": "2024: Rd 2, Pk 45 (GB)",
+    "Age": 23,
+    "Height": "6' 6\"",
+    "Weight": "342 lbs",
+    "From": "Oak Creek, WI",
+    "College": "Alabama",
+    "Draft": "2024: Rd 1, Pk 7 (TEN)",
     "Experience": "3rd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Edgerrin Michael Cooper (born November 17, 2001) is an American professional football linebacker for the Green Bay Packers of the National Football League (NFL). He played college football for the Texas A&M Aggies, being named a consensus All-American in 2023, and was selected by the Packers in the second round of the 2024 NFL draft."
+        "text": "Jerome \"JC\" Latham (born February 8, 2003) is an American professional football offensive tackle for the Tennessee Titans of the National Football League (NFL). He played college football for the Alabama Crimson Tide and was selected seventh overall by the Titans in the 2024 NFL draft."
       },
       {
         "heading": "Early life",
-        "text": "Cooper, named after Edgerrin James was born in Covington, Louisiana, and attended high school at Covington. In Cooper's senior season of high school, he notched 118 tackles with 22 being for a loss, two sacks, and five touchdowns on offense. Cooper would decide to commit to play college football for the Texas A&M Aggies."
+        "text": "Latham was born on February 8, 2003, in Meridian, Mississippi, and grew up in Oak Creek, Wisconsin. He originally attended Catholic Memorial High School in Waukesha, Wisconsin, before transferring to IMG Academy in Bradenton, Florida. He played offensive tackle and defensive end in high school. He was selected to play in the 2020 Under Armour All-America Game. A five-star recruit, Latham committed to the University of Alabama to play college football."
       },
       {
         "heading": "College career",
-        "text": "In Cooper's first season in the 2020 COVID shortened year, he recorded two tackles in two games. Cooper would have a breakout season in 2021, notching 58 tackles with 5.5 going for a loss, half a sack, a pass deflection, and an interception. For his performance on the 2021 season, he was named to the SEC All Freshman Team. In the Aggies 2022 season finale, Cooper forced a fumble, as he helped Texas A&M end their season with a win, beating LSU. He finished the 2022 season with 61 tackles with eight being for a loss, five pass deflections, an interception, a fumble recovery, and a forced fumble."
+        "text": "Latham played in 14 games as a backup in his true freshman year at Alabama during the 2021 season. The following year, he became the team's starting right tackle, and played all 13 games for both the 2022 season and 2023 season. He was named a first team All-Southeastern Conference (SEC) and second-team All-American for his junior year. He declared for the 2024 NFL draft following the 2023 season."
       },
       {
         "heading": "Lately",
-        "text": "Making his first start, he was named Week 8 NFC Defensive Player of the Week after recording eight tackles, a sack, a forced fumble and a pass breakup in a 30–27 win over the Jacksonville Jaguars. In Week 15 against the Seattle Seahawks, returning from a hamstring injury that caused him to miss three weeks, Cooper had a team-leading seven tackles, two tackles for loss, a sack, two pass deflections and an interception off Seahawks backup quarterback Sam Howell in a 30–13 win, earning NFC Defensive Player of the Week. He was named to the PFWA All-Rookie Team. On October 4, 2026, during Week 4 against the Tampa Bay Buccaneers, Cooper suffered a non-contact injury during the third quarter."
+        "text": "Prior to the 2026 training camp, Latham was placed on the physically unable to perform (PUP) list. He was activated off of the list a week later on July 30. On October 15, 2026, Latham and Jordan Elliott got into a practice altercation at the team facility, and Elliot responded by trying to retrieve a gun from his car."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Latham gave himself the nickname of \"Trench King\"."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Edgerrin_Cooper",
-    "title": "Edgerrin Cooper"
+    "url": "https://en.wikipedia.org/wiki/JC_Latham",
+    "title": "JC Latham"
   },
   "stats": {
-    "labels": [
-      "TOT",
-      "SOLO",
-      "SACK",
-      "FF",
-      "INT",
-      "PD"
-    ],
-    "rows": [
-      {
-        "name": "2026",
-        "values": [
-          "30",
-          "18",
-          "3",
-          "0",
-          "1",
-          "1"
-        ]
-      },
-      {
-        "name": "Career",
-        "values": [
-          "235",
-          "138",
-          "7",
-          "3",
-          "2",
-          "9"
-        ]
-      }
-    ]
+    "labels": [],
+    "rows": []
   },
-  "recent_games": [
-    {
-      "date": "2026-10-04T17:00:00.000+00:00",
-      "opponent": "TB",
-      "at_vs": "@",
-      "result": "W",
-      "score": "17-14",
-      "stats": {
-        "TOT": "9",
-        "SOLO": "4",
-        "SACK": "1",
-        "INT": "1"
-      }
-    },
-    {
-      "date": "2026-09-25T00:15:00.000+00:00",
-      "opponent": "ATL",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "35-14",
-      "stats": {
-        "TOT": "6",
-        "SOLO": "2",
-        "SACK": "0",
-        "INT": "0"
-      }
-    },
-    {
-      "date": "2026-09-20T17:00:00.000+00:00",
-      "opponent": "NYJ",
-      "at_vs": "@",
-      "result": "W",
-      "score": "20-17 OT",
-      "stats": {
-        "TOT": "8",
-        "SOLO": "6",
-        "SACK": "1",
-        "INT": "0"
-      }
-    },
-    {
-      "date": "2026-09-13T20:25:00.000+00:00",
-      "opponent": "MIN",
-      "at_vs": "@",
-      "result": "L",
-      "score": "39-22",
-      "stats": {
-        "TOT": "7",
-        "SOLO": "6",
-        "SACK": "1",
-        "INT": "0"
-      }
-    }
-  ],
+  "recent_games": [],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Edgerrin+Cooper+NFL+highlights",
-    "videos": [
-      {
-        "id": "T6Ep5nzmxzc",
-        "title": "Edgerrin Cooper Full 2024 Rookie Season | Packers Highlights"
-      },
-      {
-        "id": "_AqafIzgbhs",
-        "title": "Edgerrin Cooper Rookie Highlights🔥| NFL 2024-2025"
-      },
-      {
-        "id": "z7bP-Odf1K0",
-        "title": "Edgerrin Cooper Highlights || 2024-2025 Season"
-      }
-    ]
+    "search_url": "https://www.youtube.com/results?search_query=JC+Latham+NFL+highlights",
+    "videos": []
   },
   "news": [
     {
-      "headline": "Packers LB Edgerrin Cooper has season-ending torn Achilles",
-      "url": "https://www.espn.com/nfl/story/_/id/50110763/sources-packers-lb-edgerrin-cooper-torn-achilles"
+      "headline": "Lions safety Chuck Clark ejected after throwing punches, then flips birds, chair",
+      "url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches"
     },
     {
-      "headline": "Packers' Edgerrin Cooper believed to have torn Achilles",
-      "url": "https://www.espn.com/nfl/story/_/id/50102350/packers-edgerrin-cooper-hurts-achilles-carted-vs-bucs"
+      "headline": "Titans to be without RT JC Latham for Week 2 vs. Rams",
+      "url": "https://www.espn.com/nfl/story/_/id/46227150/titans-rt-jc-latham-week-2-vs-rams"
     },
     {
-      "headline": "Edgerrin Cooper, Romeo Doubs key to Packers' win over Seattle",
-      "url": "https://www.espn.com/nfl/story/_/id/43003230/nfl-packers-edgerrin-cooper-romeo-doubs-seahawks"
+      "headline": "Titans' Simmons, Latham transformed their bodies in offseason",
+      "url": "https://www.espn.com/nfl/story/_/id/45959236/tennessee-titans-jeffery-simmons-jc-latham-weight-loss"
     }
   ]
 }

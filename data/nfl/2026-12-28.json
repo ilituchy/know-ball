@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-28",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4692638",
+    "name": "Tahj Chambers",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4692638.png",
+    "jersey": "#44",
+    "position": "Linebacker",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4692638/tahj-chambers"
+  },
+  "team": {
+    "name": "Indianapolis Colts",
+    "abbreviation": "IND",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+    "color": "003b75"
+  },
+  "facts": {
+    "Age": 26,
+    "Height": "6' 2\"",
+    "Weight": "230 lbs",
+    "From": "Arlington, TX",
+    "College": "Ole Miss",
+    "Draft": "Undrafted",
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Tahj Joshua Chambers (born April 9, 2000) is an American professional football linebacker for the Indianapolis Colts of the National Football League (NFL). He played college football for the Missouri State Bears and Ole Miss Rebels."
+      },
+      {
+        "heading": "Early life",
+        "text": "Chambers was born on April 9, 2000, in New Orleans, Louisiana. He attended Grace Preparatory Academy in Arlington, Texas. Chambers played linebacker and wide receiver, recording 65 tackles and 11 touchdowns in his senior year. He committed to play college football at Missouri State University."
+      },
+      {
+        "heading": "College career",
+        "text": "Chambers played college football for the Missouri State Bears from 2020 to 2024 and Ole Miss Rebels in 2025. In five seasons, he played in 45 games, starting 28, where he made 199 tackles, including for 17 for loss, three sacks, two interceptions, eight pass deflections, two forced fumbles and one fumble recovery. Chambers earned second-team All-MVFC honors in 2024. On December 20, 2024, Chambers committed to Ole Miss. In his lone season for the Rebels, he played in all 15 games and recorded 45 tackles and three pass deflections."
+      },
+      {
+        "heading": "Lately",
+        "text": "After going undrafted in the 2026 NFL draft, Chambers signed with the Indianapolis Colts as an undrafted free agent."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Tahj_Chambers",
+    "title": "Tahj Chambers"
+  },
+  "stats": {
+    "labels": [
+      "TOT",
+      "SOLO",
+      "SACK",
+      "FF",
+      "INT",
+      "PD"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "4",
+          "3",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "4",
+          "3",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-26T21:30:00.000+00:00",
+      "opponent": "CIN",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "41-23",
+      "stats": {
+        "TOT": "1",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-12-20T18:00:00.000+00:00",
+      "opponent": "TEN",
+      "at_vs": "@",
+      "result": "L",
+      "score": "20-14",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-12-13T18:00:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "@",
+      "result": "W",
+      "score": "27-0",
+      "stats": {
+        "TOT": "1",
+        "SOLO": "1",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-29T18:00:00.000+00:00",
+      "opponent": "NYG",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "34-30",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-20T01:15:00.000+00:00",
+      "opponent": "HOU",
+      "at_vs": "@",
+      "result": "L",
+      "score": "26-3",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Tahj+Chambers+NFL+highlights",
+    "videos": [
+      {
+        "id": "xdPWKFefmMI",
+        "title": "Tahj Chambers Highlights | Linebacker | Ole Miss | 2026 NFL Draft"
+      },
+      {
+        "id": "QLGe-TSE5fk",
+        "title": "Tahj Chambers #26 Makes Key Defensive Stop Ole Miss VS LSU NCAA Football 2025 "
+      },
+      {
+        "id": "P8e6nt8UjlA",
+        "title": "Tahj Chambers makes timely INT vs. Arkansas Razorbacks"
+      }
+    ]
+  },
+  "news": []
+}
