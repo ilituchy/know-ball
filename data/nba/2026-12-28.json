@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-28",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "5105462",
+    "name": "Richie Saunders",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105462.png",
+    "jersey": "#5",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nba/player/_/id/5105462/richie-saunders"
+  },
+  "team": {
+    "name": "Memphis Grizzlies",
+    "abbreviation": "MEM",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+    "color": "5d76a9"
+  },
+  "facts": {
+    "Age": 25,
+    "Height": "6' 5\"",
+    "Weight": "205 lbs",
+    "From": "Riverton, UT",
+    "College": "BYU",
+    "Draft": "2026: Rd 2, Pk 32 (MEM)",
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Richard Warner Saunders (born September 19, 2001) is an American professional basketball player for the Memphis Grizzlies of the National Basketball Association (NBA), on a two-way contract with the Memphis Hustle of the NBA G League. He played college basketball for the BYU Cougars. Saunders was selected by the Memphis Grizzlies with the 32nd overall pick in the second round of the 2026 NBA draft."
+      },
+      {
+        "heading": "Early life",
+        "text": "Richard Warner Saunders was born on September 19, 2001, in Riverton, Utah, to Lisa and Rich Saunders. He has four older sisters and is a great-grandson of F. Nephi Grigg, a founder of Ore-Ida and inventor of the Tater Tot. Saunders attended Wasatch Academy. Coming out of high school, he was rated as a three-star recruit and was the 3rd ranked prospect from Utah in the class of 2020. He committed to play college basketball for the BYU Cougars over offers from Creighton, Utah State, Oregon State, and Utah."
+      },
+      {
+        "heading": "College career",
+        "text": "As a freshman in 2022–23, Saunders appeared in 34 games with two starts, averaging 5.5 points and 2.4 rebounds per game. In 2023–24, he appeared in 34 games with one start and averaged 9.6 points, 4.1 rebounds, and 1.1 assists per game. Saunders entered his name into the NCAA transfer portal after the season, but ultimately chose to return to play for BYU. Heading into his junior year, he become a full-time starter for the first time in his career. On December 31, 2024, Saunders posted a career-high 30 points in a victory over Arizona State. On January 11, 2025, he tallied 26 points in a loss to TCU."
+      },
+      {
+        "heading": "Lately",
+        "text": "Saunders was selected with the 32nd overall pick by the Memphis Grizzlies in the 2026 NBA draft. He originally did not make the Grizzlies' roster, but once his recovery progressed the team signed him to a two-way contract with the team and their NBA G League affiliate, the Memphis Hustle, on November 8."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Saunders is a member of the Church of Jesus Christ of Latter-day Saints. He served a mission for the church in Seattle, Washington; he was originally called to serve in Madagascar, but was reassigned due to the COVID-19 pandemic. On September 1, 2023, Saunders married former basketball player Sierra Johnson, who also competed for the BYU Cougars."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Richie_Saunders_(basketball)",
+    "title": "Richie Saunders (basketball)"
+  },
+  "stats": {
+    "labels": [],
+    "rows": []
+  },
+  "recent_games": [],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Richie+Saunders+NBA+highlights",
+    "videos": [
+      {
+        "id": "w9QLUVSexyM",
+        "title": "ONE HOUR of Richie Saunders Highlights from the 2025-26 Season🍿🎥"
+      },
+      {
+        "id": "JyFMokSZSRo",
+        "title": "Richie Saunders March Madness highlights at BYU"
+      },
+      {
+        "id": "A7fMnynkj0Y",
+        "title": "Richie Saunders | BYU 2025-26 Highlight Mix"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "BYU star Richie Saunders suffers season-ending torn ACL",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/47941092/byu-star-richie-saunders-suffers-season-ending-torn-acl"
+    },
+    {
+      "headline": "BYU guard Richie Saunders suffers lower leg injury against Colorado",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/47931681/byu-guard-richie-saunders-suffers-lower-leg-injury-colorado"
+    },
+    {
+      "headline": "Richie Saunders gets 33 points with back-to-back treys",
+      "url": "https://www.espn.com/video/clip?id=47791520"
+    }
+  ]
+}
