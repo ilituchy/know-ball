@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-29",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "5005912",
+    "name": "Jonny DeLuca",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/5005912.png",
+    "jersey": "#21",
+    "position": "Right Fielder",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/5005912"
+  },
+  "team": {
+    "name": "Tampa Bay Rays",
+    "abbreviation": "TB",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/tb.png",
+    "color": "092c5c"
+  },
+  "facts": {
+    "Age": 28,
+    "Height": "5' 10\"",
+    "Weight": "195 lbs",
+    "From": "Thousand Oaks, CA",
+    "College": "Oregon",
+    "Draft": "2019: Rd 25, Pk 761 (LAD)",
+    "Experience": "4th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Jonathan Davis DeLuca (born July 10, 1998) is an American professional baseball outfielder for the Tampa Bay Rays of Major League Baseball (MLB). He has previously played in MLB for the Los Angeles Dodgers. He made his MLB debut in 2023 with the Dodgers."
+      },
+      {
+        "heading": "Lately",
+        "text": "DeLuca played in nine games for the Rays to begin 2025, hitting .435 with one RBI and four stolen bases. On April 8, 2025, he was placed on the injured list due to a right shoulder strain. DeLuca was transferred to the 60-day injured list on May 27. He was activated from the injured list on July 25. In 20 appearances for Tampa Bay, DeLuca batted .333/.356/.456 with four RBI and six stolen bases. On August 8, DeLuca was placed back on the injured list due to a left hamstring strain. He was transferred to the 60-day injured list on September 13, officially ending his season. On May 25, 2026, DeLuca was ruled out for 6-to-8 weeks after suffering a right hamstring strain."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Jonny_DeLuca",
+    "title": "Jonny DeLuca"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "AB",
+      "H",
+      "AVG",
+      "HR",
+      "RBI",
+      "BB",
+      "SO"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "112",
+          "350",
+          "93",
+          ".266",
+          "11",
+          "50",
+          "17",
+          "78"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "263",
+          "781",
+          "195",
+          ".250",
+          "19",
+          "91",
+          "46",
+          "176"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-10-29T00:00:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "4-1",
+      "stats": {
+        "AB": "4",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-10-28T00:00:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "4-3 F/12",
+      "stats": {
+        "AB": "5",
+        "H": "1",
+        "HR": "0",
+        "RBI": "1"
+      }
+    },
+    {
+      "date": "2026-10-27T00:00:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "10-1",
+      "stats": {
+        "AB": "3",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-10-25T00:00:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "5-4",
+      "stats": {
+        "AB": "4",
+        "H": "2",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-10-24T00:00:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "3-2",
+      "stats": {
+        "AB": "4",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Jonny+DeLuca+MLB+highlights",
+    "videos": [
+      {
+        "id": "bqO9sii8LmE",
+        "title": "Jonny DeLuca || 2026 Tampa Bay Rays Highlights"
+      },
+      {
+        "id": "vkScez1R-6Y",
+        "title": "Jonny DeLuca 2024 Highlights!"
+      },
+      {
+        "id": "Bl_IogrXnGA",
+        "title": "Jonny Deluca 2023 Highlights!"
+      }
+    ]
+  },
+  "news": []
+}

@@ -1,86 +1,159 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "4722942",
-    "name": "Logan Driscoll",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4722942.png",
-    "jersey": "#33",
-    "position": "Catcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/4722942"
+    "id": "41357",
+    "name": "Gerardo Carrillo",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/41357.png",
+    "jersey": "#68",
+    "position": "Relief Pitcher",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/41357"
   },
   "team": {
-    "name": "Miami Marlins",
-    "abbreviation": "MIA",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/mia.png",
-    "color": "00a3e0"
+    "name": "Arizona Diamondbacks",
+    "abbreviation": "ARI",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/ari.png",
+    "color": "aa182c"
   },
   "facts": {
-    "Age": 29,
-    "Height": "5' 11\"",
-    "Weight": "225 lbs",
-    "From": "Colorado Springs, CO",
-    "College": "George Mason",
-    "Draft": "2019: Rd 2, Pk 73 (SD)",
+    "Age": 28,
+    "Height": "6' 1\"",
+    "Weight": "185 lbs",
+    "From": "Guadalajara, Mexico",
+    "College": null,
+    "Draft": null,
     "Experience": "1st Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Logan Rylee Driscoll (born November 3, 1997) is an American professional baseball catcher in the Miami Marlins organization. He has played in Major League Baseball (MLB) for the Tampa Bay Rays."
+        "text": "Gerardo Carrillo (born September 13, 1998) is a Mexican professional baseball pitcher for the Arizona Diamondbacks of Major League Baseball (MLB). He made his MLB debut in 2026."
       },
       {
         "heading": "Lately",
-        "text": "Driscoll was optioned to Triple-A Durham to begin the 2025 season, but did not make an appearance during the regular season due to an ankle injury he suffered in spring training. Driscoll was released by the Rays on August 15, 2025. He re-signed with Tampa Bay on a minor league contract on August 25. On August 20, 2026, the Rays traded Driscoll to the Miami Marlins in exchange for cash considerations. He had his contract selected to the major league roster the next day, and was subsequently optioned to the Triple–A Jacksonville Jumbo Shrimp. On October 30, Driscoll was removed from the 40–man roster and sent outright to Jacksonville."
+        "text": "Carrillo returned to action in 2025, splitting the campaign between the Double-A Frisco RoughRiders and Triple-A Round Rock Express, for whom he accumulated a 2–3 record and 3.88 ERA with 56 strikeouts and seven saves across 42 relief appearances. Carrillo elected free agency following the season on November 6, 2025. On December 5, 2025, Carrillo signed a minor league contract with the Arizona Diamondbacks. He made 33 appearances for the Triple-A Reno Aces, compiling a 7–3 record and 4.15 ERA with 57 strikeouts and four saves across 43+1⁄3 innings pitched. On July 18, 2026, the Diamondbacks added Carrillo to their 40-man roster and subsequently optioned him back to Triple-A Reno."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Logan_Driscoll",
-    "title": "Logan Driscoll"
+    "url": "https://en.wikipedia.org/wiki/Gerardo_Carrillo",
+    "title": "Gerardo Carrillo"
   },
   "stats": {
     "labels": [
       "GP",
-      "AB",
-      "H",
-      "AVG",
-      "HR",
-      "RBI",
+      "GS",
+      "IP",
+      "ERA",
       "BB",
-      "SO"
+      "K"
     ],
     "rows": [
       {
+        "name": "2026",
+        "values": [
+          "13",
+          "0",
+          "17.1",
+          "4.15",
+          "16",
+          "21"
+        ]
+      },
+      {
         "name": "Career",
         "values": [
-          "15",
-          "35",
-          "6",
-          ".171",
-          "1",
-          "5",
-          "1",
-          "6"
+          "13",
+          "0",
+          "17.1",
+          "4.15",
+          "16",
+          "21"
         ]
       }
     ]
   },
-  "recent_games": [],
+  "recent_games": [
+    {
+      "date": "2026-09-07T18:10:00.000+00:00",
+      "opponent": "KC",
+      "at_vs": "@",
+      "result": "W",
+      "score": "5-4 F/10",
+      "stats": {
+        "IP": "0.1",
+        "H": "2",
+        "ER": "3",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-09-02T01:40:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "7-1",
+      "stats": {
+        "IP": "0.0",
+        "H": "2",
+        "ER": "3",
+        "K": "0"
+      }
+    },
+    {
+      "date": "2026-08-30T02:05:00.000+00:00",
+      "opponent": "SF",
+      "at_vs": "@",
+      "result": "L",
+      "score": "7-2",
+      "stats": {
+        "IP": "0.2",
+        "H": "2",
+        "ER": "1",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-08-29T02:15:00.000+00:00",
+      "opponent": "SF",
+      "at_vs": "@",
+      "result": "W",
+      "score": "10-6",
+      "stats": {
+        "IP": "1.0",
+        "H": "0",
+        "ER": "0",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-08-23T20:15:00.000+00:00",
+      "opponent": "CIN",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "5-3",
+      "stats": {
+        "IP": "1.2",
+        "H": "1",
+        "ER": "0",
+        "K": "3"
+      }
+    }
+  ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Logan+Driscoll+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Gerardo+Carrillo+MLB+highlights",
     "videos": [
       {
-        "id": "H255k3zNQZA",
-        "title": "Logan Driscoll 2024 Highlights!"
+        "id": "sCBrcvE3gFI",
+        "title": "Gerardo Carrillo 2026 MLB Highlights!"
       },
       {
-        "id": "jjSIOaiZD6A",
-        "title": "Logan Driscoll Baseball Skill Video Class of 2018(Outfield, Catcher, Infield)"
+        "id": "3DBD6T5WmA4",
+        "title": "Gerardo Carrillo (9-18-2019) vs. Surprise - AFL (Glendale, AZ)"
       },
       {
-        "id": "jEMkVIFRSrs",
-        "title": "Logan Driscoll, C, Tampa Bay Rays"
+        "id": "8GQHl9sRtvA",
+        "title": "GERARDO CARRILLO, MLB DEBUT DBACKS VS ATLETICOS 22 JULIO 2026"
       }
     ]
   },
