@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-29",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4912218",
+    "name": "Cyrus Allen",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912218.png",
+    "jersey": "#13",
+    "position": "Wide Receiver",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4912218/cyrus-allen"
+  },
+  "team": {
+    "name": "Kansas City Chiefs",
+    "abbreviation": "KC",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+    "color": "e31837"
+  },
+  "facts": {
+    "Age": 23,
+    "Height": "5' 11\"",
+    "Weight": "180 lbs",
+    "From": "New Orleans, LA",
+    "College": "Cincinnati",
+    "Draft": "2026: Rd 5, Pk 176 (KC)",
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Cyrus Allen (born February 11, 2003) is an American professional football wide receiver for the Kansas City Chiefs of the National Football League (NFL). He played college football for the Louisiana Tech Bulldogs, Texas A&M Aggies and Cincinnati Bearcats. Allen was selected by the Chiefs in the fifth round of the 2026 NFL draft."
+      },
+      {
+        "heading": "Early life",
+        "text": "Allen is from New Orleans, Louisiana. He attended Landry–Walker High School where he played football as a wide receiver, having his best season as a sophomore when he recorded 25 receptions for 458 yards and nine touchdowns. A three-star recruit, he committed to play college football for the Louisiana Tech Bulldogs."
+      },
+      {
+        "heading": "College career",
+        "text": "After not playing in 2021, Allen posted 22 receptions for 500 yards and four touchdowns as a freshman at Louisiana Tech in 2022, leading all freshmen nationally with 10 scrimmage plays over 30 yards and ranking second with an average of 22.7 yards per catch. The following season, he caught 46 passes for 778 yards and four touchdowns. Allen transferred to the Texas A&M Aggies in 2024, having finished his stint at Louisiana Tech with 1,278 receiving yards and eight touchdowns. At Texas A&M, he started five games and was the team's third-leading receiver with 18 catches for 269 yards and a touchdown before suffering a season-ending arm injury."
+      },
+      {
+        "heading": "Lately",
+        "text": "Allen was selected by the Kansas City Chiefs in the fifth round with the 176th overall pick in the 2026 NFL draft."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Cyrus_Allen",
+    "title": "Cyrus Allen"
+  },
+  "stats": {
+    "labels": [
+      "REC",
+      "TGTS",
+      "YDS",
+      "AVG",
+      "TD"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "15",
+          "30",
+          "238",
+          "15.9",
+          "2"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "15",
+          "30",
+          "238",
+          "15.9",
+          "2"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-27T21:25:00.000+00:00",
+      "opponent": "SF",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "20-9",
+      "stats": {
+        "REC": "1",
+        "TGTS": "2",
+        "YDS": "7",
+        "TD": "0"
+      }
+    },
+    {
+      "date": "2026-12-22T01:15:00.000+00:00",
+      "opponent": "NE",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "23-20",
+      "stats": {
+        "REC": "1",
+        "TGTS": "2",
+        "YDS": "9",
+        "TD": "0"
+      }
+    },
+    {
+      "date": "2026-12-13T18:00:00.000+00:00",
+      "opponent": "CIN",
+      "at_vs": "@",
+      "result": "L",
+      "score": "30-20",
+      "stats": {
+        "REC": "1",
+        "TGTS": "3",
+        "YDS": "38",
+        "TD": "1"
+      }
+    },
+    {
+      "date": "2026-12-04T01:15:00.000+00:00",
+      "opponent": "LAR",
+      "at_vs": "@",
+      "result": "W",
+      "score": "17-10",
+      "stats": {
+        "REC": "2",
+        "TGTS": "4",
+        "YDS": "15",
+        "TD": "0"
+      }
+    },
+    {
+      "date": "2026-11-27T01:20:00.000+00:00",
+      "opponent": "BUF",
+      "at_vs": "@",
+      "result": "L",
+      "score": "13-10",
+      "stats": {
+        "REC": "1",
+        "TGTS": "1",
+        "YDS": "19",
+        "TD": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Cyrus+Allen+NFL+highlights",
+    "videos": [
+      {
+        "id": "pgKH5O4I8rg",
+        "title": "Cyrus Allen ELECTRIC Debut Highlights 💥 | 2026 Preseason"
+      },
+      {
+        "id": "CwzNF8nuxP0",
+        "title": "Cyrus Allen Preseason Highlights | Every Target and Catch"
+      },
+      {
+        "id": "ydphTMmwVy4",
+        "title": "Cyrus Allen Highlights | 2026 Preseason"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Chiefs rookie standout Cyrus Allen bruised, Xavier Worthy injured",
+      "url": "https://www.espn.com/nfl/story/_/id/49505881/chiefs-rookie-standout-cyrus-allen-helped-leg-injury"
+    },
+    {
+      "headline": "Rookie wideout Cyrus Allen an early star of Chiefs training camp",
+      "url": "https://www.espn.com/nfl/story/_/id/49500558/2026-kansas-city-chiefs-training-camp-cyrus-allen-patrick-mahomes"
+    },
+    {
+      "headline": "Brendan Sorsby ropes it to Cyrus Allen for a Bearcats TD",
+      "url": "https://www.espn.com/video/clip?id=47067049"
+    }
+  ]
+}

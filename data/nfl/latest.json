@@ -1,77 +1,169 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "sport": "nfl",
   "league": "NFL",
   "player": {
-    "id": "4431437",
-    "name": "JC Latham",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431437.png",
-    "jersey": "#55",
-    "position": "Offensive Tackle",
-    "espn_url": "https://www.espn.com/nfl/player/_/id/4431437/jc-latham"
+    "id": "4692638",
+    "name": "Tahj Chambers",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4692638.png",
+    "jersey": "#44",
+    "position": "Linebacker",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4692638/tahj-chambers"
   },
   "team": {
-    "name": "Tennessee Titans",
-    "abbreviation": "TEN",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-    "color": "4495d2"
+    "name": "Indianapolis Colts",
+    "abbreviation": "IND",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+    "color": "003b75"
   },
   "facts": {
-    "Age": 23,
-    "Height": "6' 6\"",
-    "Weight": "342 lbs",
-    "From": "Oak Creek, WI",
-    "College": "Alabama",
-    "Draft": "2024: Rd 1, Pk 7 (TEN)",
-    "Experience": "3rd Season"
+    "Age": 26,
+    "Height": "6' 2\"",
+    "Weight": "230 lbs",
+    "From": "Arlington, TX",
+    "College": "Ole Miss",
+    "Draft": "Undrafted",
+    "Experience": "Rookie"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Jerome \"JC\" Latham (born February 8, 2003) is an American professional football offensive tackle for the Tennessee Titans of the National Football League (NFL). He played college football for the Alabama Crimson Tide and was selected seventh overall by the Titans in the 2024 NFL draft."
+        "text": "Tahj Joshua Chambers (born April 9, 2000) is an American professional football linebacker for the Indianapolis Colts of the National Football League (NFL). He played college football for the Missouri State Bears and Ole Miss Rebels."
       },
       {
         "heading": "Early life",
-        "text": "Latham was born on February 8, 2003, in Meridian, Mississippi, and grew up in Oak Creek, Wisconsin. He originally attended Catholic Memorial High School in Waukesha, Wisconsin, before transferring to IMG Academy in Bradenton, Florida. He played offensive tackle and defensive end in high school. He was selected to play in the 2020 Under Armour All-America Game. A five-star recruit, Latham committed to the University of Alabama to play college football."
+        "text": "Chambers was born on April 9, 2000, in New Orleans, Louisiana. He attended Grace Preparatory Academy in Arlington, Texas. Chambers played linebacker and wide receiver, recording 65 tackles and 11 touchdowns in his senior year. He committed to play college football at Missouri State University."
       },
       {
         "heading": "College career",
-        "text": "Latham played in 14 games as a backup in his true freshman year at Alabama during the 2021 season. The following year, he became the team's starting right tackle, and played all 13 games for both the 2022 season and 2023 season. He was named a first team All-Southeastern Conference (SEC) and second-team All-American for his junior year. He declared for the 2024 NFL draft following the 2023 season."
+        "text": "Chambers played college football for the Missouri State Bears from 2020 to 2024 and Ole Miss Rebels in 2025. In five seasons, he played in 45 games, starting 28, where he made 199 tackles, including for 17 for loss, three sacks, two interceptions, eight pass deflections, two forced fumbles and one fumble recovery. Chambers earned second-team All-MVFC honors in 2024. On December 20, 2024, Chambers committed to Ole Miss. In his lone season for the Rebels, he played in all 15 games and recorded 45 tackles and three pass deflections."
       },
       {
         "heading": "Lately",
-        "text": "Prior to the 2026 training camp, Latham was placed on the physically unable to perform (PUP) list. He was activated off of the list a week later on July 30. On October 15, 2026, Latham and Jordan Elliott got into a practice altercation at the team facility, and Elliot responded by trying to retrieve a gun from his car."
-      },
-      {
-        "heading": "Personal life",
-        "text": "Latham gave himself the nickname of \"Trench King\"."
+        "text": "After going undrafted in the 2026 NFL draft, Chambers signed with the Indianapolis Colts as an undrafted free agent."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/JC_Latham",
-    "title": "JC Latham"
+    "url": "https://en.wikipedia.org/wiki/Tahj_Chambers",
+    "title": "Tahj Chambers"
   },
   "stats": {
-    "labels": [],
-    "rows": []
+    "labels": [
+      "TOT",
+      "SOLO",
+      "SACK",
+      "FF",
+      "INT",
+      "PD"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "4",
+          "3",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "4",
+          "3",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ]
   },
-  "recent_games": [],
-  "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=JC+Latham+NFL+highlights",
-    "videos": []
-  },
-  "news": [
+  "recent_games": [
     {
-      "headline": "Lions safety Chuck Clark ejected after throwing punches, then flips birds, chair",
-      "url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches"
+      "date": "2026-12-26T21:30:00.000+00:00",
+      "opponent": "CIN",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "41-23",
+      "stats": {
+        "TOT": "1",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
     },
     {
-      "headline": "Titans to be without RT JC Latham for Week 2 vs. Rams",
-      "url": "https://www.espn.com/nfl/story/_/id/46227150/titans-rt-jc-latham-week-2-vs-rams"
+      "date": "2026-12-20T18:00:00.000+00:00",
+      "opponent": "TEN",
+      "at_vs": "@",
+      "result": "L",
+      "score": "20-14",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
     },
     {
-      "headline": "Titans' Simmons, Latham transformed their bodies in offseason",
-      "url": "https://www.espn.com/nfl/story/_/id/45959236/tennessee-titans-jeffery-simmons-jc-latham-weight-loss"
+      "date": "2026-12-13T18:00:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "@",
+      "result": "W",
+      "score": "27-0",
+      "stats": {
+        "TOT": "1",
+        "SOLO": "1",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-29T18:00:00.000+00:00",
+      "opponent": "NYG",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "34-30",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
+    },
+    {
+      "date": "2026-11-20T01:15:00.000+00:00",
+      "opponent": "HOU",
+      "at_vs": "@",
+      "result": "L",
+      "score": "26-3",
+      "stats": {
+        "TOT": "0",
+        "SOLO": "0",
+        "SACK": "0",
+        "INT": "0"
+      }
     }
-  ]
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Tahj+Chambers+NFL+highlights",
+    "videos": [
+      {
+        "id": "xdPWKFefmMI",
+        "title": "Tahj Chambers Highlights | Linebacker | Ole Miss | 2026 NFL Draft"
+      },
+      {
+        "id": "QLGe-TSE5fk",
+        "title": "Tahj Chambers #26 Makes Key Defensive Stop Ole Miss VS LSU NCAA Football 2025 "
+      },
+      {
+        "id": "P8e6nt8UjlA",
+        "title": "Tahj Chambers makes timely INT vs. Arkansas Razorbacks"
+      }
+    ]
+  },
+  "news": []
 }
