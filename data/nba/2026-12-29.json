@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-29",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "4602025",
+    "name": "Sion James",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4602025.png",
+    "jersey": "#4",
+    "position": "Guard",
+    "espn_url": "https://www.espn.com/nba/player/_/id/4602025/sion-james"
+  },
+  "team": {
+    "name": "Charlotte Hornets",
+    "abbreviation": "CHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+    "color": "008ca8"
+  },
+  "facts": {
+    "Age": 24,
+    "Height": "6' 5\"",
+    "Weight": "220 lbs",
+    "From": "Sugar Hill, GA",
+    "College": "Duke",
+    "Draft": "2025: Rd 2, Pk 33 (CHA)",
+    "Experience": "2nd Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Sion James (born December 4, 2002) is an American professional basketball player for the Charlotte Hornets of the National Basketball Association (NBA). He played college basketball for the Tulane Green Wave and the Duke Blue Devils."
+      },
+      {
+        "heading": "Early life and high school career",
+        "text": "James grew up in Sugar Hill, Georgia and attended Lanier High School. He averaged 14.6 points, 6.1 rebounds and 5.3 assists per game as a junior. James committed to playing college basketball for Tulane."
+      },
+      {
+        "heading": "College career",
+        "text": "James began his college career at Tulane. He became a starter early into his freshman year. James averaged 5.8 points, 3.5 rebounds, 1.9 assists and 1.2 steals per game on the season. He averaged 9.7 points, 3.4 assists and 4.8 rebounds per game as a junior and also won the American Athletic Conference (AAC) sportsmanship award. He averaged 14 points, 5.4 rebounds, 2.7 assists and 1.6 steals per game during his senior season and again won the AAC sportsmanship award. After the season, James entered the NCAA transfer portal. James transferred to Duke in May 2024. He averaged 8.6 points, 4.2 rebounds and 2.9 assists per game."
+      },
+      {
+        "heading": "Lately",
+        "text": "James was selected in the second round of the 2025 NBA draft with the 33rd pick by the Charlotte Hornets. James appeared in all 82 games (including 19 starts) for the Hornets during his rookie campaign, recording averages of 5.4 points, 3.5 rebounds, and 2.0 assists."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Sion_James",
+    "title": "Sion James"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "30",
+          "20.6",
+          "4.8",
+          "3.0",
+          "2.1",
+          "36.6",
+          "26.6"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "112",
+          "22.0",
+          "5.2",
+          "3.4",
+          "2.0",
+          "37.0",
+          "32.7"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-27T23:00:00.000+00:00",
+      "opponent": "MIA",
+      "at_vs": "@",
+      "result": "W",
+      "score": "129-123",
+      "stats": {
+        "MIN": "15",
+        "PTS": "8",
+        "REB": "2",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-26T20:30:00.000+00:00",
+      "opponent": "ATL",
+      "at_vs": "@",
+      "result": "W",
+      "score": "111-107",
+      "stats": {
+        "MIN": "20",
+        "PTS": "15",
+        "REB": "2",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-24T00:00:00.000+00:00",
+      "opponent": "ORL",
+      "at_vs": "@",
+      "result": "W",
+      "score": "129-114",
+      "stats": {
+        "MIN": "9",
+        "PTS": "4",
+        "REB": "1",
+        "AST": "3"
+      }
+    },
+    {
+      "date": "2026-12-19T00:00:00.000+00:00",
+      "opponent": "OKC",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "121-109",
+      "stats": {
+        "MIN": "14",
+        "PTS": "4",
+        "REB": "2",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-17T00:00:00.000+00:00",
+      "opponent": "LAC",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "109-86",
+      "stats": {
+        "MIN": "3",
+        "PTS": "0",
+        "REB": "0",
+        "AST": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Sion+James+NBA+highlights",
+    "videos": [
+      {
+        "id": "czuAINHWMeU",
+        "title": "Sion James | Scoring Highlights | Charlotte Hornets 2025-26"
+      },
+      {
+        "id": "YcBr4EWByaM",
+        "title": "Sion James 15 pts 3 threes vs Hawks 26/27 season"
+      },
+      {
+        "id": "0mUAcMytpXI",
+        "title": "Sion James || 2025-2026 Charlotte Hornets Highlights"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Sion James powers through for tough  and-1 layup",
+      "url": "https://www.espn.com/video/clip/_/id/50518094/sion-james-powers-tough-1-layup"
+    },
+    {
+      "headline": "Sion James fights off defender for and-1",
+      "url": "https://www.espn.com/video/clip/_/id/50384338/sion-james-fights-defender-1"
+    },
+    {
+      "headline": "Sion James throws down powerful slam vs. Philadelphia 76ers",
+      "url": "https://www.espn.com/video/clip/_/id/50341788/sion-james-throws-powerful-slam-vs-philadelphia-76ers"
+    }
+  ]
+}
