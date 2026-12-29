@@ -1,169 +1,179 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "sport": "nfl",
   "league": "NFL",
   "player": {
-    "id": "4692638",
-    "name": "Tahj Chambers",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4692638.png",
-    "jersey": "#44",
-    "position": "Linebacker",
-    "espn_url": "https://www.espn.com/nfl/player/_/id/4692638/tahj-chambers"
+    "id": "4912218",
+    "name": "Cyrus Allen",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912218.png",
+    "jersey": "#13",
+    "position": "Wide Receiver",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4912218/cyrus-allen"
   },
   "team": {
-    "name": "Indianapolis Colts",
-    "abbreviation": "IND",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-    "color": "003b75"
+    "name": "Kansas City Chiefs",
+    "abbreviation": "KC",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+    "color": "e31837"
   },
   "facts": {
-    "Age": 26,
-    "Height": "6' 2\"",
-    "Weight": "230 lbs",
-    "From": "Arlington, TX",
-    "College": "Ole Miss",
-    "Draft": "Undrafted",
+    "Age": 23,
+    "Height": "5' 11\"",
+    "Weight": "180 lbs",
+    "From": "New Orleans, LA",
+    "College": "Cincinnati",
+    "Draft": "2026: Rd 5, Pk 176 (KC)",
     "Experience": "Rookie"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Tahj Joshua Chambers (born April 9, 2000) is an American professional football linebacker for the Indianapolis Colts of the National Football League (NFL). He played college football for the Missouri State Bears and Ole Miss Rebels."
+        "text": "Cyrus Allen (born February 11, 2003) is an American professional football wide receiver for the Kansas City Chiefs of the National Football League (NFL). He played college football for the Louisiana Tech Bulldogs, Texas A&M Aggies and Cincinnati Bearcats. Allen was selected by the Chiefs in the fifth round of the 2026 NFL draft."
       },
       {
         "heading": "Early life",
-        "text": "Chambers was born on April 9, 2000, in New Orleans, Louisiana. He attended Grace Preparatory Academy in Arlington, Texas. Chambers played linebacker and wide receiver, recording 65 tackles and 11 touchdowns in his senior year. He committed to play college football at Missouri State University."
+        "text": "Allen is from New Orleans, Louisiana. He attended Landry–Walker High School where he played football as a wide receiver, having his best season as a sophomore when he recorded 25 receptions for 458 yards and nine touchdowns. A three-star recruit, he committed to play college football for the Louisiana Tech Bulldogs."
       },
       {
         "heading": "College career",
-        "text": "Chambers played college football for the Missouri State Bears from 2020 to 2024 and Ole Miss Rebels in 2025. In five seasons, he played in 45 games, starting 28, where he made 199 tackles, including for 17 for loss, three sacks, two interceptions, eight pass deflections, two forced fumbles and one fumble recovery. Chambers earned second-team All-MVFC honors in 2024. On December 20, 2024, Chambers committed to Ole Miss. In his lone season for the Rebels, he played in all 15 games and recorded 45 tackles and three pass deflections."
+        "text": "After not playing in 2021, Allen posted 22 receptions for 500 yards and four touchdowns as a freshman at Louisiana Tech in 2022, leading all freshmen nationally with 10 scrimmage plays over 30 yards and ranking second with an average of 22.7 yards per catch. The following season, he caught 46 passes for 778 yards and four touchdowns. Allen transferred to the Texas A&M Aggies in 2024, having finished his stint at Louisiana Tech with 1,278 receiving yards and eight touchdowns. At Texas A&M, he started five games and was the team's third-leading receiver with 18 catches for 269 yards and a touchdown before suffering a season-ending arm injury."
       },
       {
         "heading": "Lately",
-        "text": "After going undrafted in the 2026 NFL draft, Chambers signed with the Indianapolis Colts as an undrafted free agent."
+        "text": "Allen was selected by the Kansas City Chiefs in the fifth round with the 176th overall pick in the 2026 NFL draft."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Tahj_Chambers",
-    "title": "Tahj Chambers"
+    "url": "https://en.wikipedia.org/wiki/Cyrus_Allen",
+    "title": "Cyrus Allen"
   },
   "stats": {
     "labels": [
-      "TOT",
-      "SOLO",
-      "SACK",
-      "FF",
-      "INT",
-      "PD"
+      "REC",
+      "TGTS",
+      "YDS",
+      "AVG",
+      "TD"
     ],
     "rows": [
       {
         "name": "2026",
         "values": [
-          "4",
-          "3",
-          "0",
-          "0",
-          "0",
-          "0"
+          "15",
+          "30",
+          "238",
+          "15.9",
+          "2"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "4",
-          "3",
-          "0",
-          "0",
-          "0",
-          "0"
+          "15",
+          "30",
+          "238",
+          "15.9",
+          "2"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-12-26T21:30:00.000+00:00",
-      "opponent": "CIN",
+      "date": "2026-12-27T21:25:00.000+00:00",
+      "opponent": "SF",
       "at_vs": "vs",
-      "result": "L",
-      "score": "41-23",
+      "result": "W",
+      "score": "20-9",
       "stats": {
-        "TOT": "1",
-        "SOLO": "0",
-        "SACK": "0",
-        "INT": "0"
+        "REC": "1",
+        "TGTS": "2",
+        "YDS": "7",
+        "TD": "0"
       }
     },
     {
-      "date": "2026-12-20T18:00:00.000+00:00",
-      "opponent": "TEN",
-      "at_vs": "@",
+      "date": "2026-12-22T01:15:00.000+00:00",
+      "opponent": "NE",
+      "at_vs": "vs",
       "result": "L",
-      "score": "20-14",
+      "score": "23-20",
       "stats": {
-        "TOT": "0",
-        "SOLO": "0",
-        "SACK": "0",
-        "INT": "0"
+        "REC": "1",
+        "TGTS": "2",
+        "YDS": "9",
+        "TD": "0"
       }
     },
     {
       "date": "2026-12-13T18:00:00.000+00:00",
-      "opponent": "PHI",
+      "opponent": "CIN",
+      "at_vs": "@",
+      "result": "L",
+      "score": "30-20",
+      "stats": {
+        "REC": "1",
+        "TGTS": "3",
+        "YDS": "38",
+        "TD": "1"
+      }
+    },
+    {
+      "date": "2026-12-04T01:15:00.000+00:00",
+      "opponent": "LAR",
       "at_vs": "@",
       "result": "W",
-      "score": "27-0",
+      "score": "17-10",
       "stats": {
-        "TOT": "1",
-        "SOLO": "1",
-        "SACK": "0",
-        "INT": "0"
+        "REC": "2",
+        "TGTS": "4",
+        "YDS": "15",
+        "TD": "0"
       }
     },
     {
-      "date": "2026-11-29T18:00:00.000+00:00",
-      "opponent": "NYG",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "34-30",
-      "stats": {
-        "TOT": "0",
-        "SOLO": "0",
-        "SACK": "0",
-        "INT": "0"
-      }
-    },
-    {
-      "date": "2026-11-20T01:15:00.000+00:00",
-      "opponent": "HOU",
+      "date": "2026-11-27T01:20:00.000+00:00",
+      "opponent": "BUF",
       "at_vs": "@",
       "result": "L",
-      "score": "26-3",
+      "score": "13-10",
       "stats": {
-        "TOT": "0",
-        "SOLO": "0",
-        "SACK": "0",
-        "INT": "0"
+        "REC": "1",
+        "TGTS": "1",
+        "YDS": "19",
+        "TD": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Tahj+Chambers+NFL+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Cyrus+Allen+NFL+highlights",
     "videos": [
       {
-        "id": "xdPWKFefmMI",
-        "title": "Tahj Chambers Highlights | Linebacker | Ole Miss | 2026 NFL Draft"
+        "id": "pgKH5O4I8rg",
+        "title": "Cyrus Allen ELECTRIC Debut Highlights 💥 | 2026 Preseason"
       },
       {
-        "id": "QLGe-TSE5fk",
-        "title": "Tahj Chambers #26 Makes Key Defensive Stop Ole Miss VS LSU NCAA Football 2025 "
+        "id": "CwzNF8nuxP0",
+        "title": "Cyrus Allen Preseason Highlights | Every Target and Catch"
       },
       {
-        "id": "P8e6nt8UjlA",
-        "title": "Tahj Chambers makes timely INT vs. Arkansas Razorbacks"
+        "id": "ydphTMmwVy4",
+        "title": "Cyrus Allen Highlights | 2026 Preseason"
       }
     ]
   },
-  "news": []
+  "news": [
+    {
+      "headline": "Chiefs rookie standout Cyrus Allen bruised, Xavier Worthy injured",
+      "url": "https://www.espn.com/nfl/story/_/id/49505881/chiefs-rookie-standout-cyrus-allen-helped-leg-injury"
+    },
+    {
+      "headline": "Rookie wideout Cyrus Allen an early star of Chiefs training camp",
+      "url": "https://www.espn.com/nfl/story/_/id/49500558/2026-kansas-city-chiefs-training-camp-cyrus-allen-patrick-mahomes"
+    },
+    {
+      "headline": "Brendan Sorsby ropes it to Cyrus Allen for a Bearcats TD",
+      "url": "https://www.espn.com/video/clip?id=47067049"
+    }
+  ]
 }
