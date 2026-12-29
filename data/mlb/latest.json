@@ -1,159 +1,165 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "41357",
-    "name": "Gerardo Carrillo",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/41357.png",
-    "jersey": "#68",
-    "position": "Relief Pitcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/41357"
+    "id": "5005912",
+    "name": "Jonny DeLuca",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/5005912.png",
+    "jersey": "#21",
+    "position": "Right Fielder",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/5005912"
   },
   "team": {
-    "name": "Arizona Diamondbacks",
-    "abbreviation": "ARI",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/ari.png",
-    "color": "aa182c"
+    "name": "Tampa Bay Rays",
+    "abbreviation": "TB",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/tb.png",
+    "color": "092c5c"
   },
   "facts": {
     "Age": 28,
-    "Height": "6' 1\"",
-    "Weight": "185 lbs",
-    "From": "Guadalajara, Mexico",
-    "College": null,
-    "Draft": null,
-    "Experience": "1st Season"
+    "Height": "5' 10\"",
+    "Weight": "195 lbs",
+    "From": "Thousand Oaks, CA",
+    "College": "Oregon",
+    "Draft": "2019: Rd 25, Pk 761 (LAD)",
+    "Experience": "4th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Gerardo Carrillo (born September 13, 1998) is a Mexican professional baseball pitcher for the Arizona Diamondbacks of Major League Baseball (MLB). He made his MLB debut in 2026."
+        "text": "Jonathan Davis DeLuca (born July 10, 1998) is an American professional baseball outfielder for the Tampa Bay Rays of Major League Baseball (MLB). He has previously played in MLB for the Los Angeles Dodgers. He made his MLB debut in 2023 with the Dodgers."
       },
       {
         "heading": "Lately",
-        "text": "Carrillo returned to action in 2025, splitting the campaign between the Double-A Frisco RoughRiders and Triple-A Round Rock Express, for whom he accumulated a 2–3 record and 3.88 ERA with 56 strikeouts and seven saves across 42 relief appearances. Carrillo elected free agency following the season on November 6, 2025. On December 5, 2025, Carrillo signed a minor league contract with the Arizona Diamondbacks. He made 33 appearances for the Triple-A Reno Aces, compiling a 7–3 record and 4.15 ERA with 57 strikeouts and four saves across 43+1⁄3 innings pitched. On July 18, 2026, the Diamondbacks added Carrillo to their 40-man roster and subsequently optioned him back to Triple-A Reno."
+        "text": "DeLuca played in nine games for the Rays to begin 2025, hitting .435 with one RBI and four stolen bases. On April 8, 2025, he was placed on the injured list due to a right shoulder strain. DeLuca was transferred to the 60-day injured list on May 27. He was activated from the injured list on July 25. In 20 appearances for Tampa Bay, DeLuca batted .333/.356/.456 with four RBI and six stolen bases. On August 8, DeLuca was placed back on the injured list due to a left hamstring strain. He was transferred to the 60-day injured list on September 13, officially ending his season. On May 25, 2026, DeLuca was ruled out for 6-to-8 weeks after suffering a right hamstring strain."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Gerardo_Carrillo",
-    "title": "Gerardo Carrillo"
+    "url": "https://en.wikipedia.org/wiki/Jonny_DeLuca",
+    "title": "Jonny DeLuca"
   },
   "stats": {
     "labels": [
       "GP",
-      "GS",
-      "IP",
-      "ERA",
+      "AB",
+      "H",
+      "AVG",
+      "HR",
+      "RBI",
       "BB",
-      "K"
+      "SO"
     ],
     "rows": [
       {
         "name": "2026",
         "values": [
-          "13",
-          "0",
-          "17.1",
-          "4.15",
-          "16",
-          "21"
+          "112",
+          "350",
+          "93",
+          ".266",
+          "11",
+          "50",
+          "17",
+          "78"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "13",
-          "0",
-          "17.1",
-          "4.15",
-          "16",
-          "21"
+          "263",
+          "781",
+          "195",
+          ".250",
+          "19",
+          "91",
+          "46",
+          "176"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-09-07T18:10:00.000+00:00",
-      "opponent": "KC",
-      "at_vs": "@",
-      "result": "W",
-      "score": "5-4 F/10",
-      "stats": {
-        "IP": "0.1",
-        "H": "2",
-        "ER": "3",
-        "K": "1"
-      }
-    },
-    {
-      "date": "2026-09-02T01:40:00.000+00:00",
-      "opponent": "PHI",
+      "date": "2026-10-29T00:00:00.000+00:00",
+      "opponent": "MIL",
       "at_vs": "vs",
       "result": "L",
-      "score": "7-1",
+      "score": "4-1",
       "stats": {
-        "IP": "0.0",
-        "H": "2",
-        "ER": "3",
-        "K": "0"
-      }
-    },
-    {
-      "date": "2026-08-30T02:05:00.000+00:00",
-      "opponent": "SF",
-      "at_vs": "@",
-      "result": "L",
-      "score": "7-2",
-      "stats": {
-        "IP": "0.2",
-        "H": "2",
-        "ER": "1",
-        "K": "1"
-      }
-    },
-    {
-      "date": "2026-08-29T02:15:00.000+00:00",
-      "opponent": "SF",
-      "at_vs": "@",
-      "result": "W",
-      "score": "10-6",
-      "stats": {
-        "IP": "1.0",
+        "AB": "4",
         "H": "0",
-        "ER": "0",
-        "K": "1"
+        "HR": "0",
+        "RBI": "0"
       }
     },
     {
-      "date": "2026-08-23T20:15:00.000+00:00",
-      "opponent": "CIN",
+      "date": "2026-10-28T00:00:00.000+00:00",
+      "opponent": "MIL",
       "at_vs": "vs",
       "result": "W",
-      "score": "5-3",
+      "score": "4-3 F/12",
       "stats": {
-        "IP": "1.2",
+        "AB": "5",
         "H": "1",
-        "ER": "0",
-        "K": "3"
+        "HR": "0",
+        "RBI": "1"
+      }
+    },
+    {
+      "date": "2026-10-27T00:00:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "10-1",
+      "stats": {
+        "AB": "3",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-10-25T00:00:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "5-4",
+      "stats": {
+        "AB": "4",
+        "H": "2",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-10-24T00:00:00.000+00:00",
+      "opponent": "MIL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "3-2",
+      "stats": {
+        "AB": "4",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Gerardo+Carrillo+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Jonny+DeLuca+MLB+highlights",
     "videos": [
       {
-        "id": "sCBrcvE3gFI",
-        "title": "Gerardo Carrillo 2026 MLB Highlights!"
+        "id": "bqO9sii8LmE",
+        "title": "Jonny DeLuca || 2026 Tampa Bay Rays Highlights"
       },
       {
-        "id": "3DBD6T5WmA4",
-        "title": "Gerardo Carrillo (9-18-2019) vs. Surprise - AFL (Glendale, AZ)"
+        "id": "vkScez1R-6Y",
+        "title": "Jonny DeLuca 2024 Highlights!"
       },
       {
-        "id": "8GQHl9sRtvA",
-        "title": "GERARDO CARRILLO, MLB DEBUT DBACKS VS ATLETICOS 22 JULIO 2026"
+        "id": "Bl_IogrXnGA",
+        "title": "Jonny Deluca 2023 Highlights!"
       }
     ]
   },
