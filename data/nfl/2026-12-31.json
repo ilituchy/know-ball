@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-31",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "5082269",
+    "name": "Dean Connors",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5082269.png",
+    "jersey": "#33",
+    "position": "Running Back",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/5082269/dean-connors"
+  },
+  "team": {
+    "name": "Los Angeles Rams",
+    "abbreviation": "LAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+    "color": "003594"
+  },
+  "facts": {
+    "Age": 23,
+    "Height": "5' 11\"",
+    "Weight": "206 lbs",
+    "From": "Kamuela, HI",
+    "College": "Houston",
+    "Draft": "Undrafted",
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Dean Russell Connors (born August 29, 2003) is an American professional football running back for the Los Angeles Rams of the National Football League (NFL). Signed as an undrafted free agent out of the University of Houston, Connors previously played for the Rice Owls and at Riverside City College."
+      },
+      {
+        "heading": "Early life",
+        "text": "Connors attended Paso Robles High School and Murrieta Valley High School in Murrieta, California. As a senior, Connors was named co-MVP of the Southwestern League in leading the  Nighthawks to a 3–2 record during an abbreviated season due to the COVID-19 pandemic.  Coming out of high school, he committed to play college football at Riverside City College."
+      },
+      {
+        "heading": "College career",
+        "text": "In his lone season at Riverside in 2021, he rushed for 516 yards on 107 carries, whereupon the conclusion of the season he entered his name into the NCAA transfer portal. Connors transferred to play for the Rice Owls. During his first season with Rice in 2022, he ran 28 times for 128 yards and a touchdown. In Week 2 of the 2023 season, he posted 130 all-purpose yards in a double overtime win over rival Houston. Connors finished the 2023 season with 771 yards and seven touchdowns on the ground while bringing in 43 passes for 403 yards and three touchdowns. In Week 3 of the 2024 season, he recorded his team's lone touchdown in a loss to rival Houston."
+      },
+      {
+        "heading": "Lately",
+        "text": "After going unselected in the 2026 NFL draft, on April 28, 2026, the Los Angeles Rams signed Connors as an undrafted free agent. In the Rams' 20–12 victory over the Kansas City Chiefs to open the preseason, Connors had six rushing attempts for 22 yards and caught four passes for 29 yards and two touchdowns in L.A.'s 20–12 victory. On August 30, Connors was waived by Los Angeles as a part of final roster cuts; he was re-signed to the team's practice squad the following day. On September 27, Connors was elevated to the active roster and he made his NFL debut that night, playing on special teams and returning one kickoff for 23 yards in the Rams' 30–26 loss to the Denver Broncos."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Dean_Connors",
+    "title": "Dean Connors"
+  },
+  "stats": {
+    "labels": [
+      "CAR",
+      "YDS",
+      "AVG",
+      "TD",
+      "REC"
+    ],
+    "rows": []
+  },
+  "recent_games": [
+    {
+      "date": "2026-11-01T21:05:00.000+00:00",
+      "opponent": "LAC",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "24-9",
+      "stats": {
+        "CAR": "0",
+        "YDS": "0",
+        "TD": "0",
+        "REC": "0"
+      }
+    },
+    {
+      "date": "2026-10-25T20:25:00.000+00:00",
+      "opponent": "LV",
+      "at_vs": "@",
+      "result": "W",
+      "score": "35-21",
+      "stats": {
+        "CAR": "0",
+        "YDS": "0",
+        "TD": "0",
+        "REC": "0"
+      }
+    },
+    {
+      "date": "2026-10-18T20:05:00.000+00:00",
+      "opponent": "ARI",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "18-16",
+      "stats": {
+        "CAR": "0",
+        "YDS": "0",
+        "TD": "0",
+        "REC": "0"
+      }
+    },
+    {
+      "date": "2026-10-13T00:15:00.000+00:00",
+      "opponent": "BUF",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "37-34 OT",
+      "stats": {
+        "CAR": "0",
+        "YDS": "0",
+        "TD": "0",
+        "REC": "0"
+      }
+    },
+    {
+      "date": "2026-10-04T17:00:00.000+00:00",
+      "opponent": "PHI",
+      "at_vs": "@",
+      "result": "W",
+      "score": "24-20",
+      "stats": {
+        "CAR": "0",
+        "YDS": "0",
+        "TD": "0",
+        "REC": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Dean+Connors+NFL+highlights",
+    "videos": [
+      {
+        "id": "a4ftfAGHG-Y",
+        "title": "Dean Connors EVERY TOUCH vs Chiefs | Preseason WK1 2026"
+      },
+      {
+        "id": "_ecMW7oKHpI",
+        "title": "Dean Connors 2025 Highlights "
+      },
+      {
+        "id": "gU0u6tUcM10",
+        "title": "Dean Connors breaks tackles on his way to the endzone"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Dean Connors' rushing TD helps Houston widen lead late",
+      "url": "https://www.espn.com/video/clip?id=47431977"
+    },
+    {
+      "headline": "Dean Connors makes the catch for Houston TD",
+      "url": "https://www.espn.com/video/clip?id=46888338"
+    },
+    {
+      "headline": "Dean Connors powers through for Houston TD",
+      "url": "https://www.espn.com/video/clip?id=46237906"
+    }
+  ]
+}

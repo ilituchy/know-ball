@@ -1,51 +1,55 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "sport": "nfl",
   "league": "NFL",
   "player": {
-    "id": "4912218",
-    "name": "Cyrus Allen",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912218.png",
-    "jersey": "#13",
-    "position": "Wide Receiver",
-    "espn_url": "https://www.espn.com/nfl/player/_/id/4912218/cyrus-allen"
+    "id": "4429086",
+    "name": "Michael Mayer",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429086.png",
+    "jersey": "#87",
+    "position": "Tight End",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4429086/michael-mayer"
   },
   "team": {
-    "name": "Kansas City Chiefs",
-    "abbreviation": "KC",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-    "color": "e31837"
+    "name": "Las Vegas Raiders",
+    "abbreviation": "LV",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+    "color": "000000"
   },
   "facts": {
-    "Age": 23,
-    "Height": "5' 11\"",
-    "Weight": "180 lbs",
-    "From": "New Orleans, LA",
-    "College": "Cincinnati",
-    "Draft": "2026: Rd 5, Pk 176 (KC)",
-    "Experience": "Rookie"
+    "Age": 25,
+    "Height": "6' 4\"",
+    "Weight": "256 lbs",
+    "From": "Independence, KY",
+    "College": "Notre Dame",
+    "Draft": "2023: Rd 2, Pk 35 (LV)",
+    "Experience": "4th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Cyrus Allen (born February 11, 2003) is an American professional football wide receiver for the Kansas City Chiefs of the National Football League (NFL). He played college football for the Louisiana Tech Bulldogs, Texas A&M Aggies and Cincinnati Bearcats. Allen was selected by the Chiefs in the fifth round of the 2026 NFL draft."
+        "text": "Michael Richard Mayer (born July 6, 2001) is an American professional football tight end for the Las Vegas Raiders of the National Football League (NFL). He played college football for the Notre Dame Fighting Irish, finishing as their all-time receptions leader at tight end with 180."
       },
       {
         "heading": "Early life",
-        "text": "Allen is from New Orleans, Louisiana. He attended Landry–Walker High School where he played football as a wide receiver, having his best season as a sophomore when he recorded 25 receptions for 458 yards and nine touchdowns. A three-star recruit, he committed to play college football for the Louisiana Tech Bulldogs."
+        "text": "Mayer was born on July 6, 2001, in Independence, Kentucky. He attended Covington Catholic High School in Park Hills, Kentucky. As a senior in 2019, he was the Gatorade Kentucky Football Player of the Year after recording 49 receptions for 970 yards and 15 touchdowns. He was selected to play in the 2020 All-American Bowl. He committed to the University of Notre Dame to play college football."
       },
       {
         "heading": "College career",
-        "text": "After not playing in 2021, Allen posted 22 receptions for 500 yards and four touchdowns as a freshman at Louisiana Tech in 2022, leading all freshmen nationally with 10 scrimmage plays over 30 yards and ranking second with an average of 22.7 yards per catch. The following season, he caught 46 passes for 778 yards and four touchdowns. Allen transferred to the Texas A&M Aggies in 2024, having finished his stint at Louisiana Tech with 1,278 receiving yards and eight touchdowns. At Texas A&M, he started five games and was the team's third-leading receiver with 18 catches for 269 yards and a touchdown before suffering a season-ending arm injury."
+        "text": "Mayer was Notre Dame's starting tight end as a freshman in 2020. In 2021, Mayer was named a third-team All-American. In 2022, he surpassed Tyler Eifert to become the school's all-time receptions leader at tight end with over 140 catches. He was named a consensus All-American, the first in program history since Ken MacAfee in 1976."
       },
       {
         "heading": "Lately",
-        "text": "Allen was selected by the Kansas City Chiefs in the fifth round with the 176th overall pick in the 2026 NFL draft."
+        "text": "In the 2025 season, Mayer set career highs with 35 catches for 328 yards on 50 targets, while scoring the third touchdown of his three-year NFL career. On September 12, 2026, Mayer signed a three-year, $45 million contract extension with the Raiders."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Mayer's cousin is Luke Maile, a professional baseball catcher who currently plays in Major League Baseball for the Kansas City Royals organization."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Cyrus_Allen",
-    "title": "Cyrus Allen"
+    "url": "https://en.wikipedia.org/wiki/Michael_Mayer_(American_football)",
+    "title": "Michael Mayer (American football)"
   },
   "stats": {
     "labels": [
@@ -59,121 +63,113 @@
       {
         "name": "2026",
         "values": [
-          "15",
-          "30",
-          "238",
-          "15.9",
+          "52",
+          "68",
+          "526",
+          "10.1",
           "2"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "15",
-          "30",
-          "238",
-          "15.9",
-          "2"
+          "135",
+          "190",
+          "1,314",
+          "9.7",
+          "5"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-12-27T21:25:00.000+00:00",
-      "opponent": "SF",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "20-9",
-      "stats": {
-        "REC": "1",
-        "TGTS": "2",
-        "YDS": "7",
-        "TD": "0"
-      }
-    },
-    {
-      "date": "2026-12-22T01:15:00.000+00:00",
-      "opponent": "NE",
+      "date": "2026-12-20T21:25:00.000+00:00",
+      "opponent": "DEN",
       "at_vs": "vs",
       "result": "L",
-      "score": "23-20",
+      "score": "31-30",
       "stats": {
-        "REC": "1",
-        "TGTS": "2",
-        "YDS": "9",
+        "REC": "2",
+        "TGTS": "5",
+        "YDS": "18",
         "TD": "0"
       }
     },
     {
-      "date": "2026-12-13T18:00:00.000+00:00",
-      "opponent": "CIN",
+      "date": "2026-12-13T21:05:00.000+00:00",
+      "opponent": "LAC",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "41-18",
+      "stats": {
+        "REC": "3",
+        "TGTS": "6",
+        "YDS": "27",
+        "TD": "0"
+      }
+    },
+    {
+      "date": "2026-11-30T01:20:00.000+00:00",
+      "opponent": "CLE",
       "at_vs": "@",
-      "result": "L",
-      "score": "30-20",
+      "result": "W",
+      "score": "16-13",
       "stats": {
-        "REC": "1",
-        "TGTS": "3",
-        "YDS": "38",
+        "REC": "5",
+        "TGTS": "5",
+        "YDS": "73",
         "TD": "1"
       }
     },
     {
-      "date": "2026-12-04T01:15:00.000+00:00",
-      "opponent": "LAR",
+      "date": "2026-11-22T21:25:00.000+00:00",
+      "opponent": "DEN",
       "at_vs": "@",
-      "result": "W",
-      "score": "17-10",
+      "result": "L",
+      "score": "38-24",
       "stats": {
-        "REC": "2",
+        "REC": "1",
         "TGTS": "4",
-        "YDS": "15",
+        "YDS": "4",
         "TD": "0"
       }
     },
     {
-      "date": "2026-11-27T01:20:00.000+00:00",
-      "opponent": "BUF",
-      "at_vs": "@",
+      "date": "2026-11-15T21:05:00.000+00:00",
+      "opponent": "SEA",
+      "at_vs": "vs",
       "result": "L",
-      "score": "13-10",
+      "score": "21-13",
       "stats": {
-        "REC": "1",
-        "TGTS": "1",
-        "YDS": "19",
+        "REC": "2",
+        "TGTS": "3",
+        "YDS": "16",
         "TD": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Cyrus+Allen+NFL+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Michael+Mayer+NFL+highlights",
     "videos": [
       {
-        "id": "pgKH5O4I8rg",
-        "title": "Cyrus Allen ELECTRIC Debut Highlights 💥 | 2026 Preseason"
+        "id": "g8ENL55F7_I",
+        "title": "Michael Mayer Highlights | 2025 - 2026 NFL Season - Raiders"
       },
       {
-        "id": "CwzNF8nuxP0",
-        "title": "Cyrus Allen Preseason Highlights | Every Target and Catch"
+        "id": "CaOReuYqZuM",
+        "title": "Michael Mayer Week 6 Highlights | NFL 2026 - Las Vegas Raiders"
       },
       {
-        "id": "ydphTMmwVy4",
-        "title": "Cyrus Allen Highlights | 2026 Preseason"
+        "id": "aOlM_hnlPUk",
+        "title": "Michael Mayer Week 17 Highlights | Every Target and Catch vs Giants"
       }
     ]
   },
   "news": [
     {
-      "headline": "Chiefs rookie standout Cyrus Allen bruised, Xavier Worthy injured",
-      "url": "https://www.espn.com/nfl/story/_/id/49505881/chiefs-rookie-standout-cyrus-allen-helped-leg-injury"
-    },
-    {
-      "headline": "Rookie wideout Cyrus Allen an early star of Chiefs training camp",
-      "url": "https://www.espn.com/nfl/story/_/id/49500558/2026-kansas-city-chiefs-training-camp-cyrus-allen-patrick-mahomes"
-    },
-    {
-      "headline": "Brendan Sorsby ropes it to Cyrus Allen for a Bearcats TD",
-      "url": "https://www.espn.com/video/clip?id=47067049"
+      "headline": "Raiders TE Michael Mayer gets 3-year, $45M extension, sources say",
+      "url": "https://www.espn.com/nfl/story/_/id/49914437/raiders-te-michael-mayer-gets-3-year-45m-extension-sources-say"
     }
   ]
 }
