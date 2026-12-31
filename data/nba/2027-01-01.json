@@ -1,0 +1,146 @@
+{
+  "date": "2027-01-01",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "4712862",
+    "name": "Malik Dia",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4712862.png",
+    "jersey": "#8",
+    "position": "Forward",
+    "espn_url": "https://www.espn.com/nba/player/_/id/4712862/malik-dia"
+  },
+  "team": {
+    "name": "New Orleans Pelicans",
+    "abbreviation": "NO",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+    "color": "0a2240"
+  },
+  "facts": {
+    "Age": 22,
+    "Height": "6' 9\"",
+    "Weight": "250 lbs",
+    "From": "Murfreesboro, TN",
+    "College": "Ole Miss",
+    "Draft": "Undrafted",
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Malik Dia (born February 4, 2004) is an American professional basketball player for the New Orleans Pelicans of the National Basketball Association (NBA), on a two-way contract with the Laketown Squadron of the NBA G League. He played college basketball for the Belmont Bruins, Vanderbilt Commodores, and Ole Miss Rebels."
+      },
+      {
+        "heading": "Early life and high school",
+        "text": "Coming out of high school, Dia committed to play college basketball for the Vanderbilt Commodores over offers from schools such as Loyola-Chicago, Georgia, Marquette, Murray State and Western Kentucky."
+      },
+      {
+        "heading": "College career",
+        "text": "In 2022–23, Dia played 20 games for the Commodores where he averaged 2.6 points and 1.6 rebounds per game. After the season, he entered his name into the NCAA transfer portal. Dia transferred to play for the Belmont Bruins. In 2023–24, he appeared in 33 games with 24 starts, where he averaged 16.9 points and 5.8 rebounds per game for the Bruins. After the season, Dia once again entered his name into the NCAA transfer portal. Dia transferred to play for the Ole Miss Rebels. On January 8, 2025, he recorded 21 points and eight rebounds in a victory over Arkansas. On January 11, Dia tallied 19 points, seven rebounds and an assist in a win over LSU."
+      },
+      {
+        "heading": "Lately",
+        "text": "After going undrafted in the 2026 NBA draft, Dia signed with the New Orleans Pelicans for the 2026 NBA Summer League. On August 18, 2026, Dia signed a two-way contract with the Pelicans, splitting time with their NBA G League affiliate, the Laketown Squadron."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Malik_Dia",
+    "title": "Malik Dia"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "2",
+          "4.5",
+          "2.0",
+          "0.5",
+          "0.5",
+          "33.3",
+          "0.0"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "2",
+          "4.5",
+          "2.0",
+          "0.5",
+          "0.5",
+          "33.3",
+          "0.0"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-11-17T01:00:00.000+00:00",
+      "opponent": "GS",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "115-94",
+      "stats": {
+        "MIN": "5",
+        "PTS": "2",
+        "REB": "1",
+        "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-14T01:00:00.000+00:00",
+      "opponent": "MEM",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "142-111",
+      "stats": {
+        "MIN": "4",
+        "PTS": "2",
+        "REB": "0",
+        "AST": "1"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Malik+Dia+NBA+highlights",
+    "videos": [
+      {
+        "id": "8dBhnT5kd2k",
+        "title": "Malik Dia 2024-2025 Season Makes - Mississippi - NCAA"
+      },
+      {
+        "id": "SuKZp4Cpnrc",
+        "title": "Malik Dia | Forward Versatile | Vanderbilt"
+      },
+      {
+        "id": "Xr4nJ_ODRu0",
+        "title": "Malik Dia Highlights vs. Phoenix Suns | 2026 Pelicans Summer League 7/12/26"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Slawson scores 22 as Pacers pull away from Pelicans",
+      "url": "http://www.espn.com/nba-summer-league/recap/_/gameId/401881718/league/nba-summer-las-vegas"
+    },
+    {
+      "headline": "Dia scores 18 as Pelicans hold off Suns",
+      "url": "http://www.espn.com/nba-summer-league/recap/_/gameId/401881843/league/nba-summer-las-vegas"
+    },
+    {
+      "headline": "Malik Dia drills trey vs. Phoenix Suns",
+      "url": "https://www.espn.com/video/clip/_/id/49345505/malik-dia-drills-trey-vs-phoenix-suns"
+    }
+  ]
+}

@@ -1,55 +1,51 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sport": "nba",
   "league": "NBA",
   "player": {
-    "id": "4280151",
-    "name": "Corey Kispert",
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4280151.png",
-    "jersey": "#24",
+    "id": "4702745",
+    "name": "Amari Williams",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702745.png",
+    "jersey": "#77",
     "position": "Forward",
-    "espn_url": "https://www.espn.com/nba/player/_/id/4280151/corey-kispert"
+    "espn_url": "https://www.espn.com/nba/player/_/id/4702745/amari-williams"
   },
   "team": {
-    "name": "Atlanta Hawks",
-    "abbreviation": "ATL",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-    "color": "c8102e"
+    "name": "Boston Celtics",
+    "abbreviation": "BOS",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+    "color": "008348"
   },
   "facts": {
-    "Age": 27,
-    "Height": "6' 6\"",
-    "Weight": "224 lbs",
-    "From": "Edmonds, WA",
-    "College": "Gonzaga",
-    "Draft": "2021: Rd 1, Pk 15 (WSH)",
-    "Experience": "6th Season"
+    "Age": 24,
+    "Height": "7' 0\"",
+    "Weight": "262 lbs",
+    "From": "Nottingham, England",
+    "College": "Kentucky",
+    "Draft": "2025: Rd 2, Pk 46 (ORL)",
+    "Experience": "2nd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Corey James Kispert (born March 3, 1999) is an American professional basketball player for the Atlanta Hawks of the National Basketball Association (NBA). He played college basketball for the Gonzaga Bulldogs, where he was a consensus first-team All-American as a senior."
+        "text": "Amari Williams (born 28 January 2002) is a British professional basketball player for the Boston Celtics of the National Basketball Association (NBA), on a two-way contract with the Maine Celtics of the NBA G League. He played college basketball for the Drexel Dragons and the Kentucky Wildcats. Williams was selected by the Orlando Magic with the 46th overall pick in the second round of the 2025 NBA draft, but was immediately traded to the Celtics."
       },
       {
-        "heading": "Early life and high school career",
-        "text": "Kispert grew up in Edmonds, Washington and attended King's High School. As a junior, he averaged 23.9 points, 6.8 rebounds, 3.4 assists and 2.3 steals per game, led the team to their second straight state title, and was named the MVP of the State Championship Tournament. Rated a four-star recruit, Kispert committed to playing college basketball for Gonzaga over Notre Dame after his junior season. Kispert was averaging 25 points per game during his senior year before breaking his foot in February."
+        "heading": "Early life",
+        "text": "Williams grew up in Nottingham, England and initially attended Trinity School, Nottingham. and played for his local team the Mansfield Giants. He transferred to Myerscough College when he was 16 years old. Williams primarily played football when growing up."
       },
       {
         "heading": "College career",
-        "text": "As a true freshman, Kispert played in all 35 of Gonzaga's games with seven starts, averaging 6.7 points and 3.2 rebounds per game. He became a starter for the Bulldogs going into his sophomore season, averaging eight points and 4.1 rebounds per game. Kispert entered his junior season on the Julius Erving Award watchlist and as Gonzaga's only returning starter from the previous year. After scoring less than five points in his previous three games, Kispert scored 28 points and made seven of eight three point attempts on November 28, 2019, against Southern Mississippi in the opening round of the 2019 Battle 4 Atlantis."
+        "text": "Williams began his college career with the Drexel Dragons. He was named the Colonial Athletic Association (CAA) Defensive Player of the Year and third-team all-conference as a sophomore. Williams repeated as CAA Defensive Player of the Year and was named first-team all-conference while averaging 13.7 points, 8.8 rebounds, and 2.2 blocks per game. As a senior, Williams averaged 12.2 points, 7.8 rebounds, and 1.8 blocks per game and was named the CAA Defensive Player of the Year for a third straight season."
       },
       {
         "heading": "Lately",
-        "text": "Kispert made 19 appearances (two starts) for Washington during the 2025–26 NBA season, averaging 9.2 points, 2.3 rebounds, and 1.7 assists. On November 27, 2025, Kispert was ruled out after being diagnosed with a fracture in the tip of his right thumb. On January 9, 2026, Kispert, alongside CJ McCollum, was traded to the Atlanta Hawks in exchange for Trae Young. On February 26, Kispert recorded a career-high 33 points and six rebounds in a 126–96 victory over the Washington Wizards."
-      },
-      {
-        "heading": "Personal life",
-        "text": "Kispert is a Catholic. While at Gonzaga, Kispert met his girlfriend Jenn Wirth, where they both played basketball. The couple got married on July 7, 2023, at the Mission Basilica San Juan Capistrano in San Juan Capistrano, California. He is the grandson of Dainard Paulson, a former American Football League player who holds that league's record for most interceptions in a season."
+        "text": "On August 15, 2025, Boston Celtics announced that they had signed Williams to two-way contract. On February 5, 2026, Boston signed Williams to a two-year, $2.7 million standard contract. He made 22 appearances (including two starts) for Boston during the 2025–26 NBA season, recording averages of 1.4 points, 1.8 rebounds, and 0.5 assists. On June 29, 2026, it was reported that Williams' standard contract team option was being declined by Boston. On July 2, the Celtics signed Williams to a new two-way contract. Williams participated in the 2026 NBA Summer League as a member of the Celtics."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Corey_Kispert",
-    "title": "Corey Kispert"
+    "url": "https://en.wikipedia.org/wiki/Amari_Williams",
+    "title": "Amari Williams"
   },
   "stats": {
     "labels": [
@@ -65,125 +61,73 @@
       {
         "name": "2026-27",
         "values": [
-          "23",
-          "17.0",
-          "9.5",
-          "2.9",
-          "1.3",
-          "45.6",
-          "36.0"
+          "1",
+          "3.0",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0.0"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "373",
-          "24.2",
-          "10.7",
-          "2.7",
-          "1.5",
-          "47.2",
-          "37.9"
+          "23",
+          "6.5",
+          "1.3",
+          "1.7",
+          "0.4",
+          "50.0",
+          "0.0"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-12-26T20:30:00.000+00:00",
-      "opponent": "CHA",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "111-107",
-      "stats": {
-        "MIN": "18",
-        "PTS": "0",
-        "REB": "2",
-        "AST": "2"
-      }
-    },
-    {
-      "date": "2026-12-24T00:00:00.000+00:00",
-      "opponent": "DET",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "129-102",
-      "stats": {
-        "MIN": "29",
-        "PTS": "16",
-        "REB": "5",
-        "AST": "0"
-      }
-    },
-    {
-      "date": "2026-12-21T00:00:00.000+00:00",
-      "opponent": "OKC",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "120-110",
-      "stats": {
-        "MIN": "21",
-        "PTS": "9",
-        "REB": "2",
-        "AST": "2"
-      }
-    },
-    {
-      "date": "2026-12-20T00:00:00.000+00:00",
-      "opponent": "ORL",
-      "at_vs": "vs",
-      "result": "W",
-      "score": "99-91",
-      "stats": {
-        "MIN": "31",
-        "PTS": "15",
-        "REB": "3",
-        "AST": "5"
-      }
-    },
-    {
-      "date": "2026-12-18T02:00:00.000+00:00",
-      "opponent": "DEN",
+      "date": "2026-12-13T20:00:00.000+00:00",
+      "opponent": "BKN",
       "at_vs": "@",
       "result": "W",
-      "score": "122-115",
+      "score": "115-105",
       "stats": {
-        "MIN": "25",
-        "PTS": "16",
-        "REB": "4",
-        "AST": "2"
+        "MIN": "3",
+        "PTS": "0",
+        "REB": "0",
+        "AST": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Corey+Kispert+NBA+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Amari+Williams+NBA+highlights",
     "videos": [
       {
-        "id": "4QsJlPW-8xA",
-        "title": "Corey Kispert Highlights | Welcome to the Atlanta Hawks"
+        "id": "CjXHcYQ1QHM",
+        "title": "Best of Amari Williams in 2025-26 NBA Regular Season"
       },
       {
-        "id": "XVniYz0QqSQ",
-        "title": "Corey Kispert Every 3-Pointer & Dunk 2025-26 (Wizards)"
+        "id": "D_yEzbv0S5A",
+        "title": "Amari Williams helps bring the trophy home! Full highlights December 22, 2026"
       },
       {
-        "id": "whxs6mM2w7A",
-        "title": "Corey Kispert drops CAREER-HIGH 33 Points in Hawks Win over Wizards"
+        "id": "5y-vkw8S1XU",
+        "title": "Amari Williams Highlights vs Portland Trail Blazers (9 pts, 7 reb, 2 blk) | 2025-26 NBA Season"
       }
     ]
   },
   "news": [
     {
-      "headline": "Corey Kispert drains the deep 3-pointer",
-      "url": "https://www.espn.com/video/clip/_/id/50639354/corey-kispert-drains-deep-3-pointer"
+      "headline": "Amari Williams denies Sacramento Kings with stuff",
+      "url": "https://www.espn.com/video/clip/_/id/49372462/amari-williams-denies-sacramento-kings-stuff"
     },
     {
-      "headline": "Corey Kispert drills 3-point shot vs. Detroit Pistons",
-      "url": "https://www.espn.com/video/clip/_/id/50566081/corey-kispert-drills-3-point-shot-vs-detroit-pistons"
+      "headline": "Amari Williams fights off defender for and-1",
+      "url": "https://www.espn.com/video/clip/_/id/49330082/amari-williams-fights-defender-1"
     },
     {
-      "headline": "Corey Kispert shows off the range on 3-point shot",
-      "url": "https://www.espn.com/video/clip/_/id/50565128/corey-kispert-shows-range-3-point-shot"
+      "headline": "Amari Williams elevates for the big-time swat",
+      "url": "https://www.espn.com/video/clip/_/id/49329803/amari-williams-elevates-big-swat"
     }
   ]
 }
