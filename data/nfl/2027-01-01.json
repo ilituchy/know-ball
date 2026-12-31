@@ -1,0 +1,78 @@
+{
+  "date": "2027-01-01",
+  "sport": "nfl",
+  "league": "NFL",
+  "player": {
+    "id": "4040537",
+    "name": "Aaron Brewer",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4040537.png",
+    "jersey": "#55",
+    "position": "Center",
+    "espn_url": "https://www.espn.com/nfl/player/_/id/4040537/aaron-brewer"
+  },
+  "team": {
+    "name": "Miami Dolphins",
+    "abbreviation": "MIA",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+    "color": "008e97"
+  },
+  "facts": {
+    "Age": 29,
+    "Height": "6' 1\"",
+    "Weight": "295 lbs",
+    "From": "Dallas, TX",
+    "College": "Texas State",
+    "Draft": "Undrafted",
+    "Experience": "7th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Aaron Jamal Brewer (born October 28, 1997) is an American professional football center for the Miami Dolphins of the National Football League (NFL). He played college football for the Texas State Bobcats, and signed with the Tennessee Titans as an undrafted free agent in 2020."
+      },
+      {
+        "heading": "Early life",
+        "text": "Brewer is the son of Thedra and Keith Brewer. He attended Skyline High School (Texas) where he was rated as a two-star recruit by Rivals.com. As a senior, he earned All-District 9-6A First-Team honors as an offensive guard. Brewer also competed in throws for track and field."
+      },
+      {
+        "heading": "College career",
+        "text": "Brewer received offers for play for Sam Houston State and Texas State. He ultimately accepted the offer to play at Texas State under head coach Everett Withers, a former defensive backs coach for the Tennessee Titans. In his freshman season, Brewer played in all twelve Texas State games and made eleven starts. In his next three seasons, Brewer started all of the team's 36 games. He earned Third-team All-Sun Belt Conference selections in his freshman and sophomore years, Honorable Mention All-Sun Belt Conference in his junior year, and Second-team All-Sun Belt Conference in his senior year."
+      },
+      {
+        "heading": "Lately",
+        "text": "Brewer anchored a rushing attack that averages 4.7 yards per carry, which was 4th best in the league.  Brewer allowed only one sack in 2025, according to PFF, which was tied for the fewest among starting centers across the league. Brewer was named a second-team all pro and a finalist for the protector of the year award. On June 11, 2026, Brewer signed a three-year, $52.5 million contract with Miami that runs through the 2029 season."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Aaron_Brewer_(offensive_lineman)",
+    "title": "Aaron Brewer (offensive lineman)"
+  },
+  "stats": {
+    "labels": [],
+    "rows": []
+  },
+  "recent_games": [],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Aaron+Brewer+NFL+highlights",
+    "videos": [
+      {
+        "id": "cXZ19RcHSek",
+        "title": "Film Breakdown: Aaron Brewer is having an All-Pro Season for the Miami Dolphins"
+      },
+      {
+        "id": "4avAfD_Q5GQ",
+        "title": "Aaron Brewer's Official 2024 Highlights"
+      },
+      {
+        "id": "-NPOHNrYtkg",
+        "title": "Aaron Brewer mic'd up during Thursday Night Football | Miami Dolphins"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Dolphins, Aaron Brewer reach 3-year, $52.5 million extension",
+      "url": "https://www.espn.com/nfl/story/_/id/49022536/dolphins-center-brewer-reach-3-year-525-million-extension"
+    }
+  ]
+}
