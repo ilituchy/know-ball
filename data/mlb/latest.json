@@ -1,178 +1,175 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "39639",
-    "name": "Shane Baz",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/39639.png",
-    "jersey": "#34",
-    "position": "Starting Pitcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/39639"
+    "id": "34958",
+    "name": "Jahmai Jones",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/34958.png",
+    "jersey": "#37",
+    "position": "Designated Hitter",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/34958"
   },
   "team": {
-    "name": "Baltimore Orioles",
-    "abbreviation": "BAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/bal.png",
-    "color": "df4601"
+    "name": "Boston Red Sox",
+    "abbreviation": "BOS",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/bos.png",
+    "color": "0d2b56"
   },
   "facts": {
-    "Age": 27,
-    "Height": "6' 3\"",
-    "Weight": "200 lbs",
-    "From": "Houston, TX",
+    "Age": 29,
+    "Height": "5' 10\"",
+    "Weight": "210 lbs",
+    "From": "Roswell, GA",
     "College": null,
-    "Draft": "2017: Rd 1, Pk 12 (PIT)",
-    "Experience": "5th Season"
+    "Draft": "2015: Rd 2, Pk 70 (LAA)",
+    "Experience": "6th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Shane Austin Baz ( BAHZ; born June 17, 1999) is an American professional baseball pitcher for the Baltimore Orioles of Major League Baseball (MLB). He has previously played in MLB for the Tampa Bay Rays."
+        "text": "Jahmai Fitzgerald Jones (born August 4, 1997) is an American professional baseball outfielder and second baseman for the Boston Red Sox of Major League Baseball (MLB). He made his MLB debut in 2020 with the Los Angeles Angels and has also played in MLB for the Baltimore Orioles, Milwaukee Brewers, New York Yankees, and Detroit Tigers. Born in the United States, he represents the South Korea national team internationally."
       },
       {
-        "heading": "Early life",
-        "text": "Baz was born to Lebanese father Raja and American mother Tammy. His father was born in Beirut, Lebanon, and played soccer in his native country before moving to the United States at the age of 15."
+        "heading": "Early life and education",
+        "text": "Jones attended the Wesleyan School in Peachtree Corners, Georgia. He played football during his freshman and sophomore seasons, totaling 1,137 yards on 76 pass receptions and 12 touchdowns in those years. He then focused on baseball. As a senior, he hit .464 with eight home runs, 21 runs batted in (RBIs), and 40 stolen bases and was named the Gwinnett Daily Post Baseball Player of the Year. He was selected by the Los Angeles Angels of Anaheim in the second round of the 2015 Major League Baseball draft."
       },
       {
         "heading": "Lately",
-        "text": "Baz made 31 starts for Tampa Bay during the 2025 season, registering a 10–12 record and 4.87 ERA with 176 strikeouts across 166+1⁄3 innings pitched. On December 19, 2025, the Rays traded Baz to the Baltimore Orioles in exchange for prospects Caden Bodine, Slater de Brun, Austin Overn, Michael Forret, and  a draft pick in the Competitive Balance Round A of the 2026 Major League Baseball draft. On March 27, 2026, Baz and the Orioles agreed to a five-year, $68 million contract extension, the largest contract given to a pitcher in franchise history."
+        "text": "Jones played in 57 contests for Detroit in 2026, slashing .219/.221/.440 with two home runs and seven RBI. On July 9, 2026, Jones was designated for assignment by the Tigers. On July 14, 2026, Jones was traded to the Boston Red Sox in exchange for Jojo Ingrassia."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Jones was born in the United States, to a Korean American mother and an African American father. He was raised in Roswell, Georgia. Jones's father, Andre Jones, played in the National Football League (NFL) for the Detroit Lions. He died in 2011 due to a brain aneurysm. Jones's mother, Michele Jones, was born in South Korea and adopted by a family in the U.S. Jones's brother, T. J. Jones, was an NFL wide receiver. His other brother, Malachi Jones, was also a wide receiver."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Shane_Baz",
-    "title": "Shane Baz"
+    "url": "https://en.wikipedia.org/wiki/Jahmai_Jones",
+    "title": "Jahmai Jones"
   },
   "stats": {
     "labels": [
       "GP",
-      "GS",
-      "IP",
-      "ERA",
+      "AB",
+      "H",
+      "AVG",
+      "HR",
+      "RBI",
       "BB",
-      "K"
+      "SO"
     ],
     "rows": [
       {
         "name": "2026",
         "values": [
-          "31",
-          "31",
-          "179.2",
-          "4.11",
-          "63",
-          "154"
+          "94",
+          "160",
+          "33",
+          ".206",
+          "6",
+          "16",
+          "17",
+          "58"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "85",
-          "85",
-          "465.2",
-          "4.19",
-          "166",
-          "447"
+          "235",
+          "415",
+          "95",
+          ".229",
+          "14",
+          "50",
+          "42",
+          "139"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-09-21T22:35:00.000+00:00",
-      "opponent": "TOR",
+      "date": "2026-10-01T00:00:00.000+00:00",
+      "opponent": "NYY",
+      "at_vs": "@",
+      "result": "L",
+      "score": "9-2",
+      "stats": {
+        "AB": "4",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-09-27T19:05:00.000+00:00",
+      "opponent": "CHC",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "6-2",
+      "stats": {
+        "AB": "2",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-09-25T21:30:00.000+00:00",
+      "opponent": "CHC",
       "at_vs": "vs",
       "result": "W",
-      "score": "4-3",
+      "score": "2-0",
       "stats": {
-        "IP": "6.2",
-        "H": "5",
-        "ER": "3",
-        "K": "2"
+        "AB": "3",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
       }
     },
     {
-      "date": "2026-09-15T23:10:00.000+00:00",
-      "opponent": "NYM",
-      "at_vs": "@",
-      "result": "W",
-      "score": "7-5 F/11",
-      "stats": {
-        "IP": "4.0",
-        "H": "7",
-        "ER": "3",
-        "K": "2"
-      }
-    },
-    {
-      "date": "2026-09-09T22:35:00.000+00:00",
+      "date": "2026-09-23T23:00:00.000+00:00",
       "opponent": "CLE",
       "at_vs": "vs",
       "result": "W",
-      "score": "9-5",
-      "stats": {
-        "IP": "5.2",
-        "H": "6",
-        "ER": "5",
-        "K": "5"
-      }
-    },
-    {
-      "date": "2026-09-04T23:05:00.000+00:00",
-      "opponent": "BOS",
-      "at_vs": "vs",
-      "result": "L",
       "score": "1-0",
       "stats": {
-        "IP": "6.1",
-        "H": "4",
-        "ER": "1",
-        "K": "6"
+        "AB": "4",
+        "H": "2",
+        "HR": "0",
+        "RBI": "0"
       }
     },
     {
-      "date": "2026-08-30T02:05:00.000+00:00",
-      "opponent": "ATH",
-      "at_vs": "@",
-      "result": "W",
-      "score": "5-3",
+      "date": "2026-09-22T22:45:00.000+00:00",
+      "opponent": "CLE",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "3-2",
       "stats": {
-        "IP": "5.2",
-        "H": "5",
-        "ER": "2",
-        "K": "4"
+        "AB": "3",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Shane+Baz+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Jahmai+Jones+MLB+highlights",
     "videos": [
       {
-        "id": "AtTMRct5pqo",
-        "title": "Shane Baz Strikes Out 9 over 7 Strong Innings against His Former Team!"
+        "id": "NTyte2VwBuM",
+        "title": "Jahmai Jones 2025 Highlights! (Spring Training)"
       },
       {
-        "id": "dQAdmir2McM",
-        "title": "Shane Baz strikes out 9 Rays over 7 innings on 5/26/26"
+        "id": "Eab9u6U4FJo",
+        "title": "Jahmai Jones' 7th home run of the 2025 season"
       },
       {
-        "id": "U_t-dh7UR0Y",
-        "title": "Shane Baz 2025 MLB Highlights!"
+        "id": "4lqx30-MYXI",
+        "title": "Jahmai Jones aggressive slide into 2nd base on 9/3/2026."
       }
     ]
   },
-  "news": [
-    {
-      "headline": "Fantasy baseball lineup advice for Monday: Can managers trust Shane Baz?",
-      "url": "https://www.espn.com/fantasy/baseball/story/_/id/49992837/fantasy-baseball-pitcher-rankings-lineup-advice-tips-mlb-daily-notes-september-21-games"
-    },
-    {
-      "headline": "Orioles' Shane Baz exits after being hit in arm by liner",
-      "url": "https://www.espn.com/mlb/story/_/id/49953446/orioles-shane-baz-exits-being-hit-arm-line-drive"
-    },
-    {
-      "headline": "Fantasy baseball lineup advice for Tuesday: Look to Baz vs. Yankees, Leahy at Reds",
-      "url": "https://www.espn.com/fantasy/baseball/story/_/id/49640971/fantasy-baseball-pitcher-rankings-lineup-advice-tips-mlb-daily-notes-august-18-games"
-    }
-  ]
+  "news": []
 }
