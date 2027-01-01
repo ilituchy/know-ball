@@ -1,0 +1,182 @@
+{
+  "date": "2027-01-02",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "40937",
+    "name": "Dustin May",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/40937.png",
+    "jersey": "#85",
+    "position": "Starting Pitcher",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/40937"
+  },
+  "team": {
+    "name": "Chicago White Sox",
+    "abbreviation": "CHW",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/chw.png",
+    "color": "000000"
+  },
+  "facts": {
+    "Age": 29,
+    "Height": "6' 6\"",
+    "Weight": "180 lbs",
+    "From": "Justin, TX",
+    "College": null,
+    "Draft": "2016: Rd 3, Pk 101 (LAD)",
+    "Experience": "6th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Dustin Jake May (born September 6, 1997) is an American professional baseball pitcher for the Chicago White Sox of Major League Baseball (MLB). He previously played in MLB for the Los Angeles Dodgers, Boston Red Sox, St. Louis Cardinals, and Milwaukee Brewers. May was selected by the Dodgers in the third round of the 2016 MLB draft, and made his MLB debut in 2019. He won the World Series in 2020 with the Dodgers and in 2026 with the Brewers."
+      },
+      {
+        "heading": "Early life and amateur career",
+        "text": "May graduated from Northwest High School in Justin, Texas. He was selected by the Los Angeles Dodgers in the third round of the 2016 Major League Baseball draft. He was committed to play college baseball for the Texas Tech Red Raiders, but chose to sign with the Dodgers for a $1 million signing bonus, forgoing his commitment."
+      },
+      {
+        "heading": "Lately",
+        "text": "On August 3, 2026, the Cardinals traded May and JoJo Romero to the Milwaukee Brewers in exchange for Josiah Ragsdale and Alexander Frias. May made 10 starts with the Brewers, complying to a 2–2 record and a 5.65 ERA. Overall in 2026, combined with both teams he played for, May made 31 starts with a 7–9 record and a 4.70 ERA. The Brewers finished with a 103–59 record, clinching the NL Central division and later went on to win the 2026 World Series. On October 29, May declined his $20 million mutual option and became a free agent. The Chicago White Sox signed May to a three-year contract worth $52.5 million on November 18, 2026."
+      },
+      {
+        "heading": "Personal life",
+        "text": "May is nicknamed \"Gingergaard\" after pitcher and former teammate Noah Syndergaard, due to profile and appearance, as well as his red hair. May married his long-time girlfriend Amelia \"Millie\" Trautner on December 27, 2022. May is a Christian. In a 2024 interview, May stated that his Christian faith had become increasingly important to him and credited it with helping him through challenges during his baseball career. On July 10, 2024, May almost choked to death when he took a bite of lettuce and felt it catch in his throat while eating dinner with his wife. May knew something bad had happened, per the outlet."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Dustin_May",
+    "title": "Dustin May"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "GS",
+      "IP",
+      "ERA",
+      "BB",
+      "K"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "31",
+          "31",
+          "145.2",
+          "4.70",
+          "50",
+          "144"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "102",
+          "88",
+          "469.2",
+          "4.12",
+          "163",
+          "441"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-10-28T00:00:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "@",
+      "result": "L",
+      "score": "4-3 F/12",
+      "stats": {
+        "IP": "3.0",
+        "H": "3",
+        "ER": "2",
+        "K": "3"
+      }
+    },
+    {
+      "date": "2026-10-25T00:00:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "5-4",
+      "stats": {
+        "IP": "1.0",
+        "H": "1",
+        "ER": "0",
+        "K": "0"
+      }
+    },
+    {
+      "date": "2026-10-16T00:00:00.000+00:00",
+      "opponent": "LAD",
+      "at_vs": "@",
+      "result": "W",
+      "score": "6-4",
+      "stats": {
+        "IP": "3.0",
+        "H": "4",
+        "ER": "3",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-10-12T21:00:00.000+00:00",
+      "opponent": "LAD",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "7-4",
+      "stats": {
+        "IP": "1.0",
+        "H": "0",
+        "ER": "0",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-10-07T01:30:00.000+00:00",
+      "opponent": "SD",
+      "at_vs": "@",
+      "result": "L",
+      "score": "4-3",
+      "stats": {
+        "IP": "3.0",
+        "H": "3",
+        "ER": "2",
+        "K": "3"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Dustin+May+MLB+highlights",
+    "videos": [
+      {
+        "id": "Lb1_2IDsih4",
+        "title": "Dustin May 2026 MLB Highlights"
+      },
+      {
+        "id": "kf5FuM3eovM",
+        "title": "Dustin May Throws 6 Strong Innings for the Win in His First Start with the Brewers!"
+      },
+      {
+        "id": "QHaHOybEF1E",
+        "title": "Dustin May Throws a 1-Hit Shutout vs Padres!"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Did the White Sox overpay for their starting pitchers?",
+      "url": "https://www.espn.com/video/clip/_/id/50656961/did-white-sox-overpay-their-starting-pitchers"
+    },
+    {
+      "headline": "Dustin May excited to tap into young 'energy' with White Sox",
+      "url": "https://www.espn.com/mlb/story/_/id/50533206/dustin-excited-tap-young-energy-white-sox"
+    },
+    {
+      "headline": "White Sox, pitcher Dustin May reach 3-year, $52.5M contract",
+      "url": "https://www.espn.com/mlb/story/_/id/50511537/source-white-sox-dustin-reach-3-year-525m-contract"
+    }
+  ]
+}

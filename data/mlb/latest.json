@@ -1,173 +1,167 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "34958",
-    "name": "Jahmai Jones",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/34958.png",
-    "jersey": "#37",
-    "position": "Designated Hitter",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/34958"
+    "id": "5007859",
+    "name": "Ryan Johnson",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/5007859.png",
+    "jersey": "#32",
+    "position": "Starting Pitcher",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/5007859"
   },
   "team": {
-    "name": "Boston Red Sox",
-    "abbreviation": "BOS",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/bos.png",
-    "color": "0d2b56"
+    "name": "Los Angeles Angels",
+    "abbreviation": "LAA",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/laa.png",
+    "color": "ba0021"
   },
   "facts": {
-    "Age": 29,
-    "Height": "5' 10\"",
-    "Weight": "210 lbs",
-    "From": "Roswell, GA",
+    "Age": 24,
+    "Height": "6' 6\"",
+    "Weight": "215 lbs",
+    "From": "Dallas, TX",
     "College": null,
-    "Draft": "2015: Rd 2, Pk 70 (LAA)",
-    "Experience": "6th Season"
+    "Draft": null,
+    "Experience": "2nd Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Jahmai Fitzgerald Jones (born August 4, 1997) is an American professional baseball outfielder and second baseman for the Boston Red Sox of Major League Baseball (MLB). He made his MLB debut in 2020 with the Los Angeles Angels and has also played in MLB for the Baltimore Orioles, Milwaukee Brewers, New York Yankees, and Detroit Tigers. Born in the United States, he represents the South Korea national team internationally."
+        "text": "Ryan Christopher Johnson (born August 5, 2002) is an American professional baseball pitcher for the Los Angeles Angels of Major League Baseball (MLB). He played college baseball for the Dallas Baptist Patriots. The Angels selected Johnson with the 74th pick, a compensatory pick, in the 2024 MLB draft. Johnson made his MLB debut in 2025, skipping the minor leagues."
       },
       {
-        "heading": "Early life and education",
-        "text": "Jones attended the Wesleyan School in Peachtree Corners, Georgia. He played football during his freshman and sophomore seasons, totaling 1,137 yards on 76 pass receptions and 12 touchdowns in those years. He then focused on baseball. As a senior, he hit .464 with eight home runs, 21 runs batted in (RBIs), and 40 stolen bases and was named the Gwinnett Daily Post Baseball Player of the Year. He was selected by the Los Angeles Angels of Anaheim in the second round of the 2015 Major League Baseball draft."
+        "heading": "Early life",
+        "text": "Ryan Christopher Johnson was born on August 5, 2002, in Dallas, Texas, to parents Jeff and Amy Johnson. Jeff pitched at Dallas Baptist from 1986 to 1990. Johnson was homeschooled and played baseball for Christian Athletes Storm as part of the Home School Texas Alliance, where he was a four-year letterman. Perfect Game ranked Johnson as the tenth-best pitcher and fourth-best right-handed pitcher in Texas. He committed to play college baseball for the Dallas Baptist Patriots."
+      },
+      {
+        "heading": "College career",
+        "text": "In his 2022 freshman season at Dallas Baptist, Johnson split time between the starting rotation and the bullpen. He earned his first career save on February 25 against the Sam Houston State Bearkats and his first career win on March 5 against the San Diego Toreros. On April 16, Johnson pitched five scoreless innings and earned a win against the Bradley Braves. On May 21, he worked 6+2⁄3 innings of shutout relief against the Indiana State Sycamores. He finished the season with a 3–2 record, 4.30 earned run average (ERA), and 47 strikeouts in 58+2⁄3 innings. In 2023, Johnson began the season as the Patriots' Saturday starter."
       },
       {
         "heading": "Lately",
-        "text": "Jones played in 57 contests for Detroit in 2026, slashing .219/.221/.440 with two home runs and seven RBI. On July 9, 2026, Jones was designated for assignment by the Tigers. On July 14, 2026, Jones was traded to the Boston Red Sox in exchange for Jojo Ingrassia."
-      },
-      {
-        "heading": "Personal life",
-        "text": "Jones was born in the United States, to a Korean American mother and an African American father. He was raised in Roswell, Georgia. Jones's father, Andre Jones, played in the National Football League (NFL) for the Detroit Lions. He died in 2011 due to a brain aneurysm. Jones's mother, Michele Jones, was born in South Korea and adopted by a family in the U.S. Jones's brother, T. J. Jones, was an NFL wide receiver. His other brother, Malachi Jones, was also a wide receiver."
+        "text": "The Los Angeles Angels selected Johnson 74th overall in the second round of the 2024 MLB draft, a compensatory pick awarded to the team due to the loss of Shohei Ohtani in free agency. He signed with the team for a $1.75 million bonus, above the league-recommended value of $1.06 million for the pick. On March 25, 2025, Johnson made the Angels' Opening Day roster despite not playing in Minor League Baseball. He became the 24th player since the MLB draft was instituted in 1965, and the second Angel (the other being Jim Abbott), to be drafted and go directly to the major leagues without first playing in the minors."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Jahmai_Jones",
-    "title": "Jahmai Jones"
+    "url": "https://en.wikipedia.org/wiki/Ryan_Johnson_(baseball)",
+    "title": "Ryan Johnson (baseball)"
   },
   "stats": {
     "labels": [
       "GP",
-      "AB",
-      "H",
-      "AVG",
-      "HR",
-      "RBI",
+      "GS",
+      "IP",
+      "ERA",
       "BB",
-      "SO"
+      "K"
     ],
     "rows": [
       {
         "name": "2026",
         "values": [
-          "94",
-          "160",
-          "33",
-          ".206",
-          "6",
-          "16",
-          "17",
-          "58"
+          "22",
+          "19",
+          "100.0",
+          "5.04",
+          "43",
+          "79"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "235",
-          "415",
-          "95",
-          ".229",
-          "14",
-          "50",
-          "42",
-          "139"
+          "36",
+          "19",
+          "114.2",
+          "5.34",
+          "48",
+          "95"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-10-01T00:00:00.000+00:00",
-      "opponent": "NYY",
+      "date": "2026-09-27T01:40:00.000+00:00",
+      "opponent": "SEA",
       "at_vs": "@",
       "result": "L",
-      "score": "9-2",
+      "score": "8-4",
       "stats": {
-        "AB": "4",
-        "H": "0",
-        "HR": "0",
-        "RBI": "0"
+        "IP": "5.0",
+        "H": "7",
+        "ER": "4",
+        "K": "3"
       }
     },
     {
-      "date": "2026-09-27T19:05:00.000+00:00",
-      "opponent": "CHC",
+      "date": "2026-09-20T20:07:00.000+00:00",
+      "opponent": "MIN",
       "at_vs": "vs",
       "result": "L",
-      "score": "6-2",
+      "score": "8-0",
       "stats": {
-        "AB": "2",
-        "H": "0",
-        "HR": "0",
-        "RBI": "0"
+        "IP": "4.2",
+        "H": "7",
+        "ER": "3",
+        "K": "6"
       }
     },
     {
-      "date": "2026-09-25T21:30:00.000+00:00",
-      "opponent": "CHC",
+      "date": "2026-09-16T01:38:00.000+00:00",
+      "opponent": "SEA",
       "at_vs": "vs",
       "result": "W",
-      "score": "2-0",
+      "score": "2-1",
       "stats": {
-        "AB": "3",
-        "H": "0",
-        "HR": "0",
-        "RBI": "0"
+        "IP": "6.0",
+        "H": "6",
+        "ER": "1",
+        "K": "7"
       }
     },
     {
-      "date": "2026-09-23T23:00:00.000+00:00",
-      "opponent": "CLE",
-      "at_vs": "vs",
+      "date": "2026-09-09T22:45:00.000+00:00",
+      "opponent": "BOS",
+      "at_vs": "@",
       "result": "W",
+      "score": "6-4",
+      "stats": {
+        "IP": "6.0",
+        "H": "5",
+        "ER": "3",
+        "K": "5"
+      }
+    },
+    {
+      "date": "2026-09-04T22:40:00.000+00:00",
+      "opponent": "PIT",
+      "at_vs": "@",
+      "result": "L",
       "score": "1-0",
       "stats": {
-        "AB": "4",
-        "H": "2",
-        "HR": "0",
-        "RBI": "0"
-      }
-    },
-    {
-      "date": "2026-09-22T22:45:00.000+00:00",
-      "opponent": "CLE",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "3-2",
-      "stats": {
-        "AB": "3",
-        "H": "0",
-        "HR": "0",
-        "RBI": "0"
+        "IP": "6.0",
+        "H": "4",
+        "ER": "1",
+        "K": "6"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Jahmai+Jones+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Ryan+Johnson+MLB+highlights",
     "videos": [
       {
-        "id": "NTyte2VwBuM",
-        "title": "Jahmai Jones 2025 Highlights! (Spring Training)"
+        "id": "FboWgKnytkw",
+        "title": "Ryan Johnson 2026 MLB Highlights!"
       },
       {
-        "id": "Eab9u6U4FJo",
-        "title": "Jahmai Jones' 7th home run of the 2025 season"
+        "id": "wWCZhcLgbsY",
+        "title": "Ryan Johnson 2025 MLB Highlights!"
       },
       {
-        "id": "4lqx30-MYXI",
-        "title": "Jahmai Jones aggressive slide into 2nd base on 9/3/2026."
+        "id": "9JvOKB9VBBg",
+        "title": "Ryan Johnson Pitcher Pitcher of The Day Highlights on August 22nd, 2026"
       }
     ]
   },
