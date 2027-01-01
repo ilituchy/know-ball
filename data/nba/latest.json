@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sport": "nba",
   "league": "NBA",
   "player": {
-    "id": "4702745",
-    "name": "Amari Williams",
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702745.png",
-    "jersey": "#77",
+    "id": "4712862",
+    "name": "Malik Dia",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4712862.png",
+    "jersey": "#8",
     "position": "Forward",
-    "espn_url": "https://www.espn.com/nba/player/_/id/4702745/amari-williams"
+    "espn_url": "https://www.espn.com/nba/player/_/id/4712862/malik-dia"
   },
   "team": {
-    "name": "Boston Celtics",
-    "abbreviation": "BOS",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-    "color": "008348"
+    "name": "New Orleans Pelicans",
+    "abbreviation": "NO",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+    "color": "0a2240"
   },
   "facts": {
-    "Age": 24,
-    "Height": "7' 0\"",
-    "Weight": "262 lbs",
-    "From": "Nottingham, England",
-    "College": "Kentucky",
-    "Draft": "2025: Rd 2, Pk 46 (ORL)",
-    "Experience": "2nd Season"
+    "Age": 22,
+    "Height": "6' 9\"",
+    "Weight": "250 lbs",
+    "From": "Murfreesboro, TN",
+    "College": "Ole Miss",
+    "Draft": "Undrafted",
+    "Experience": "Rookie"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Amari Williams (born 28 January 2002) is a British professional basketball player for the Boston Celtics of the National Basketball Association (NBA), on a two-way contract with the Maine Celtics of the NBA G League. He played college basketball for the Drexel Dragons and the Kentucky Wildcats. Williams was selected by the Orlando Magic with the 46th overall pick in the second round of the 2025 NBA draft, but was immediately traded to the Celtics."
+        "text": "Malik Dia (born February 4, 2004) is an American professional basketball player for the New Orleans Pelicans of the National Basketball Association (NBA), on a two-way contract with the Laketown Squadron of the NBA G League. He played college basketball for the Belmont Bruins, Vanderbilt Commodores, and Ole Miss Rebels."
       },
       {
-        "heading": "Early life",
-        "text": "Williams grew up in Nottingham, England and initially attended Trinity School, Nottingham. and played for his local team the Mansfield Giants. He transferred to Myerscough College when he was 16 years old. Williams primarily played football when growing up."
+        "heading": "Early life and high school",
+        "text": "Coming out of high school, Dia committed to play college basketball for the Vanderbilt Commodores over offers from schools such as Loyola-Chicago, Georgia, Marquette, Murray State and Western Kentucky."
       },
       {
         "heading": "College career",
-        "text": "Williams began his college career with the Drexel Dragons. He was named the Colonial Athletic Association (CAA) Defensive Player of the Year and third-team all-conference as a sophomore. Williams repeated as CAA Defensive Player of the Year and was named first-team all-conference while averaging 13.7 points, 8.8 rebounds, and 2.2 blocks per game. As a senior, Williams averaged 12.2 points, 7.8 rebounds, and 1.8 blocks per game and was named the CAA Defensive Player of the Year for a third straight season."
+        "text": "In 2022–23, Dia played 20 games for the Commodores where he averaged 2.6 points and 1.6 rebounds per game. After the season, he entered his name into the NCAA transfer portal. Dia transferred to play for the Belmont Bruins. In 2023–24, he appeared in 33 games with 24 starts, where he averaged 16.9 points and 5.8 rebounds per game for the Bruins. After the season, Dia once again entered his name into the NCAA transfer portal. Dia transferred to play for the Ole Miss Rebels. On January 8, 2025, he recorded 21 points and eight rebounds in a victory over Arkansas. On January 11, Dia tallied 19 points, seven rebounds and an assist in a win over LSU."
       },
       {
         "heading": "Lately",
-        "text": "On August 15, 2025, Boston Celtics announced that they had signed Williams to two-way contract. On February 5, 2026, Boston signed Williams to a two-year, $2.7 million standard contract. He made 22 appearances (including two starts) for Boston during the 2025–26 NBA season, recording averages of 1.4 points, 1.8 rebounds, and 0.5 assists. On June 29, 2026, it was reported that Williams' standard contract team option was being declined by Boston. On July 2, the Celtics signed Williams to a new two-way contract. Williams participated in the 2026 NBA Summer League as a member of the Celtics."
+        "text": "After going undrafted in the 2026 NBA draft, Dia signed with the New Orleans Pelicans for the 2026 NBA Summer League. On August 18, 2026, Dia signed a two-way contract with the Pelicans, splitting time with their NBA G League affiliate, the Laketown Squadron."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Amari_Williams",
-    "title": "Amari Williams"
+    "url": "https://en.wikipedia.org/wiki/Malik_Dia",
+    "title": "Malik Dia"
   },
   "stats": {
     "labels": [
@@ -61,24 +61,24 @@
       {
         "name": "2026-27",
         "values": [
-          "1",
-          "3.0",
-          "0.0",
-          "0.0",
-          "0.0",
-          "0.0",
+          "2",
+          "4.5",
+          "2.0",
+          "0.5",
+          "0.5",
+          "33.3",
           "0.0"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "23",
-          "6.5",
-          "1.3",
-          "1.7",
-          "0.4",
-          "50.0",
+          "2",
+          "4.5",
+          "2.0",
+          "0.5",
+          "0.5",
+          "33.3",
           "0.0"
         ]
       }
@@ -86,48 +86,61 @@
   },
   "recent_games": [
     {
-      "date": "2026-12-13T20:00:00.000+00:00",
-      "opponent": "BKN",
-      "at_vs": "@",
+      "date": "2026-11-17T01:00:00.000+00:00",
+      "opponent": "GS",
+      "at_vs": "vs",
       "result": "W",
-      "score": "115-105",
+      "score": "115-94",
       "stats": {
-        "MIN": "3",
-        "PTS": "0",
-        "REB": "0",
+        "MIN": "5",
+        "PTS": "2",
+        "REB": "1",
         "AST": "0"
+      }
+    },
+    {
+      "date": "2026-11-14T01:00:00.000+00:00",
+      "opponent": "MEM",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "142-111",
+      "stats": {
+        "MIN": "4",
+        "PTS": "2",
+        "REB": "0",
+        "AST": "1"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Amari+Williams+NBA+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Malik+Dia+NBA+highlights",
     "videos": [
       {
-        "id": "CjXHcYQ1QHM",
-        "title": "Best of Amari Williams in 2025-26 NBA Regular Season"
+        "id": "8dBhnT5kd2k",
+        "title": "Malik Dia 2024-2025 Season Makes - Mississippi - NCAA"
       },
       {
-        "id": "D_yEzbv0S5A",
-        "title": "Amari Williams helps bring the trophy home! Full highlights December 22, 2026"
+        "id": "SuKZp4Cpnrc",
+        "title": "Malik Dia | Forward Versatile | Vanderbilt"
       },
       {
-        "id": "5y-vkw8S1XU",
-        "title": "Amari Williams Highlights vs Portland Trail Blazers (9 pts, 7 reb, 2 blk) | 2025-26 NBA Season"
+        "id": "Xr4nJ_ODRu0",
+        "title": "Malik Dia Highlights vs. Phoenix Suns | 2026 Pelicans Summer League 7/12/26"
       }
     ]
   },
   "news": [
     {
-      "headline": "Amari Williams denies Sacramento Kings with stuff",
-      "url": "https://www.espn.com/video/clip/_/id/49372462/amari-williams-denies-sacramento-kings-stuff"
+      "headline": "Slawson scores 22 as Pacers pull away from Pelicans",
+      "url": "http://www.espn.com/nba-summer-league/recap/_/gameId/401881718/league/nba-summer-las-vegas"
     },
     {
-      "headline": "Amari Williams fights off defender for and-1",
-      "url": "https://www.espn.com/video/clip/_/id/49330082/amari-williams-fights-defender-1"
+      "headline": "Dia scores 18 as Pelicans hold off Suns",
+      "url": "http://www.espn.com/nba-summer-league/recap/_/gameId/401881843/league/nba-summer-las-vegas"
     },
     {
-      "headline": "Amari Williams elevates for the big-time swat",
-      "url": "https://www.espn.com/video/clip/_/id/49329803/amari-williams-elevates-big-swat"
+      "headline": "Malik Dia drills trey vs. Phoenix Suns",
+      "url": "https://www.espn.com/video/clip/_/id/49345505/malik-dia-drills-trey-vs-phoenix-suns"
     }
   ]
 }
