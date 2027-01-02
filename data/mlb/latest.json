@@ -1,51 +1,51 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "sport": "mlb",
   "league": "MLB",
   "player": {
-    "id": "5007859",
-    "name": "Ryan Johnson",
-    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/5007859.png",
-    "jersey": "#32",
+    "id": "40937",
+    "name": "Dustin May",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/40937.png",
+    "jersey": "#85",
     "position": "Starting Pitcher",
-    "espn_url": "https://www.espn.com/mlb/player/_/id/5007859"
+    "espn_url": "https://www.espn.com/mlb/player/_/id/40937"
   },
   "team": {
-    "name": "Los Angeles Angels",
-    "abbreviation": "LAA",
-    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/laa.png",
-    "color": "ba0021"
+    "name": "Chicago White Sox",
+    "abbreviation": "CHW",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/chw.png",
+    "color": "000000"
   },
   "facts": {
-    "Age": 24,
+    "Age": 29,
     "Height": "6' 6\"",
-    "Weight": "215 lbs",
-    "From": "Dallas, TX",
+    "Weight": "180 lbs",
+    "From": "Justin, TX",
     "College": null,
-    "Draft": null,
-    "Experience": "2nd Season"
+    "Draft": "2016: Rd 3, Pk 101 (LAD)",
+    "Experience": "6th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Ryan Christopher Johnson (born August 5, 2002) is an American professional baseball pitcher for the Los Angeles Angels of Major League Baseball (MLB). He played college baseball for the Dallas Baptist Patriots. The Angels selected Johnson with the 74th pick, a compensatory pick, in the 2024 MLB draft. Johnson made his MLB debut in 2025, skipping the minor leagues."
+        "text": "Dustin Jake May (born September 6, 1997) is an American professional baseball pitcher for the Chicago White Sox of Major League Baseball (MLB). He previously played in MLB for the Los Angeles Dodgers, Boston Red Sox, St. Louis Cardinals, and Milwaukee Brewers. May was selected by the Dodgers in the third round of the 2016 MLB draft, and made his MLB debut in 2019. He won the World Series in 2020 with the Dodgers and in 2026 with the Brewers."
       },
       {
-        "heading": "Early life",
-        "text": "Ryan Christopher Johnson was born on August 5, 2002, in Dallas, Texas, to parents Jeff and Amy Johnson. Jeff pitched at Dallas Baptist from 1986 to 1990. Johnson was homeschooled and played baseball for Christian Athletes Storm as part of the Home School Texas Alliance, where he was a four-year letterman. Perfect Game ranked Johnson as the tenth-best pitcher and fourth-best right-handed pitcher in Texas. He committed to play college baseball for the Dallas Baptist Patriots."
-      },
-      {
-        "heading": "College career",
-        "text": "In his 2022 freshman season at Dallas Baptist, Johnson split time between the starting rotation and the bullpen. He earned his first career save on February 25 against the Sam Houston State Bearkats and his first career win on March 5 against the San Diego Toreros. On April 16, Johnson pitched five scoreless innings and earned a win against the Bradley Braves. On May 21, he worked 6+2⁄3 innings of shutout relief against the Indiana State Sycamores. He finished the season with a 3–2 record, 4.30 earned run average (ERA), and 47 strikeouts in 58+2⁄3 innings. In 2023, Johnson began the season as the Patriots' Saturday starter."
+        "heading": "Early life and amateur career",
+        "text": "May graduated from Northwest High School in Justin, Texas. He was selected by the Los Angeles Dodgers in the third round of the 2016 Major League Baseball draft. He was committed to play college baseball for the Texas Tech Red Raiders, but chose to sign with the Dodgers for a $1 million signing bonus, forgoing his commitment."
       },
       {
         "heading": "Lately",
-        "text": "The Los Angeles Angels selected Johnson 74th overall in the second round of the 2024 MLB draft, a compensatory pick awarded to the team due to the loss of Shohei Ohtani in free agency. He signed with the team for a $1.75 million bonus, above the league-recommended value of $1.06 million for the pick. On March 25, 2025, Johnson made the Angels' Opening Day roster despite not playing in Minor League Baseball. He became the 24th player since the MLB draft was instituted in 1965, and the second Angel (the other being Jim Abbott), to be drafted and go directly to the major leagues without first playing in the minors."
+        "text": "On August 3, 2026, the Cardinals traded May and JoJo Romero to the Milwaukee Brewers in exchange for Josiah Ragsdale and Alexander Frias. May made 10 starts with the Brewers, complying to a 2–2 record and a 5.65 ERA. Overall in 2026, combined with both teams he played for, May made 31 starts with a 7–9 record and a 4.70 ERA. The Brewers finished with a 103–59 record, clinching the NL Central division and later went on to win the 2026 World Series. On October 29, May declined his $20 million mutual option and became a free agent. The Chicago White Sox signed May to a three-year contract worth $52.5 million on November 18, 2026."
+      },
+      {
+        "heading": "Personal life",
+        "text": "May is nicknamed \"Gingergaard\" after pitcher and former teammate Noah Syndergaard, due to profile and appearance, as well as his red hair. May married his long-time girlfriend Amelia \"Millie\" Trautner on December 27, 2022. May is a Christian. In a 2024 interview, May stated that his Christian faith had become increasingly important to him and credited it with helping him through challenges during his baseball career. On July 10, 2024, May almost choked to death when he took a bite of lettuce and felt it catch in his throat while eating dinner with his wife. May knew something bad had happened, per the outlet."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Ryan_Johnson_(baseball)",
-    "title": "Ryan Johnson (baseball)"
+    "url": "https://en.wikipedia.org/wiki/Dustin_May",
+    "title": "Dustin May"
   },
   "stats": {
     "labels": [
@@ -60,110 +60,123 @@
       {
         "name": "2026",
         "values": [
-          "22",
-          "19",
-          "100.0",
-          "5.04",
-          "43",
-          "79"
+          "31",
+          "31",
+          "145.2",
+          "4.70",
+          "50",
+          "144"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "36",
-          "19",
-          "114.2",
-          "5.34",
-          "48",
-          "95"
+          "102",
+          "88",
+          "469.2",
+          "4.12",
+          "163",
+          "441"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-09-27T01:40:00.000+00:00",
-      "opponent": "SEA",
+      "date": "2026-10-28T00:00:00.000+00:00",
+      "opponent": "TB",
       "at_vs": "@",
       "result": "L",
-      "score": "8-4",
+      "score": "4-3 F/12",
       "stats": {
-        "IP": "5.0",
-        "H": "7",
-        "ER": "4",
+        "IP": "3.0",
+        "H": "3",
+        "ER": "2",
         "K": "3"
       }
     },
     {
-      "date": "2026-09-20T20:07:00.000+00:00",
-      "opponent": "MIN",
-      "at_vs": "vs",
-      "result": "L",
-      "score": "8-0",
-      "stats": {
-        "IP": "4.2",
-        "H": "7",
-        "ER": "3",
-        "K": "6"
-      }
-    },
-    {
-      "date": "2026-09-16T01:38:00.000+00:00",
-      "opponent": "SEA",
+      "date": "2026-10-25T00:00:00.000+00:00",
+      "opponent": "TB",
       "at_vs": "vs",
       "result": "W",
-      "score": "2-1",
+      "score": "5-4",
       "stats": {
-        "IP": "6.0",
-        "H": "6",
-        "ER": "1",
-        "K": "7"
+        "IP": "1.0",
+        "H": "1",
+        "ER": "0",
+        "K": "0"
       }
     },
     {
-      "date": "2026-09-09T22:45:00.000+00:00",
-      "opponent": "BOS",
+      "date": "2026-10-16T00:00:00.000+00:00",
+      "opponent": "LAD",
       "at_vs": "@",
       "result": "W",
       "score": "6-4",
       "stats": {
-        "IP": "6.0",
-        "H": "5",
+        "IP": "3.0",
+        "H": "4",
         "ER": "3",
-        "K": "5"
+        "K": "1"
       }
     },
     {
-      "date": "2026-09-04T22:40:00.000+00:00",
-      "opponent": "PIT",
+      "date": "2026-10-12T21:00:00.000+00:00",
+      "opponent": "LAD",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "7-4",
+      "stats": {
+        "IP": "1.0",
+        "H": "0",
+        "ER": "0",
+        "K": "1"
+      }
+    },
+    {
+      "date": "2026-10-07T01:30:00.000+00:00",
+      "opponent": "SD",
       "at_vs": "@",
       "result": "L",
-      "score": "1-0",
+      "score": "4-3",
       "stats": {
-        "IP": "6.0",
-        "H": "4",
-        "ER": "1",
-        "K": "6"
+        "IP": "3.0",
+        "H": "3",
+        "ER": "2",
+        "K": "3"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Ryan+Johnson+MLB+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Dustin+May+MLB+highlights",
     "videos": [
       {
-        "id": "FboWgKnytkw",
-        "title": "Ryan Johnson 2026 MLB Highlights!"
+        "id": "Lb1_2IDsih4",
+        "title": "Dustin May 2026 MLB Highlights"
       },
       {
-        "id": "wWCZhcLgbsY",
-        "title": "Ryan Johnson 2025 MLB Highlights!"
+        "id": "kf5FuM3eovM",
+        "title": "Dustin May Throws 6 Strong Innings for the Win in His First Start with the Brewers!"
       },
       {
-        "id": "9JvOKB9VBBg",
-        "title": "Ryan Johnson Pitcher Pitcher of The Day Highlights on August 22nd, 2026"
+        "id": "QHaHOybEF1E",
+        "title": "Dustin May Throws a 1-Hit Shutout vs Padres!"
       }
     ]
   },
-  "news": []
+  "news": [
+    {
+      "headline": "Did the White Sox overpay for their starting pitchers?",
+      "url": "https://www.espn.com/video/clip/_/id/50656961/did-white-sox-overpay-their-starting-pitchers"
+    },
+    {
+      "headline": "Dustin May excited to tap into young 'energy' with White Sox",
+      "url": "https://www.espn.com/mlb/story/_/id/50533206/dustin-excited-tap-young-energy-white-sox"
+    },
+    {
+      "headline": "White Sox, pitcher Dustin May reach 3-year, $52.5M contract",
+      "url": "https://www.espn.com/mlb/story/_/id/50511537/source-white-sox-dustin-reach-3-year-525m-contract"
+    }
+  ]
 }

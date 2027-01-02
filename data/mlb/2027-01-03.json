@@ -1,0 +1,176 @@
+{
+  "date": "2027-01-03",
+  "sport": "mlb",
+  "league": "MLB",
+  "player": {
+    "id": "40854",
+    "name": "Jo Adell",
+    "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/40854.png",
+    "jersey": "#7",
+    "position": "Right Fielder",
+    "espn_url": "https://www.espn.com/mlb/player/_/id/40854"
+  },
+  "team": {
+    "name": "Cleveland Guardians",
+    "abbreviation": "CLE",
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/cle.png",
+    "color": "002b5c"
+  },
+  "facts": {
+    "Age": 27,
+    "Height": "6' 2\"",
+    "Weight": "215 lbs",
+    "From": "Shelby, NC",
+    "College": null,
+    "Draft": "2017: Rd 1, Pk 10 (LAA)",
+    "Experience": "7th Season"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Jordon Scott Adell (born April 8, 1999) is an American professional baseball outfielder for the Cleveland Guardians of Major League Baseball (MLB). He has previously played in MLB for the Los Angeles Angels. Adell made his MLB debut in 2020."
+      },
+      {
+        "heading": "Lately",
+        "text": "Adell appeared in 111 games for the Angels in 2026, batting .239 with 16 home runs and 62 RBI. On August 3, 2026, the Angels traded Adell to the Cleveland Guardians in exchange for Jacob Cozart. He made his Guardians debut on August 4, going 2–for–4 in Cleveland's 6–2 loss to the New York Mets."
+      },
+      {
+        "heading": "Personal life",
+        "text": "Growing up, Adell experienced reoccurring seizures due to having epilepsy, which prevented him from ever pursuing football and instead focusing on baseball. He is the son of former college football player Scott Adell and Doctor Nicole W. Adell. He has an older sister named Jessica, who was a star softball player herself, with whom he shares a close bond. When the time came for Jo's freshman year his sister was already nationally known for her elite talent."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Jo_Adell",
+    "title": "Jo Adell"
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "AB",
+      "H",
+      "AVG",
+      "HR",
+      "RBI",
+      "BB",
+      "SO"
+    ],
+    "rows": [
+      {
+        "name": "2026",
+        "values": [
+          "159",
+          "603",
+          "145",
+          ".240",
+          "23",
+          "94",
+          "34",
+          "157"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "619",
+          "2114",
+          "477",
+          ".226",
+          "98",
+          "320",
+          "132",
+          "653"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-10-20T00:00:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "@",
+      "result": "L",
+      "score": "7-3",
+      "stats": {
+        "AB": "4",
+        "H": "1",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-10-18T21:00:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "3-1",
+      "stats": {
+        "AB": "3",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-10-18T00:00:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "7-3",
+      "stats": {
+        "AB": "4",
+        "H": "1",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-10-15T17:00:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "vs",
+      "result": "W",
+      "score": "3-2",
+      "stats": {
+        "AB": "2",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    },
+    {
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "opponent": "TB",
+      "at_vs": "@",
+      "result": "L",
+      "score": "3-1",
+      "stats": {
+        "AB": "4",
+        "H": "0",
+        "HR": "0",
+        "RBI": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Jo+Adell+MLB+highlights",
+    "videos": [
+      {
+        "id": "oeJjnr68I5I",
+        "title": "WHAT. A. GAME. Jo Adell robs THREE HOME RUNS against the Mariners! 🤯🙅"
+      },
+      {
+        "id": "NwCLtVXOqyc",
+        "title": "Jo Adell Robs THREE Home Runs in One Game"
+      },
+      {
+        "id": "FJGd0dJGSis",
+        "title": "Jo Adell || 2026 Cleveland Guardians/Los Angeles Angels Highlights"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Jo Adell hits 455-foot homer before exiting Guardians' win",
+      "url": "https://www.espn.com/mlb/story/_/id/49654778/jo-adell-hits-455-foot-homer-exiting-guardians-win"
+    }
+  ]
+}
