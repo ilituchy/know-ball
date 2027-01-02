@@ -1,51 +1,55 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "sport": "nba",
   "league": "NBA",
   "player": {
-    "id": "4712862",
-    "name": "Malik Dia",
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4712862.png",
-    "jersey": "#8",
+    "id": "4432822",
+    "name": "Isaac Okoro",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432822.png",
+    "jersey": "#35",
     "position": "Forward",
-    "espn_url": "https://www.espn.com/nba/player/_/id/4712862/malik-dia"
+    "espn_url": "https://www.espn.com/nba/player/_/id/4432822/isaac-okoro"
   },
   "team": {
-    "name": "New Orleans Pelicans",
-    "abbreviation": "NO",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-    "color": "0a2240"
+    "name": "Chicago Bulls",
+    "abbreviation": "CHI",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+    "color": "ce1141"
   },
   "facts": {
-    "Age": 22,
-    "Height": "6' 9\"",
-    "Weight": "250 lbs",
-    "From": "Murfreesboro, TN",
-    "College": "Ole Miss",
-    "Draft": "Undrafted",
-    "Experience": "Rookie"
+    "Age": 25,
+    "Height": "6' 4\"",
+    "Weight": "225 lbs",
+    "From": "Powder Springs, GA",
+    "College": "Auburn",
+    "Draft": "2020: Rd 1, Pk 5 (CLE)",
+    "Experience": "7th Season"
   },
   "background": {
     "sections": [
       {
         "heading": "The short version",
-        "text": "Malik Dia (born February 4, 2004) is an American professional basketball player for the New Orleans Pelicans of the National Basketball Association (NBA), on a two-way contract with the Laketown Squadron of the NBA G League. He played college basketball for the Belmont Bruins, Vanderbilt Commodores, and Ole Miss Rebels."
+        "text": "Isaac Nnamdi Okoro ( ə-KOR-oh; born January 26, 2001) is an American professional basketball player for the Chicago Bulls of the National Basketball Association (NBA). He played college basketball for the Auburn Tigers. Listed at 6 feet 4 inches (1.93 m) and 225 pounds (102 kg), he plays the small forward position. Okoro played basketball for McEachern High School in Georgia for four years, helping his team win the state championship and achieve national success in his senior season. He was considered a five-star recruit by Rivals and a four-star recruit by 247Sports and ESPN. After his freshman college season at Auburn, he was named to the second team All-SEC."
       },
       {
-        "heading": "Early life and high school",
-        "text": "Coming out of high school, Dia committed to play college basketball for the Vanderbilt Commodores over offers from schools such as Loyola-Chicago, Georgia, Marquette, Murray State and Western Kentucky."
+        "heading": "Early life",
+        "text": "Okoro was born in Atlanta, Georgia to Nigerian parents and was raised in metro Atlanta. His father, Godwin, emigrated from Nigeria in the 1980s. His mother, Gloria, is also from Nigeria. Okoro started playing basketball in his local church league. When he was around seven to eight years old, he began training under the guidance of Amateur Athletic Union (AAU) coach Omar Cooper, the father of his future high school teammate, Sharife Cooper. He played for the A.O.T. Running Rebels of the Nike EYBL circuit."
+      },
+      {
+        "heading": "High school career",
+        "text": "Okoro played high school basketball for McEachern High School in Powder Springs, Georgia. In his freshman season, he averaged 15 points and eight rebounds per game, helping his team win the regional title and reach the Georgia High School Association Class 7A state quarterfinals. As a sophomore, Okoro averaged 22.5 points per game, leading McEachern to the regional championship and the Class 7A state semifinals. He earned Atlanta Journal-Constitution Class 7A All-State second team and MaxPreps Sophomore All-American third team honors. In his junior season, Okoro averaged 20.3 points and 6.4 rebounds per game, helping McEachern reach the Class 7A state quarterfinals."
       },
       {
         "heading": "College career",
-        "text": "In 2022–23, Dia played 20 games for the Commodores where he averaged 2.6 points and 1.6 rebounds per game. After the season, he entered his name into the NCAA transfer portal. Dia transferred to play for the Belmont Bruins. In 2023–24, he appeared in 33 games with 24 starts, where he averaged 16.9 points and 5.8 rebounds per game for the Bruins. After the season, Dia once again entered his name into the NCAA transfer portal. Dia transferred to play for the Ole Miss Rebels. On January 8, 2025, he recorded 21 points and eight rebounds in a victory over Arkansas. On January 11, Dia tallied 19 points, seven rebounds and an assist in a win over LSU."
+        "text": "Okoro scored 12 points in his Auburn debut, a 84–73 win over Georgia Southern. The following game, he registered 17 points in a 76–66 victory over Davidson. Okoro was named Southeastern Conference (SEC) Freshman of the Week on November 18, 2019. He scored a season-high 23 points in a 83–79 win over Vanderbilt on January 8, 2020. He did not play in a February 15 game against Missouri due to a hamstring injury. After the regular season, he was named to the All-SEC Second Team, the SEC All-Freshman Team and the SEC All-Defensive Team by the league's coaches. Okoro averaged 12.9 points, 4.4 rebounds and two assists per game."
       },
       {
         "heading": "Lately",
-        "text": "After going undrafted in the 2026 NBA draft, Dia signed with the New Orleans Pelicans for the 2026 NBA Summer League. On August 18, 2026, Dia signed a two-way contract with the Pelicans, splitting time with their NBA G League affiliate, the Laketown Squadron."
+        "text": "On September 17, 2024, Okoro signed a three-year, $33 million contract with the Cavaliers. On July 6, 2025, Okoro was traded to the Chicago Bulls in exchange for Lonzo Ball."
       }
     ],
-    "url": "https://en.wikipedia.org/wiki/Malik_Dia",
-    "title": "Malik Dia"
+    "url": "https://en.wikipedia.org/wiki/Isaac_Okoro",
+    "title": "Isaac Okoro"
   },
   "stats": {
     "labels": [
@@ -61,86 +65,125 @@
       {
         "name": "2026-27",
         "values": [
-          "2",
-          "4.5",
-          "2.0",
-          "0.5",
-          "0.5",
-          "33.3",
-          "0.0"
+          "33",
+          "24.9",
+          "7.8",
+          "2.7",
+          "1.8",
+          "45.8",
+          "33.7"
         ]
       },
       {
         "name": "Career",
         "values": [
-          "2",
-          "4.5",
-          "2.0",
-          "0.5",
-          "0.5",
-          "33.3",
-          "0.0"
+          "430",
+          "26.2",
+          "8.3",
+          "2.8",
+          "1.6",
+          "46.5",
+          "34.6"
         ]
       }
     ]
   },
   "recent_games": [
     {
-      "date": "2026-11-17T01:00:00.000+00:00",
-      "opponent": "GS",
+      "date": "2026-12-31T01:00:00.000+00:00",
+      "opponent": "BOS",
       "at_vs": "vs",
-      "result": "W",
-      "score": "115-94",
+      "result": "L",
+      "score": "115-100",
       "stats": {
-        "MIN": "5",
-        "PTS": "2",
-        "REB": "1",
-        "AST": "0"
+        "MIN": "17",
+        "PTS": "8",
+        "REB": "4",
+        "AST": "1"
       }
     },
     {
-      "date": "2026-11-14T01:00:00.000+00:00",
-      "opponent": "MEM",
+      "date": "2026-12-30T00:00:00.000+00:00",
+      "opponent": "ATL",
+      "at_vs": "@",
+      "result": "L",
+      "score": "112-111",
+      "stats": {
+        "MIN": "22",
+        "PTS": "6",
+        "REB": "0",
+        "AST": "2"
+      }
+    },
+    {
+      "date": "2026-12-27T01:00:00.000+00:00",
+      "opponent": "DET",
       "at_vs": "vs",
       "result": "L",
-      "score": "142-111",
+      "score": "115-106",
       "stats": {
-        "MIN": "4",
-        "PTS": "2",
-        "REB": "0",
+        "MIN": "27",
+        "PTS": "3",
+        "REB": "1",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-24T00:30:00.000+00:00",
+      "opponent": "MIA",
+      "at_vs": "@",
+      "result": "W",
+      "score": "143-110",
+      "stats": {
+        "MIN": "21",
+        "PTS": "12",
+        "REB": "1",
+        "AST": "1"
+      }
+    },
+    {
+      "date": "2026-12-22T00:30:00.000+00:00",
+      "opponent": "MIA",
+      "at_vs": "@",
+      "result": "L",
+      "score": "128-122",
+      "stats": {
+        "MIN": "25",
+        "PTS": "3",
+        "REB": "3",
         "AST": "1"
       }
     }
   ],
   "highlights": {
-    "search_url": "https://www.youtube.com/results?search_query=Malik+Dia+NBA+highlights",
+    "search_url": "https://www.youtube.com/results?search_query=Isaac+Okoro+NBA+highlights",
     "videos": [
       {
-        "id": "8dBhnT5kd2k",
-        "title": "Malik Dia 2024-2025 Season Makes - Mississippi - NCAA"
+        "id": "fkP0R8nHfWc",
+        "title": "Isaac Okoro is the newest Chicago Bulls forward | NBA Highlights"
       },
       {
-        "id": "SuKZp4Cpnrc",
-        "title": "Malik Dia | Forward Versatile | Vanderbilt"
+        "id": "x0KICbblts4",
+        "title": "Isaac Okoro - 15 Points, 4 Steals, 2 Rebounds vs Jazz - 2026-27 Regular Season"
       },
       {
-        "id": "Xr4nJ_ODRu0",
-        "title": "Malik Dia Highlights vs. Phoenix Suns | 2026 Pelicans Summer League 7/12/26"
+        "id": "MZoOLfYnhWU",
+        "title": "Isaac Okoro vs Rockets December 13, 2026 Full Play"
       }
     ]
   },
   "news": [
     {
-      "headline": "Slawson scores 22 as Pacers pull away from Pelicans",
-      "url": "http://www.espn.com/nba-summer-league/recap/_/gameId/401881718/league/nba-summer-las-vegas"
+      "headline": "Isaac Okoro with the and-1 bucket",
+      "url": "https://www.espn.com/video/clip/_/id/50775413/isaac-okoro-1-bucket"
     },
     {
-      "headline": "Dia scores 18 as Pelicans hold off Suns",
-      "url": "http://www.espn.com/nba-summer-league/recap/_/gameId/401881843/league/nba-summer-las-vegas"
+      "headline": "Isaac Okoro gets the and-1 to fall",
+      "url": "https://www.espn.com/video/clip/_/id/50424000/isaac-okoro-gets-1-fall"
     },
     {
-      "headline": "Malik Dia drills trey vs. Phoenix Suns",
-      "url": "https://www.espn.com/video/clip/_/id/49345505/malik-dia-drills-trey-vs-phoenix-suns"
+      "headline": "Isaac Okoro with the and-1 bucket",
+      "url": "https://www.espn.com/video/clip/_/id/50332535/isaac-okoro-1-bucket"
     }
   ]
 }

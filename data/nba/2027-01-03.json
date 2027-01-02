@@ -1,0 +1,133 @@
+{
+  "date": "2027-01-03",
+  "sport": "nba",
+  "league": "NBA",
+  "player": {
+    "id": "5106261",
+    "name": "Ernest Udeh Jr.",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106261.png",
+    "jersey": "#88",
+    "position": "Center",
+    "espn_url": "https://www.espn.com/nba/player/_/id/5106261/ernest-udeh-jr"
+  },
+  "team": {
+    "name": "Cleveland Cavaliers",
+    "abbreviation": "CLE",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+    "color": "860038"
+  },
+  "facts": {
+    "Age": 22,
+    "Height": "6' 9\"",
+    "Weight": "266 lbs",
+    "From": "Orlando, FL",
+    "College": "Miami",
+    "Draft": "Undrafted",
+    "Experience": "Rookie"
+  },
+  "background": {
+    "sections": [
+      {
+        "heading": "The short version",
+        "text": "Ernest Maduabuchi Udeh Jr. (born January 8, 2004) is an American basketball player for the Cleveland Cavaliers of the National Basketball Association (NBA), on a two-way contract with the Cleveland Charge of the NBA G League. He played college basketball for the Kansas Jayhawks, TCU Horned Frogs and Miami Hurricanes."
+      },
+      {
+        "heading": "Early life and high school career",
+        "text": "Udeh grew up in Orlando, Florida and attended Dr. Phillips High School. He averaged 10.1 points, 9.8 rebounds, and 1.9 blocks per game as a junior as Dr. Phillips won the Class 7A state championship. Udeh averaged 13.1 points and 9.2 rebounds per game during his senior season. He played in the 2022 McDonald's All-American Boys Game. Udeh was considered a five-star recruit by ESPN and a four-star recruit by 247Sports and Rivals. On October 20, 2021, he committed to playing college basketball for Kansas over offers from UCLA, Alabama, Arkansas, and Baylor."
+      },
+      {
+        "heading": "College career",
+        "text": "Udeh enrolled at Kansas shortly after graduating high school and took part in the Jayhawks' summer practices. He made his college debut in Kansas's season opener against Omaha and scored five points with five rebounds and one block in over 14 minutes. On May 31, 2023, Udeh committed to TCU. As a junior, he averaged 6.6 points, 7.5 rebounds, and 1.2 assists per game. Following the season he transferred to Miami. Udeh averaged 6.7 points, 9.2 rebounds, 1.0 steals and 1.4 blocks per game and was named to the All-ACC Defensive Team."
+      },
+      {
+        "heading": "Lately",
+        "text": "After going undrafted in the 2026 NBA draft, Udeh signed a two-way contract with the Cleveland Cavaliers on July 1, 2026."
+      }
+    ],
+    "url": "https://en.wikipedia.org/wiki/Ernest_Udeh_Jr.",
+    "title": "Ernest Udeh Jr."
+  },
+  "stats": {
+    "labels": [
+      "GP",
+      "MIN",
+      "PTS",
+      "REB",
+      "AST",
+      "FG%",
+      "3P%"
+    ],
+    "rows": [
+      {
+        "name": "2026-27",
+        "values": [
+          "1",
+          "1.0",
+          "0.0",
+          "1.0",
+          "0.0",
+          "0.0",
+          "0.0"
+        ]
+      },
+      {
+        "name": "Career",
+        "values": [
+          "1",
+          "1.0",
+          "0.0",
+          "1.0",
+          "0.0",
+          "0.0",
+          "0.0"
+        ]
+      }
+    ]
+  },
+  "recent_games": [
+    {
+      "date": "2026-12-06T23:00:00.000+00:00",
+      "opponent": "ORL",
+      "at_vs": "vs",
+      "result": "L",
+      "score": "118-105",
+      "stats": {
+        "MIN": "1",
+        "PTS": "0",
+        "REB": "1",
+        "AST": "0"
+      }
+    }
+  ],
+  "highlights": {
+    "search_url": "https://www.youtube.com/results?search_query=Ernest+Udeh+Jr.+NBA+highlights",
+    "videos": [
+      {
+        "id": "SgCuaJ07UpQ",
+        "title": "Miami F Ernest Udeh Jr. Regular Season Highlights | 2025–26 ACC Men’s Basketball"
+      },
+      {
+        "id": "UBq3hsUAYNk",
+        "title": "SL - Ernest Udeh, Jr. - 8 Points, 4 Blocks, 3 Assists vs Heat - 2026 Summer League"
+      },
+      {
+        "id": "glmbUFbMzfc",
+        "title": "Ernest Udeh Jr. Full 2026 NBA Preseason Highlights | Cleveland Cavaliers"
+      }
+    ]
+  },
+  "news": [
+    {
+      "headline": "Ernest Udeh Jr. elevates for alley-oop slam",
+      "url": "https://www.espn.com/video/clip/_/id/50136471/ernest-udeh-jr-elevates-alley-oop-slam"
+    },
+    {
+      "headline": "Ernest Udeh Jr. drains bucket vs Louisville Cardinals",
+      "url": "https://www.espn.com/video/clip?id=48187243"
+    },
+    {
+      "headline": "Ernest Udeh Jr. throws down powerful slam dunk vs. Louisville Cardinals",
+      "url": "https://www.espn.com/video/clip?id=48186772"
+    }
+  ]
+}
